@@ -129,5 +129,38 @@ namespace StashUtility.Data
             new TabletMod("TowerExpeditionArtifactIncrease", "% increased quantity of Expedition Artifacts dropped by Monsters in Map"),
             new TabletMod("TowerBreachMonsterQuantity", "Breaches in Map have % increased Pack Size"),
         };
+
+        public static readonly List<JewelMod> AllJewelMods = LoadJewelMods();
+
+        private static List<JewelMod> LoadJewelMods()
+        {
+            try
+            {
+                var asmDir = System.IO.Path.GetDirectoryName(typeof(ModDatabase).Assembly.Location) ?? "";
+                string[] candidatePaths = new[]
+                {
+                    System.IO.Path.Combine(asmDir, "Data", "jewel_mod_ranges.json"),
+                    System.IO.Path.Combine(asmDir, "jewel_mod_ranges.json"),
+                    System.IO.Path.Combine(System.AppDomain.CurrentDomain.BaseDirectory, "Plugins", "StashUtility", "Data", "jewel_mod_ranges.json"),
+                    System.IO.Path.Combine(System.AppDomain.CurrentDomain.BaseDirectory, "Plugins", "StashUtility", "jewel_mod_ranges.json"),
+                    @"c:\Users\Zhu Xian\source\repos\GameHelper2\Plugins\StashUtility\Data\jewel_mod_ranges.json"
+                };
+
+                foreach (var p in candidatePaths)
+                {
+                    if (System.IO.File.Exists(p))
+                    {
+                        string json = System.IO.File.ReadAllText(p);
+                        var list = Newtonsoft.Json.JsonConvert.DeserializeObject<List<JewelMod>>(json);
+                        if (list != null && list.Count > 0) return list;
+                    }
+                }
+            }
+            catch
+            {
+                // Fallback empty list if file reading fails
+            }
+            return new List<JewelMod>();
+        }
     }
 }
