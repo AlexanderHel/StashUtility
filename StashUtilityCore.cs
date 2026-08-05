@@ -106,6 +106,78 @@ namespace StashUtility
                 Settings.ScanEndOffset = 0x600;
             }
 
+            if (Settings.TabletProfiles == null)
+            {
+                Settings.TabletProfiles = new Dictionary<string, TabletProfile>();
+            }
+            foreach (var type in StashUtilitySettings.TabletTypes)
+            {
+                if (!Settings.TabletProfiles.ContainsKey(type))
+                {
+                    Settings.TabletProfiles[type] = new TabletProfile();
+                }
+            }
+
+            // Migrate old global tablet settings to all profiles
+            if (Settings.TabletGoodModPatterns != null && Settings.TabletGoodModPatterns.Count > 0)
+            {
+                foreach (var type in StashUtilitySettings.TabletTypes)
+                {
+                    var profile = Settings.TabletProfiles[type];
+                    foreach (var pat in Settings.TabletGoodModPatterns)
+                    {
+                        if (!profile.GoodModPatterns.Contains(pat))
+                            profile.GoodModPatterns.Add(pat);
+                    }
+                }
+                Settings.TabletGoodModPatterns.Clear();
+                SaveSettings();
+            }
+
+            if (Settings.TabletBadModPatterns != null && Settings.TabletBadModPatterns.Count > 0)
+            {
+                foreach (var type in StashUtilitySettings.TabletTypes)
+                {
+                    var profile = Settings.TabletProfiles[type];
+                    foreach (var pat in Settings.TabletBadModPatterns)
+                    {
+                        if (!profile.BadModPatterns.Contains(pat))
+                            profile.BadModPatterns.Add(pat);
+                    }
+                }
+                Settings.TabletBadModPatterns.Clear();
+                SaveSettings();
+            }
+
+            if (Settings.TabletGodModPatterns != null && Settings.TabletGodModPatterns.Count > 0)
+            {
+                foreach (var type in StashUtilitySettings.TabletTypes)
+                {
+                    var profile = Settings.TabletProfiles[type];
+                    foreach (var pat in Settings.TabletGodModPatterns)
+                    {
+                        if (!profile.GodModPatterns.Contains(pat))
+                            profile.GodModPatterns.Add(pat);
+                    }
+                }
+                Settings.TabletGodModPatterns.Clear();
+                SaveSettings();
+            }
+
+            if (Settings.TabletModRequiredMinRolls != null && Settings.TabletModRequiredMinRolls.Count > 0)
+            {
+                foreach (var type in StashUtilitySettings.TabletTypes)
+                {
+                    var profile = Settings.TabletProfiles[type];
+                    foreach (var kvp in Settings.TabletModRequiredMinRolls)
+                    {
+                        profile.ModRequiredMinRolls[kvp.Key] = kvp.Value;
+                    }
+                }
+                Settings.TabletModRequiredMinRolls.Clear();
+                SaveSettings();
+            }
+
             // Migration code: Convert old text patterns to new mod database IDs
             if (Settings.BadModPatterns.Count > 0)
             {
@@ -730,78 +802,93 @@ namespace StashUtility
 
                     if (ImGui.BeginTabBar("TabletMechanicsTabs"))
                     {
-                        var categories = new Dictionary<string, Func<Models.TabletMod, bool>>
+                        foreach (var tabletType in StashUtilitySettings.TabletTypes)
                         {
-                            { "Breach", m => m.Id.Contains("Breach", StringComparison.OrdinalIgnoreCase) },
-                            { "Expedition", m => m.Id.Contains("Expedition", StringComparison.OrdinalIgnoreCase) },
-                            { "Delirium", m => m.Id.Contains("Delirium", StringComparison.OrdinalIgnoreCase) },
-                            { "Abyss", m => m.Id.Contains("Abyss", StringComparison.OrdinalIgnoreCase) },
-                            { "Incursion", m => m.Id.Contains("Incursion", StringComparison.OrdinalIgnoreCase) },
-                            { "Ritual", m => m.Id.Contains("Ritual", StringComparison.OrdinalIgnoreCase) },
-                            { "General", m => !m.Id.Contains("Breach", StringComparison.OrdinalIgnoreCase) && !m.Id.Contains("Expedition", StringComparison.OrdinalIgnoreCase) && !m.Id.Contains("Delirium", StringComparison.OrdinalIgnoreCase) && !m.Id.Contains("Abyss", StringComparison.OrdinalIgnoreCase) && !m.Id.Contains("Incursion", StringComparison.OrdinalIgnoreCase) && !m.Id.Contains("Ritual", StringComparison.OrdinalIgnoreCase) }
-                        };
+                            string tabName = tabletType;
+                            string tabId = tabletType.Replace(" ", "");
 
-                        foreach (var kvp in categories)
-                        {
-                            if (ImGui.BeginTabItem(PluginText.T($"stashutility.tablet.category.{kvp.Key}", kvp.Key)))
+                            if (ImGui.BeginTabItem(PluginText.T($"stashutility.tablet.category.{tabId}", tabName)))
                             {
-                                var tabMods = Data.ModDatabase.AllTabletMods.Where(kvp.Value).ToList();
-                                
-                                ImGui.InputTextWithHint($"##search{kvp.Key}", PluginText.F("stashutility.tablet.search_category", "Search {0} Mods...", kvp.Key), ref tabletSearchTerm, 64);
+                                var profile = Settings.TabletProfiles[tabletType];
+
+                                Func<Models.TabletMod, bool> filterFunc;
+                                if (tabletType == "Breach Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Breach", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Expedition Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Expedition", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Delirium Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Delirium", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Ritual Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Ritual", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Abyss Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Abyss", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Temple Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Incursion", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Overseer Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Boss", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else if (tabletType == "Irradiated Tablet")
+                                {
+                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Irradiated", StringComparison.OrdinalIgnoreCase);
+                                }
+                                else
+                                {
+                                    filterFunc = m => IsGeneralMod(m);
+                                }
+
+                                var tabMods = Data.ModDatabase.AllTabletMods.Where(filterFunc).ToList();
+
+                                ImGui.InputTextWithHint($"##search{tabId}", PluginText.F("stashutility.tablet.search_category", "Search {0} Mods...", tabName), ref tabletSearchTerm, 64);
                                 var filtered = tabMods.Where(m => m.Name.Contains(tabletSearchTerm, StringComparison.OrdinalIgnoreCase) || m.Id.Contains(tabletSearchTerm, StringComparison.OrdinalIgnoreCase)).ToList();
 
-                                if (ImGui.BeginChild($"Child{kvp.Key}", new Vector2(0, 250), ImGuiChildFlags.Borders))
+                                var prefixes = filtered.Where(m => m.Affix == "prefix").ToList();
+                                var suffixes = filtered.Where(m => m.Affix == "suffix").ToList();
+
+                                if (ImGui.BeginTable($"Table_{tabId}", 2, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchProp))
                                 {
-                                    foreach (var mod in filtered)
+                                    ImGui.TableSetupColumn(PluginText.T("stashutility.tablet.prefixes", "Base Prefixes"));
+                                    ImGui.TableSetupColumn(PluginText.T("stashutility.tablet.suffixes", "Base Suffixes"));
+                                    ImGui.TableHeadersRow();
+
+                                    ImGui.TableNextRow();
+
+                                    // Left Column: Prefixes
+                                    ImGui.TableSetColumnIndex(0);
+                                    if (ImGui.BeginChild($"ChildPrefix_{tabId}", new Vector2(0, 300), ImGuiChildFlags.None))
                                     {
-                                        bool isGood = Settings.TabletGoodModPatterns.Contains(mod.Id);
-                                        bool isBad = Settings.TabletBadModPatterns.Contains(mod.Id);
-                                        bool isGod = Settings.TabletGodModPatterns.Contains(mod.Id);
-
-                                        ImGui.TextWrapped(mod.Name.Replace("%", "%%"));
-
-                                        if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.good", "Good", $"g_{mod.Id}"), ref isGood))
+                                        foreach (var mod in prefixes)
                                         {
-                                            if (isGood) { Settings.TabletGoodModPatterns.Add(mod.Id); Settings.TabletBadModPatterns.Remove(mod.Id); Settings.TabletGodModPatterns.Remove(mod.Id); }
-                                            else { Settings.TabletGoodModPatterns.Remove(mod.Id); }
-                                            SaveSettings();
+                                            DrawModConfigRow(profile, tabId, mod);
                                         }
-                                        ImGui.SameLine(100f);
-                                        if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.bad", "Bad", $"b_{mod.Id}"), ref isBad))
-                                        {
-                                            if (isBad) { Settings.TabletBadModPatterns.Add(mod.Id); Settings.TabletGoodModPatterns.Remove(mod.Id); Settings.TabletGodModPatterns.Remove(mod.Id); }
-                                            else { Settings.TabletBadModPatterns.Remove(mod.Id); }
-                                            SaveSettings();
-                                        }
-                                        ImGui.SameLine(190f);
-                                        if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.god", "God", $"god_{mod.Id}"), ref isGod))
-                                        {
-                                            if (isGod) { Settings.TabletGodModPatterns.Add(mod.Id); Settings.TabletGoodModPatterns.Remove(mod.Id); Settings.TabletBadModPatterns.Remove(mod.Id); }
-                                            else { Settings.TabletGodModPatterns.Remove(mod.Id); }
-                                            SaveSettings();
-                                        }
-                                        ImGuiHelper.ToolTip(PluginText.T("stashutility.tablet.god_tooltip", "A God mod immediately flags the tablet as Good/Great, ignoring any Bad mods."));
-
-                                        if ((isGood || isGod) && mod.MinRoll != mod.MaxRoll)
-                                        {
-                                            if (!Settings.TabletModRequiredMinRolls.ContainsKey(mod.Id))
-                                                Settings.TabletModRequiredMinRolls[mod.Id] = mod.MinRoll;
-                                            float requiredRoll = Settings.TabletModRequiredMinRolls[mod.Id];
-                                            ImGui.Indent(20f);
-                                            int intRoll = (int)requiredRoll;
-                                            ImGui.SetNextItemWidth(150f);
-                                            string formatStr = mod.Name.Contains("%") ? "%d%%" : "%d";
-                                            if (ImGui.SliderInt($"Req. Min Roll##min_{mod.Id}", ref intRoll, (int)mod.MinRoll, (int)mod.MaxRoll, formatStr))
-                                            {
-                                                Settings.TabletModRequiredMinRolls[mod.Id] = (float)intRoll;
-                                                SaveSettings();
-                                            }
-                                            ImGui.Unindent(20f);
-                                        }
-                                        ImGui.Separator();
                                     }
+                                    ImGui.EndChild();
+
+                                    // Right Column: Suffixes
+                                    ImGui.TableSetColumnIndex(1);
+                                    if (ImGui.BeginChild($"ChildSuffix_{tabId}", new Vector2(0, 300), ImGuiChildFlags.None))
+                                    {
+                                        foreach (var mod in suffixes)
+                                        {
+                                            DrawModConfigRow(profile, tabId, mod);
+                                        }
+                                    }
+                                    ImGui.EndChild();
+
+                                    ImGui.EndTable();
                                 }
-                                ImGui.EndChild();
                                 ImGui.EndTabItem();
                             }
                         }
@@ -2189,36 +2276,74 @@ namespace StashUtility
                     }
                     else if (isTablet)
                     {
-                        var def = Data.ModDatabase.AllTabletMods
-                            .OrderByDescending(d => d.Id.Length)
-                            .FirstOrDefault(d => mod.name.Contains(d.Id, StringComparison.OrdinalIgnoreCase));
-
-                        if (def != null)
+                        string tabletType = "Breach Tablet";
+                        if (!string.IsNullOrEmpty(name))
                         {
-                            bool passesRollCheck = true;
-                            if (def.MinRoll != def.MaxRoll && Settings.TabletModRequiredMinRolls.TryGetValue(def.Id, out float reqMin))
+                            if (name.Contains("Breach")) tabletType = "Breach Tablet";
+                            else if (name.Contains("Expedition")) tabletType = "Expedition Tablet";
+                            else if (name.Contains("Delirium")) tabletType = "Delirium Tablet";
+                            else if (name.Contains("Ritual")) tabletType = "Ritual Tablet";
+                            else if (name.Contains("Irradiated")) tabletType = "Irradiated Tablet";
+                            else if (name.Contains("Overseer")) tabletType = "Overseer Tablet";
+                            else if (name.Contains("Abyss")) tabletType = "Abyss Tablet";
+                            else if (name.Contains("Temple") || name.Contains("Incursion")) tabletType = "Temple Tablet";
+                            else
                             {
-                                float val0 = float.IsNaN(mod.vals.v0) ? 0f : mod.vals.v0;
-                                float val1 = float.IsNaN(mod.vals.v1) ? 0f : mod.vals.v1;
-                                float val = Math.Abs(val0 != 0f ? val0 : val1);
-                                if (val > 0 && val < reqMin)
-                                {
-                                    passesRollCheck = false;
-                                }
+                                if (path.Contains("BreachAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Breach Tablet";
+                                else if (path.Contains("ExpeditionAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Expedition Tablet";
+                                else if (path.Contains("DeliriumAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Delirium Tablet";
+                                else if (path.Contains("RitualAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Ritual Tablet";
+                                else if (path.Contains("GenericAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Irradiated Tablet";
+                                else if (path.Contains("MapBossAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Overseer Tablet";
+                                else if (path.Contains("AbyssAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Abyss Tablet";
+                                else if (path.Contains("IncursionAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Temple Tablet";
                             }
+                        }
+                        else
+                        {
+                            if (path.Contains("BreachAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Breach Tablet";
+                            else if (path.Contains("ExpeditionAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Expedition Tablet";
+                            else if (path.Contains("DeliriumAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Delirium Tablet";
+                            else if (path.Contains("RitualAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Ritual Tablet";
+                            else if (path.Contains("GenericAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Irradiated Tablet";
+                            else if (path.Contains("MapBossAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Overseer Tablet";
+                            else if (path.Contains("AbyssAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Abyss Tablet";
+                            else if (path.Contains("IncursionAugment", StringComparison.OrdinalIgnoreCase)) tabletType = "Temple Tablet";
+                        }
 
-                            if (Settings.TabletGodModPatterns.Contains(def.Id) && passesRollCheck)
+                        if (Settings.TabletProfiles != null && Settings.TabletProfiles.TryGetValue(tabletType, out var profile))
+                        {
+                            var def = Data.ModDatabase.AllTabletMods
+                                .OrderByDescending(d => d.Id.Length)
+                                .FirstOrDefault(d => mod.name.Contains(d.Id, StringComparison.OrdinalIgnoreCase));
+
+                            if (def != null)
                             {
-                                isGod = true;
-                            }
-                            if (Settings.TabletBadModPatterns.Contains(def.Id))
-                            {
-                                isBad = true;
-                            }
-                            if (Settings.TabletGoodModPatterns.Contains(def.Id) && passesRollCheck)
-                            {
-                                isGood = true;
-                                tabletGoodCount++;
+                                bool passesRollCheck = true;
+                                if (def.MinRoll != def.MaxRoll && profile.ModRequiredMinRolls.TryGetValue(def.Id, out float reqMin))
+                                {
+                                    float val0 = float.IsNaN(mod.vals.v0) ? 0f : mod.vals.v0;
+                                    float val1 = float.IsNaN(mod.vals.v1) ? 0f : mod.vals.v1;
+                                    float val = Math.Abs(val0 != 0f ? val0 : val1);
+                                    if (val > 0 && val < reqMin)
+                                    {
+                                        passesRollCheck = false;
+                                    }
+                                }
+
+                                if (profile.GodModPatterns.Contains(def.Id) && passesRollCheck)
+                                {
+                                    isGod = true;
+                                }
+                                if (profile.BadModPatterns.Contains(def.Id))
+                                {
+                                    isBad = true;
+                                }
+                                if (profile.GoodModPatterns.Contains(def.Id) && passesRollCheck)
+                                {
+                                    isGood = true;
+                                    tabletGoodCount++;
+                                }
                             }
                         }
                     }
@@ -3135,6 +3260,66 @@ namespace StashUtility
             result = SpacesRegex.Replace(result, " ").Trim().ToLowerInvariant();
             
             return result;
+        }
+
+        private static bool IsGeneralMod(Models.TabletMod m)
+        {
+            return !m.Id.Contains("Breach", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Expedition", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Delirium", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Abyss", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Incursion", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Ritual", StringComparison.OrdinalIgnoreCase)
+                && !m.Id.Contains("Irradiated", StringComparison.OrdinalIgnoreCase);
+        }
+
+        private void DrawModConfigRow(TabletProfile profile, string tabId, Models.TabletMod mod)
+        {
+            bool isGood = profile.GoodModPatterns.Contains(mod.Id);
+            bool isBad = profile.BadModPatterns.Contains(mod.Id);
+            bool isGod = profile.GodModPatterns.Contains(mod.Id);
+
+            ImGui.TextWrapped(mod.Name.Replace("%", "%%"));
+
+            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.good", "Good", $"g_{tabId}_{mod.Id}"), ref isGood))
+            {
+                if (isGood) { profile.GoodModPatterns.Add(mod.Id); profile.BadModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
+                else { profile.GoodModPatterns.Remove(mod.Id); }
+                SaveSettings();
+            }
+            ImGui.SameLine(100f);
+            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.bad", "Bad", $"b_{tabId}_{mod.Id}"), ref isBad))
+            {
+                if (isBad) { profile.BadModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
+                else { profile.BadModPatterns.Remove(mod.Id); }
+                SaveSettings();
+            }
+            ImGui.SameLine(190f);
+            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.god", "God", $"god_{tabId}_{mod.Id}"), ref isGod))
+            {
+                if (isGod) { profile.GodModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.BadModPatterns.Remove(mod.Id); }
+                else { profile.GodModPatterns.Remove(mod.Id); }
+                SaveSettings();
+            }
+            ImGuiHelper.ToolTip(PluginText.T("stashutility.tablet.god_tooltip", "A God mod immediately flags the tablet as Good/Great, ignoring any Bad mods."));
+
+            if ((isGood || isGod) && mod.MinRoll != mod.MaxRoll)
+            {
+                if (!profile.ModRequiredMinRolls.ContainsKey(mod.Id))
+                    profile.ModRequiredMinRolls[mod.Id] = mod.MinRoll;
+                float requiredRoll = profile.ModRequiredMinRolls[mod.Id];
+                ImGui.Indent(20f);
+                int intRoll = (int)requiredRoll;
+                ImGui.SetNextItemWidth(150f);
+                string formatStr = mod.Name.Contains("%") ? "%d%%" : "%d";
+                if (ImGui.SliderInt($"Req. Min Roll##min_{tabId}_{mod.Id}", ref intRoll, (int)mod.MinRoll, (int)mod.MaxRoll, formatStr))
+                {
+                    profile.ModRequiredMinRolls[mod.Id] = (float)intRoll;
+                    SaveSettings();
+                }
+                ImGui.Unindent(20f);
+            }
+            ImGui.Separator();
         }
     }
 }

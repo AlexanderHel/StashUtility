@@ -132,5 +132,27 @@ namespace StashUtility
         // Debug Probe Mode
         public bool EnableDebugProbe = false;
         public bool EnableMerchantPurchasePanel = false;
+
+        public static readonly string[] TabletTypes = new[]
+        {
+            "Breach Tablet",
+            "Expedition Tablet",
+            "Delirium Tablet",
+            "Ritual Tablet",
+            "Irradiated Tablet",
+            "Overseer Tablet",
+            "Abyss Tablet",
+            "Temple Tablet"
+        };
+
+        public Dictionary<string, TabletProfile> TabletProfiles = new();
+    }
+
+    public class TabletProfile
+    {
+        public List<string> GoodModPatterns = new();
+        public List<string> BadModPatterns = new();
+        public List<string> GodModPatterns = new();
+        public Dictionary<string, float> ModRequiredMinRolls = new();
     }
 }
