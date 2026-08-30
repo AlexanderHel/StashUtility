@@ -2093,23 +2093,58 @@ namespace StashUtility
             if (string.IsNullOrEmpty(gameModName) || def == null) return false;
 
             string cleanGame = gameModName.ToLowerInvariant();
-            string gameModId = def.GameModId ?? "";
-            string defId = def.Id ?? "";
-            string defName = def.Name ?? "";
+            string gameModId = (def.GameModId ?? "").ToLowerInvariant();
+            string defId = (def.Id ?? "").ToLowerInvariant();
+            string defName = (def.Name ?? "").ToLowerInvariant();
 
-            // 1. Exact GameModId match (e.g. gameModName "JewelSpellCriticalChance" == def.GameModId "JewelSpellCriticalChance")
-            if (!string.IsNullOrEmpty(gameModId) && cleanGame.Equals(gameModId, StringComparison.OrdinalIgnoreCase))
+            // Category mismatch guards: prevent matching e.g. "Spell Damage" to "Critical Spell Damage"
+            bool gameHasCrit = cleanGame.Contains("crit");
+            bool defHasCrit = gameModId.Contains("crit") || defName.Contains("crit");
+            if (defHasCrit != gameHasCrit) return false;
+
+            bool gameHasSpeed = cleanGame.Contains("speed");
+            bool defHasSpeed = gameModId.Contains("speed") || defName.Contains("speed");
+            if (defHasSpeed != gameHasSpeed) return false;
+
+            bool gameHasMinion = cleanGame.Contains("minion");
+            bool defHasMinion = gameModId.Contains("minion") || defName.Contains("minion") || defId.Contains("minion");
+            if (defHasMinion != gameHasMinion) return false;
+
+            bool gameHasCurse = cleanGame.Contains("curse");
+            bool defHasCurse = gameModId.Contains("curse") || defName.Contains("curse") || defId.Contains("curse");
+            if (defHasCurse != gameHasCurse) return false;
+
+            // Weapon subtype guards: prevent matching weapon-specific mods (e.g. Spear) to generic attack mods
+            string[] weaponSubtypes = new[] { "spear", "bow", "crossbow", "mace", "flail", "staff", "quarterstaff", "dagger", "sword", "axe", "wand", "shield", "sceptre" };
+            foreach (var wp in weaponSubtypes)
             {
-                return true;
+                bool gameHasWp = cleanGame.Contains(wp);
+                bool defHasWp = gameModId.Contains(wp) || defId.Contains(wp) || defName.Contains(wp);
+                if (gameHasWp != defHasWp) return false;
+            }
+
+            // 1. Exact or substring GameModId match
+            if (!string.IsNullOrEmpty(gameModId))
+            {
+                if (cleanGame.Equals(gameModId, StringComparison.OrdinalIgnoreCase) ||
+                    cleanGame.Contains(gameModId, StringComparison.OrdinalIgnoreCase) ||
+                    gameModId.Contains(cleanGame, StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
             }
 
             // 2. Direct poe2db ID match
-            if (!string.IsNullOrEmpty(defId) && (cleanGame.Equals(defId, StringComparison.OrdinalIgnoreCase) || cleanGame.Contains(defId, StringComparison.OrdinalIgnoreCase)))
+            if (!string.IsNullOrEmpty(defId))
             {
-                return true;
+                if (cleanGame.Equals(defId, StringComparison.OrdinalIgnoreCase) ||
+                    cleanGame.Contains(defId, StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
             }
 
-            // 3. Mod Title match (e.g. "Sacrificial", "Mystic", "of Annihilating", "of Unmaking")
+            // 3. Mod Title match (e.g. "Sacrificial", "Mystic", "of Annihilating", "of Unmaking", "Combat")
             string modTitle = defName.Split('(')[0].Trim();
             if (modTitle.Length > 2)
             {
@@ -2125,6 +2160,26 @@ namespace StashUtility
                 }
             }
 
+            // 4. Core mod keyword matching (strip "Jewel" prefix)
+            string coreGameMod = cleanGame.StartsWith("jewel") ? cleanGame.Substring(5) : cleanGame;
+            string coreGameModId = gameModId.StartsWith("jewel") ? gameModId.Substring(5) : gameModId;
+
+            if (!string.IsNullOrEmpty(coreGameModId) && coreGameModId.Length > 2)
+            {
+                if (coreGameMod.Contains(coreGameModId, StringComparison.OrdinalIgnoreCase) ||
+                    coreGameModId.Contains(coreGameMod, StringComparison.OrdinalIgnoreCase))
+                {
+                    return true;
+                }
+            }
+
+            // 5. Match core game mod phrase against def.Name description
+            string cleanDefNameAlpha = System.Text.RegularExpressions.Regex.Replace(defName, @"[^a-z0-9]", "");
+            if (coreGameMod.Length > 3 && cleanDefNameAlpha.Contains(coreGameMod, StringComparison.OrdinalIgnoreCase))
+            {
+                return true;
+            }
+
             return false;
         }
 
@@ -2136,10 +2191,11 @@ namespace StashUtility
 
             var name = baseComponent.BaseItemName;
             var path = item.Path;
+            var internalNameStr = baseComponent.InternalName;
 
             bool isWaystone = (!string.IsNullOrEmpty(name) && name.Contains("Waystone")) || path.Contains("MapKey", StringComparison.OrdinalIgnoreCase) || path.Contains("Waystone", StringComparison.OrdinalIgnoreCase);
             bool isTablet = (!string.IsNullOrEmpty(name) && name.Contains("Tablet")) || path.Contains("TowerAugment", StringComparison.OrdinalIgnoreCase) || path.Contains("Tablet", StringComparison.OrdinalIgnoreCase);
-            bool isJewel = (!string.IsNullOrEmpty(name) && (name.Contains("Jewel") || name == "Sapphire" || name == "Ruby" || name == "Emerald" || name == "Diamond" || name.Contains("Time-Lost"))) || path.Contains("Metadata/Items/Jewels", StringComparison.OrdinalIgnoreCase) || path.Contains("Jewel", StringComparison.OrdinalIgnoreCase);
+            bool isJewel = (!string.IsNullOrEmpty(name) && (name.Contains("Jewel") || name == "Sapphire" || name == "Ruby" || name == "Emerald" || name == "Diamond" || name.Contains("Time-Lost"))) || path.Contains("Metadata/Items/Jewels", StringComparison.OrdinalIgnoreCase) || path.Contains("Jewel", StringComparison.OrdinalIgnoreCase) || (!string.IsNullOrEmpty(internalNameStr) && internalNameStr.Contains("Jewel", StringComparison.OrdinalIgnoreCase));
 
             if (!isWaystone && !isTablet && !isJewel) return;
 
@@ -2388,13 +2444,28 @@ namespace StashUtility
                 }
                 else if (isJewel)
                 {
+                    string itemPath = path ?? "";
+                    string itemName = name ?? "";
+                    string combinedInfo = $"{itemName} {internalNameStr} {itemPath}";
+
+                    bool isTimeLost = combinedInfo.Contains("Time-Lost", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("TimeLost", StringComparison.OrdinalIgnoreCase);
+
                     string categoryKey = "Sapphire";
-                    if (!string.IsNullOrEmpty(name))
+                    if (combinedInfo.Contains("Emerald", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("JewelDex", StringComparison.OrdinalIgnoreCase))
                     {
-                        if (name.Contains("Sapphire")) categoryKey = name.Contains("Time-Lost") ? "Time-Lost Sapphire" : "Sapphire";
-                        else if (name.Contains("Ruby")) categoryKey = name.Contains("Time-Lost") ? "Time-Lost Ruby" : "Ruby";
-                        else if (name.Contains("Emerald")) categoryKey = name.Contains("Time-Lost") ? "Time-Lost Emerald" : "Emerald";
-                        else if (name.Contains("Diamond")) categoryKey = name.Contains("Time-Lost") ? "Time-Lost Diamond" : "Diamond";
+                        categoryKey = isTimeLost ? "Time-Lost Emerald" : "Emerald";
+                    }
+                    else if (combinedInfo.Contains("Ruby", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("JewelStr", StringComparison.OrdinalIgnoreCase))
+                    {
+                        categoryKey = isTimeLost ? "Time-Lost Ruby" : "Ruby";
+                    }
+                    else if (combinedInfo.Contains("Sapphire", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("JewelInt", StringComparison.OrdinalIgnoreCase))
+                    {
+                        categoryKey = isTimeLost ? "Time-Lost Sapphire" : "Sapphire";
+                    }
+                    else if (combinedInfo.Contains("Diamond", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("JewelStat", StringComparison.OrdinalIgnoreCase) || combinedInfo.Contains("JewelAll", StringComparison.OrdinalIgnoreCase))
+                    {
+                        categoryKey = isTimeLost ? "Time-Lost Diamond" : "Diamond";
                     }
 
                     bool satisfiesAnyGroup = false;
