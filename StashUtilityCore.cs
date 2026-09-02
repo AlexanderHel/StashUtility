@@ -2164,18 +2164,22 @@ namespace StashUtility
             string coreGameMod = cleanGame.StartsWith("jewel") ? cleanGame.Substring(5) : cleanGame;
             string coreGameModId = gameModId.StartsWith("jewel") ? gameModId.Substring(5) : gameModId;
 
-            if (!string.IsNullOrEmpty(coreGameModId) && coreGameModId.Length > 2)
+            // Normalize multiplier / damage / bonus synonyms for critical damage matching
+            string normCoreGameMod = coreGameMod.Replace("multiplier", "damage").Replace("multi", "damage");
+            string normCoreGameModId = coreGameModId.Replace("multiplier", "damage").Replace("multi", "damage");
+
+            if (!string.IsNullOrEmpty(normCoreGameModId) && normCoreGameModId.Length > 2)
             {
-                if (coreGameMod.Contains(coreGameModId, StringComparison.OrdinalIgnoreCase) ||
-                    coreGameModId.Contains(coreGameMod, StringComparison.OrdinalIgnoreCase))
+                if (normCoreGameMod.Contains(normCoreGameModId, StringComparison.OrdinalIgnoreCase) ||
+                    normCoreGameModId.Contains(normCoreGameMod, StringComparison.OrdinalIgnoreCase))
                 {
                     return true;
                 }
             }
 
             // 5. Match core game mod phrase against def.Name description
-            string cleanDefNameAlpha = System.Text.RegularExpressions.Regex.Replace(defName, @"[^a-z0-9]", "");
-            if (coreGameMod.Length > 3 && cleanDefNameAlpha.Contains(coreGameMod, StringComparison.OrdinalIgnoreCase))
+            string cleanDefNameAlpha = System.Text.RegularExpressions.Regex.Replace(defName, @"[^a-z0-9]", "").Replace("multiplier", "damage").Replace("multi", "damage");
+            if (normCoreGameMod.Length > 3 && cleanDefNameAlpha.Contains(normCoreGameMod, StringComparison.OrdinalIgnoreCase))
             {
                 return true;
             }
