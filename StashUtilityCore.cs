@@ -811,43 +811,18 @@ namespace StashUtility
                             {
                                 var profile = Settings.TabletProfiles[tabletType];
 
-                                Func<Models.TabletMod, bool> filterFunc;
-                                if (tabletType == "Breach Tablet")
+                                Func<Models.TabletMod, bool> filterFunc = tabletType switch
                                 {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Breach", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Expedition Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Expedition", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Delirium Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Delirium", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Ritual Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Ritual", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Abyss Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Abyss", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Temple Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Incursion", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Overseer Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Boss", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else if (tabletType == "Irradiated Tablet")
-                                {
-                                    filterFunc = m => IsGeneralMod(m) || m.Id.Contains("Irradiated", StringComparison.OrdinalIgnoreCase);
-                                }
-                                else
-                                {
-                                    filterFunc = m => IsGeneralMod(m);
-                                }
+                                    "Breach Tablet" => m => m.Category == "General" || m.Category == "Breach",
+                                    "Expedition Tablet" => m => m.Category == "General" || m.Category == "Expedition",
+                                    "Delirium Tablet" => m => m.Category == "General" || m.Category == "Delirium",
+                                    "Ritual Tablet" => m => m.Category == "General" || m.Category == "Ritual",
+                                    "Abyss Tablet" => m => m.Category == "General" || m.Category == "Abyss",
+                                    "Temple Tablet" => m => m.Category == "General" || m.Category == "Temple" || m.Category == "Incursion",
+                                    "Overseer Tablet" => m => m.Category == "General" || m.Category == "Overseer",
+                                    "Irradiated Tablet" => m => m.Category == "General" || m.Category == "Irradiated",
+                                    _ => m => m.Category == "General"
+                                };
 
                                 var tabMods = Data.ModDatabase.AllTabletMods.Where(filterFunc).ToList();
 
@@ -2375,7 +2350,8 @@ namespace StashUtility
                         {
                             var def = Data.ModDatabase.AllTabletMods
                                 .OrderByDescending(d => d.Id.Length)
-                                .FirstOrDefault(d => mod.name.Contains(d.Id, StringComparison.OrdinalIgnoreCase));
+                                .FirstOrDefault(d => mod.name.Contains(d.Id, StringComparison.OrdinalIgnoreCase)
+                                    || (d.Id.StartsWith("Tower", StringComparison.OrdinalIgnoreCase) && mod.name.Contains(d.Id.Substring(5), StringComparison.OrdinalIgnoreCase)));
 
                             if (def != null)
                             {
