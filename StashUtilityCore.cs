@@ -1473,12 +1473,12 @@ namespace StashUtility
                         spDebug.Status = $"StashTabsContainer path resolution failed for path: {spDebug.StashTabsPath}";
                     }
 
-                    // 3. Process Character Inventory Panel if open: RightPanel -> 5 -> 36
+                    // 3. Process Character Inventory Panel if open: RightPanel -> 5 -> 39
                     if (gameUi.RightPanel.Address != IntPtr.Zero && IsElementVisible(gameUi.RightPanel.Address))
                     {
                         var inventoryPanelSP = ResolvePath(gameUi.RightPanel.Address, new int[] { 5 });
                         var inventoryGridRoot = (inventoryPanelSP != IntPtr.Zero && IsElementVisible(inventoryPanelSP))
-                            ? ResolvePath(inventoryPanelSP, new int[] { 36 })
+                            ? ResolvePath(inventoryPanelSP, new int[] { 39 })
                             : IntPtr.Zero;
                         if (inventoryGridRoot != IntPtr.Zero)
                         {
@@ -1565,12 +1565,7 @@ namespace StashUtility
                         if (!UiElementBaseFuncs.IsVisibleChecker(slotOff.Flags)) continue;
 
                         // Retrieve screen bounds for slot
-                        var el = PluginUiElementReflection.CreateUiElement(slot, this.currentUiParentsObj);
-                        if (el == null) continue;
-
-                        var pos = (Vector2)PluginUiElementReflection.UiElementPositionProperty!.GetValue(el)!;
-                        var size = (Vector2)PluginUiElementReflection.UiElementSizeProperty!.GetValue(el)!;
-                        if (size.X <= 0f || pos == Vector2.Zero) continue;
+                        if (!PluginUiElementReflection.TryGetAbsoluteRect(slot, out var pos, out var size) || pos == Vector2.Zero) continue;
 
                         // Scan slot for item entity
                         var itemAddr = GetItemAddressFromElement(slot);
@@ -1611,12 +1606,7 @@ namespace StashUtility
                     if (!UiElementBaseFuncs.IsVisibleChecker(slotOff.Flags)) continue;
 
                     // Retrieve screen bounds for slot
-                    var el = PluginUiElementReflection.CreateUiElement(slot, this.currentUiParentsObj);
-                    if (el == null) continue;
-
-                    var pos = (Vector2)PluginUiElementReflection.UiElementPositionProperty!.GetValue(el)!;
-                    var size = (Vector2)PluginUiElementReflection.UiElementSizeProperty!.GetValue(el)!;
-                    if (size.X <= 0f || pos == Vector2.Zero) continue;
+                    if (!PluginUiElementReflection.TryGetAbsoluteRect(slot, out var pos, out var size) || pos == Vector2.Zero) continue;
 
                     // Scan slot for item entity
                     var itemAddr = GetItemAddressFromElement(slot);
@@ -1645,12 +1635,7 @@ namespace StashUtility
                 if (!UiElementBaseFuncs.IsVisibleChecker(slotOff.Flags)) continue;
 
                 // Retrieve screen bounds for slot
-                var el = PluginUiElementReflection.CreateUiElement(slot, this.currentUiParentsObj);
-                if (el == null) continue;
-
-                var pos = (Vector2)PluginUiElementReflection.UiElementPositionProperty!.GetValue(el)!;
-                var size = (Vector2)PluginUiElementReflection.UiElementSizeProperty!.GetValue(el)!;
-                if (size.X <= 0f || pos == Vector2.Zero) continue;
+                if (!PluginUiElementReflection.TryGetAbsoluteRect(slot, out var pos, out var size) || pos == Vector2.Zero) continue;
 
                 // Scan slot for item entity
                 var itemAddr = GetItemAddressFromElement(slot);
@@ -1839,14 +1824,7 @@ namespace StashUtility
                 bool localVis = UiElementBaseFuncs.IsVisibleChecker(off.Flags);
                 bool fullVis = IsElementVisible(tab);
 
-                var el = PluginUiElementReflection.CreateUiElement(tab, this.currentUiParentsObj);
-                Vector2 size = Vector2.Zero;
-                Vector2 pos = Vector2.Zero;
-                if (el != null)
-                {
-                    size = (Vector2)PluginUiElementReflection.UiElementSizeProperty!.GetValue(el)!;
-                    pos = (Vector2)PluginUiElementReflection.UiElementPositionProperty!.GetValue(el)!;
-                }
+                PluginUiElementReflection.TryGetAbsoluteRect(tab, out var pos, out var size);
 
                 debugTabsList.Add($"[{i}] 0x{tab.ToInt64():X} | LVis:{localVis} | FVis:{fullVis} | Sz:{(int)size.X}x{(int)size.Y} | Pos:{(int)pos.X},{(int)pos.Y}");
 
@@ -2034,26 +2012,20 @@ namespace StashUtility
             if (address == IntPtr.Zero) return;
             try
             {
-                var el = PluginUiElementReflection.CreateUiElement(address, this.currentUiParentsObj ?? this.uiParentsObj);
-                if (el != null)
+                if (PluginUiElementReflection.TryGetAbsoluteRect(address, out var pos, out var size) && pos != Vector2.Zero)
                 {
-                    var pos = (Vector2)PluginUiElementReflection.UiElementPositionProperty!.GetValue(el)!;
-                    var size = (Vector2)PluginUiElementReflection.UiElementSizeProperty!.GetValue(el)!;
-                    if (size.X > 0f && pos != Vector2.Zero)
-                    {
-                        ImGui.GetForegroundDrawList().AddRect(
-                            pos,
-                            pos + size,
-                            ImGuiHelper.Color(color),
-                            0f,
-                            ImDrawFlags.RoundCornersNone,
-                            3.0f
-                        );
+                    ImGui.GetForegroundDrawList().AddRect(
+                        pos,
+                        pos + size,
+                        ImGuiHelper.Color(color),
+                        0f,
+                        ImDrawFlags.RoundCornersNone,
+                        3.0f
+                    );
 
-                        if (indexLabel >= 0)
-                        {
-                            ImGui.GetForegroundDrawList().AddText(pos, ImGuiHelper.Color(color), $"{indexLabel}");
-                        }
+                    if (indexLabel >= 0)
+                    {
+                        ImGui.GetForegroundDrawList().AddText(pos, ImGuiHelper.Color(color), $"{indexLabel}");
                     }
                 }
             }
@@ -2238,12 +2210,17 @@ namespace StashUtility
                 explicitModsCount = modsComponent.ExplicitMods.Count;
                 revives = Math.Max(0, Math.Min(5, 6 - explicitModsCount));
                 var statsFromMods = GetStatsFromMods(modsComponent);
-                bool hasMemoryStats = statsFromMods.Count > 0;
-                if (statsFromMods.TryGetValue((GameStats)8210, out var rawDropChance)) sumDropChance = rawDropChance;
-                if (statsFromMods.TryGetValue((GameStats)8206, out var rawRarity)) sumRarity = rawRarity;
-                if (statsFromMods.TryGetValue((GameStats)8207, out var rawPackSize)) sumPackSize = rawPackSize;
-                if (statsFromMods.TryGetValue((GameStats)8208, out var rawMonsterRarity)) sumMonstRarity = rawMonsterRarity;
-                if (statsFromMods.TryGetValue((GameStats)8209, out var rawMonsterEffectiveness)) sumEffect = rawMonsterEffectiveness;
+                bool hasDropChance = statsFromMods.TryGetValue((GameStats)8106, out var rawDropChance);
+                bool hasRarity = statsFromMods.TryGetValue((GameStats)8102, out var rawRarity);
+                bool hasPackSize = statsFromMods.TryGetValue((GameStats)8103, out var rawPackSize);
+                bool hasMonsterRarity = statsFromMods.TryGetValue((GameStats)8104, out var rawMonsterRarity);
+                bool hasMonsterEffectiveness = statsFromMods.TryGetValue((GameStats)8105, out var rawMonsterEffectiveness);
+                bool hasMemoryStats = hasDropChance || hasRarity || hasPackSize || hasMonsterRarity || hasMonsterEffectiveness;
+                if (hasDropChance) sumDropChance = rawDropChance;
+                if (hasRarity) sumRarity = rawRarity;
+                if (hasPackSize) sumPackSize = rawPackSize;
+                if (hasMonsterRarity) sumMonstRarity = rawMonsterRarity;
+                if (hasMonsterEffectiveness) sumEffect = rawMonsterEffectiveness;
 
                 int quality = 0;
                 var field = typeof(Entity).GetField("componentAddresses", BindingFlags.Instance | BindingFlags.NonPublic);
@@ -2790,56 +2767,24 @@ namespace StashUtility
             return 0;
         }
 
+        private const int UiElementItemAddressOffset = 0x4E0;
+
         private IntPtr GetItemAddressFromElement(IntPtr elementAddr)
         {
             if (elementAddr == IntPtr.Zero) return IntPtr.Zero;
 
-            for (int offset = Settings.ScanStartOffset; offset + 8 <= Settings.ScanEndOffset; offset += 8)
+            if (TryReadMemory<IntPtr>(elementAddr + UiElementItemAddressOffset, out var cand) &&
+                IsValidItemEntity(cand))
             {
-                if (TryReadMemory<IntPtr>(elementAddr + offset, out var cand))
-                {
-                    if (IsValidItemEntity(cand))
-                    {
-                        return cand;
-                    }
-                }
+                return cand;
             }
+
             return IntPtr.Zero;
         }
 
         private bool IsValidItemEntity(IntPtr address)
         {
-            if (address == IntPtr.Zero || (ulong)address.ToInt64() < 0x10000 || (ulong)address.ToInt64() > 0x7FFFFFFFFFFF)
-            {
-                return false;
-            }
-
-            try
-            {
-                if (!TryReadMemory<IntPtr>(address + 0x08, out var detailsPtr))
-                {
-                    return false;
-                }
-                if (detailsPtr == IntPtr.Zero || (ulong)detailsPtr.ToInt64() < 0x10000 || (ulong)detailsPtr.ToInt64() > 0x7FFFFFFFFFFF)
-                {
-                    return false;
-                }
-
-                if (!TryReadMemory<StdWString>(detailsPtr + 0x08, out var nativeContainer))
-                {
-                    return false;
-                }
-                var path = ReadStdWString(nativeContainer);
-                if (path.StartsWith("Metadata/Items", StringComparison.Ordinal))
-                {
-                    return true;
-                }
-            }
-            catch
-            {
-                // Ignored
-            }
-            return false;
+            return PluginUiElementReflection.TryValidateItemAddress(address, out _, out _);
         }
 
         private Item ReadFreshItem(IntPtr itemAddress)
