@@ -1,0 +1,12 @@
+{
+  "name": "StashUtility",
+  "version": "1.8.0",
+  "author": "AlexanderHel",
+  "description": "Utility for managing and filtering waystones, precursor tablets, and jewels in your stash.",
+  "repository": "https://github.com/AlexanderHel/StashUtility",
+  "gameHelper": {
+    "min": "3.0.8",
+    "max": ""
+  },
+  "conflicts": []
+}

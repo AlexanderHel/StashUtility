@@ -36,8 +36,12 @@ jobs:
       - name: Package Release
         run: |
           mkdir -p release/StashUtility
-          cp GameHelper2/Plugins/StashUtility/bin/Release/net10.0-windows/win-x64/StashUtility.dll release/StashUtility/
-          cp GameHelper2/Plugins/StashUtility/bin/Release/net10.0-windows/win-x64/StashUtility.pdb release/StashUtility/
+          OUT="GameHelper2/Plugins/StashUtility/bin/Release/net10.0-windows/win-x64"
+          cp "$OUT/StashUtility.dll" release/StashUtility/
+          cp "$OUT/StashUtility.pdb" release/StashUtility/
+          cp "$OUT/plugin.json" release/StashUtility/
+          if [ -d "$OUT/Data" ]; then cp -r "$OUT/Data" release/StashUtility/; fi
+          if [ -d "$OUT/Localization" ]; then cp -r "$OUT/Localization" release/StashUtility/; fi
           cd release
           zip -r ../StashUtility.zip StashUtility
 
