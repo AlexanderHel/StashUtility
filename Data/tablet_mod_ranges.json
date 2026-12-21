@@ -6,7 +6,7 @@
     "unit_values": "percent | flat | seconds | none",
     "id_note": "id is the internal mod id (matched to the plugin catalog). The additional-X family and Ritual Rare/Magic naming are best-effort and should be confirmed against the in-game debug dump, which reports the real mod id per line.",
     "types_note": "Real in-game tablet types (0.5+): overseer, temple, abyss, breach, delirium, ritual, expedition, plus the generic Precursor Tablet and the unique tablets (Irradiated tablets exist only as uniques).",
-    "count": 96
+    "count": 86
   },
   "mods": [
     {
@@ -31,7 +31,7 @@
       "min": 1,
       "max": 1,
       "unit": "percent",
-      "text": "% increased Quantity of Waystones found in Map Map is inhabited by 1 additional Rogue Exiles"
+      "text": "Map is inhabited by 1 additional Rogue Exiles"
     },
     {
       "id": "TowerAdditionalAzmeriWisp",
@@ -111,7 +111,7 @@
       "min": 12,
       "max": 26,
       "unit": "percent",
-      "text": "Delirium Fog in Map spawns  increased MirrorShards"
+      "text": "Delirium Fog in Map spawns increased Mirror Shards"
     },
     {
       "id": "TowerMapBossExperience",
@@ -135,7 +135,7 @@
       "min": 1,
       "max": 1,
       "unit": "percent",
-      "text": "% increased Quantity of Waystones found in Map Map contains 1 additional Azmeri Spirits"
+      "text": "Map contains 1 additional Azmeri Spirits"
     },
     {
       "id": "TowerMapBossAdditionalEssence",
@@ -143,7 +143,7 @@
       "min": 1,
       "max": 1,
       "unit": "percent",
-      "text": "Map contains 1 additional Essences % increased Quantity of Waystones found in Map"
+      "text": "Map contains 1 additional Essences"
     },
     {
       "id": "TowerAdditionalEssence",
@@ -167,7 +167,7 @@
       "min": 1,
       "max": 1,
       "unit": "percent",
-      "text": "% reduced Pack Size in Map % increased Quantity of Waystones found in Map Map contains 1 additional Shrines"
+      "text": "Map contains 1 additional Shrines"
     },
     {
       "id": "TowerMapBossAdditionalStrongbox",
@@ -183,7 +183,7 @@
       "min": 1,
       "max": 1,
       "unit": "percent",
-      "text": "% reduced Pack Size in Map % increased Quantity of Waystones found in Map Map contains 1 additional Strongboxes"
+      "text": "Map contains 1 additional Strongboxes"
     },
     {
       "id": "TowerRitualOmenChance",
@@ -386,18 +386,10 @@
       "text": "Abyssal Monsters have  increased Effectiveness for each closed Pit, up to 100%"
     },
     {
-      "id": "TowerAbyssEnhancedMonstersPerChasm",
-      "affix": "suffix",
-      "min": 0,
-      "max": 0,
-      "unit": "none",
-      "text": "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit"
-    },
-    {
       "id": "TowerAbyssRareMonsterIncrease",
       "affix": "suffix",
-      "min": 1,
-      "max": 2,
+      "min": 2,
+      "max": 3,
       "unit": "flat",
       "text": "additional Rare Monsters are spawned from Abysses in Map"
     },
@@ -421,7 +413,7 @@
       "id": "TowerBreachAdditionalRares",
       "affix": "suffix",
       "min": 1,
-      "max": 3,
+      "max": 2,
       "unit": "flat",
       "text": "Unstable Breaches in Map spawn additional Rare Monsters when Stabilised"
     },
@@ -469,7 +461,7 @@
       "id": "TowerMapAdditionalModifier",
       "affix": "suffix",
       "min": 1,
-      "max": 2,
+      "max": 1,
       "unit": "flat",
       "text": "Map has additional random Modifiers"
     },
@@ -522,28 +514,12 @@
       "text": "Map has  increased chance to contain Shrines"
     },
     {
-      "id": "TowerRareAdditionalModChance",
-      "affix": "suffix",
-      "min": 50,
-      "max": 80,
-      "unit": "percent",
-      "text": "Rare Monsters in Map have a  Surpassing chance to have an additional Modifier"
-    },
-    {
       "id": "TowerMapDroppedMapsIncrease",
       "affix": "suffix",
       "min": 30,
       "max": 40,
       "unit": "percent",
       "text": "increased Quantity of Waystones found in Map"
-    },
-    {
-      "id": "TowerExpeditionRelicModEffect",
-      "affix": "suffix",
-      "min": 12,
-      "max": 18,
-      "unit": "percent",
-      "text": "increased Effect of Expedition Remnants in Map"
     },
     {
       "id": "TowerDeliriumRareMonsterPause",
@@ -669,7 +645,7 @@
       "id": "TowerExpeditionFrozenBosses",
       "affix": "suffix",
       "min": 1,
-      "max": 2,
+      "max": 1,
       "unit": "flat",
       "text": "Expeditions contain Additional Bosses encased in ice in Map"
     },
@@ -712,46 +688,6 @@
       "max": 35,
       "unit": "percent",
       "text": "Verisium Remnants have chance to add an additional Runic Modifier in Map"
-    },
-    {
-      "id": "TowerExpeditionRelicModEffect",
-      "affix": "suffix",
-      "min": 12,
-      "max": 18,
-      "unit": "percent",
-      "text": "increased Effect of Expedition Remnants in Map"
-    },
-    {
-      "id": "TowerExpeditionRareMonsters",
-      "affix": "suffix",
-      "min": 25,
-      "max": 40,
-      "unit": "percent",
-      "text": "increased number of Rare Expedition Monsters in Map"
-    },
-    {
-      "id": "TowerExpeditionRelicIncrease",
-      "affix": "suffix",
-      "min": 1,
-      "max": 2,
-      "unit": "flat",
-      "text": "Expeditions in Map have +Remnants"
-    },
-    {
-      "id": "TowerExpeditionExplosionPlacement",
-      "affix": "suffix",
-      "min": 15,
-      "max": 30,
-      "unit": "percent",
-      "text": "increased Expedition Explosive Placement Range in Map"
-    },
-    {
-      "id": "TowerExpeditionArtifactIncrease",
-      "affix": "suffix",
-      "min": 15,
-      "max": 30,
-      "unit": "percent",
-      "text": "increased quantity of Expedition Artifacts dropped by Monsters in Map"
     },
     {
       "id": "TowerBreachMonsterQuantity",

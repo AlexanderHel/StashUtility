@@ -41,6 +41,7 @@ namespace StashUtility.Data
              new WaystoneMod("MapPlayerCooldownRecovery", "Players have % less Cooldown Recovery Rate") { ItemRarity = 12, WaystoneDropChance = 15 },
              new WaystoneMod("MapMonstersBaseSelfCriticalMultiplier", "Monsters take % reduced Extra Damage from Critical Hits") { MonsterRarity = 18, WaystoneDropChance = 10 },
              new WaystoneMod("MapMonstersCurseEffectOnSelf", "% less effect of Curses on Monsters") { ItemRarity = 10, WaystoneDropChance = 10 },
+             new WaystoneMod("MapMonsterRareAdditionalModifier", "Rare Monsters have # additional Modifiers") { WaystoneDropChance = 10 },
         };
 
         public static readonly List<TabletMod> AllTabletMods = new()
@@ -56,23 +57,22 @@ namespace StashUtility.Data
             new TabletMod("TowerExperienceGainIncrease", "% increased Experience gain in Map", "prefix", "General") { MinRoll = 12, MaxRoll = 18 },
             new TabletMod("TowerRareChestCount", "Map contains additional Rare Chests", "prefix", "General") { MinRoll = 2, MaxRoll = 3 },
             new TabletMod("TowerAdditionalStoneCircle", "Map contains an additional Summoning Circle", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
-            new TabletMod("TowerAdditionalExile", "% increased Quantity of Waystones found in Map Map is inhabited by an additional Rogue Exile", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
-            new TabletMod("TowerMapBossAdditionalSpirit", "% increased Quantity of Waystones found in Map Map contains an additional Azmeri Spirit", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
-            new TabletMod("TowerMapBossAdditionalEssence", "Map contains an additional Essence % increased Quantity of Waystones found in Map", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
+            new TabletMod("TowerAdditionalExile", "Map is inhabited by an additional Rogue Exile", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
+            new TabletMod("TowerMapBossAdditionalSpirit", "Map contains an additional Azmeri Spirit", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
+            new TabletMod("TowerMapBossAdditionalEssence", "Map contains an additional Essence", "prefix", "General") { MinRoll = 1, MaxRoll = 1 },
 
             // --- Universal Base Suffixes (General) ---
             new TabletMod("TowerMapDroppedMapsIncrease", "% increased Quantity of Waystones found in Map", "suffix", "General") { MinRoll = 30, MaxRoll = 40 },
             new TabletMod("TowerAdditionalShrineChance", "Map has % increased chance to contain Shrines", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
-            new TabletMod("TowerAdditionalShrine", "% reduced Pack Size in Map % increased Quantity of Waystones found in Map Map contains an additional Shrine", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
+            new TabletMod("TowerAdditionalShrine", "Map contains an additional Shrine", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
             new TabletMod("TowerAdditionalStrongboxChance", "Map has % increased chance to contain Strongboxes", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
-            new TabletMod("TowerAdditionalStrongbox", "% reduced Pack Size in Map % increased Quantity of Waystones found in Map Map contains an additional Strongbox", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
+            new TabletMod("TowerAdditionalStrongbox", "Map contains an additional Strongbox", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
             new TabletMod("TowerAdditionalEssenceChance", "Map has % increased chance to contain Essences", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
             new TabletMod("TowerAdditionalSpiritChance", "Map has % increased chance to contain Azmeri Spirits", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
             new TabletMod("TowerAdditionalExileChance", "Map has % increased chance to contain Rogue Exiles", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
             new TabletMod("TowerStoneCircleChance", "Map has % increased chance to contain a Summoning Circle", "suffix", "General") { MinRoll = 70, MaxRoll = 100 },
-            new TabletMod("TowerMapAdditionalModifier", "Map has additional random Modifiers", "suffix", "General") { MinRoll = 1, MaxRoll = 2 },
+            new TabletMod("TowerMapAdditionalModifier", "Map has 1 additional random Modifiers", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
             new TabletMod("TowerMapAdditionalUniqueMonsterModifier", "Unique Monsters have 1 additional Rare Modifiers", "suffix", "General") { MinRoll = 1, MaxRoll = 1 },
-            new TabletMod("TowerRareAdditionalModChance", "Rare Monsters in Map have a % Surpassing chance to have an additional Modifier", "suffix", "General") { MinRoll = 50, MaxRoll = 80 },
 
             // --- Overseer Tablet Specific Suffixes ---
             new TabletMod("TowerMapBossRarity", "% increased Rarity of Items dropped by Map Bosses", "suffix", "Overseer") { MinRoll = 35, MaxRoll = 60 },
@@ -98,7 +98,7 @@ namespace StashUtility.Data
             new TabletMod("TowerBreachWombgiftQuantity", "% increased Quantity of Wombgifts found in Map", "suffix", "Breach") { MinRoll = 30, MaxRoll = 60 },
             new TabletMod("TowerBreachWombgiftLevelChance", "Wombgifts have % chance to drop one Level higher in Map", "suffix", "Breach") { MinRoll = 10, MaxRoll = 30 },
             new TabletMod("TowerBreachBossChance", "Unstable Breaches in Map have % increased chance to contain Vruun, Marshal of Xesht", "suffix", "Breach") { MinRoll = 20, MaxRoll = 50 },
-            new TabletMod("TowerBreachAdditionalRares", "Unstable Breaches in Map spawn additional Rare Monsters when Stabilised", "suffix", "Breach") { MinRoll = 1, MaxRoll = 3 },
+            new TabletMod("TowerBreachAdditionalRares", "Unstable Breaches in Map spawn additional Rare Monsters when Stabilised", "suffix", "Breach") { MinRoll = 1, MaxRoll = 2 },
             new TabletMod("TowerBreachRareMonsterPotency", "% increased Effectiveness of Rare Breach Monsters in Map", "suffix", "Breach") { MinRoll = 5, MaxRoll = 20 },
             new TabletMod("TowerBreachMonsterQuantity", "Breaches in Map have % increased Pack Size", "suffix", "Breach") { MinRoll = 5, MaxRoll = 15 },
 
@@ -111,7 +111,7 @@ namespace StashUtility.Data
             new TabletMod("TowerDeliriumDoodadsIncrease", "Delirium Fog in Map spawns % increased Fracturing Mirrors", "suffix", "Delirium") { MinRoll = 15, MaxRoll = 30 },
             new TabletMod("TowerDeliriumRareMonsterPause", "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for seconds", "suffix", "Delirium") { MinRoll = 3, MaxRoll = 5 },
             new TabletMod("TowerDeliriumBossChance", "Delirium Encounters in Map are % more likely to spawn Unique Bosses", "suffix", "Delirium") { MinRoll = 15, MaxRoll = 30 },
-            new TabletMod("TowerDeliriumAdditionalShardsChance", "Delirium Fog in Map spawns % increased MirrorShards", "suffix", "Delirium") { MinRoll = 12, MaxRoll = 26 },
+            new TabletMod("TowerDeliriumAdditionalShardsChance", "Delirium Fog in Map spawns % increased Mirror Shards", "suffix", "Delirium") { MinRoll = 12, MaxRoll = 26 },
 
             // --- Ritual Tablet Specific Suffixes ---
             new TabletMod("TowerRitualTributeIncrease", "Monsters Sacrificed at Ritual Altars in Map grant % increased Tribute", "suffix", "Ritual") { MinRoll = 18, MaxRoll = 30 },
@@ -126,7 +126,7 @@ namespace StashUtility.Data
 
             // --- Abyss Tablet Specific Suffixes ---
             new TabletMod("TowerAbyssMonsterIncrease", "Abysses in Map spawn % increased Monsters", "suffix", "Abyss") { MinRoll = 20, MaxRoll = 30 },
-            new TabletMod("TowerAbyssRareMonsterIncrease", "additional Rare Monsters are spawned from Abysses in Map", "suffix", "Abyss") { MinRoll = 1, MaxRoll = 2 },
+            new TabletMod("TowerAbyssRareMonsterIncrease", "additional Rare Monsters are spawned from Abysses in Map", "suffix", "Abyss") { MinRoll = 2, MaxRoll = 3 },
             new TabletMod("TowerAbyssEffectivenessPerChasm", "Abyssal Monsters have % increased Effectiveness for each closed Pit, up to 100%", "suffix", "Abyss") { MinRoll = 8, MaxRoll = 12 },
             new TabletMod("TowerAbyssDepthsChance", "Abysses in Map have % increased chance to lead to an Abyssal Depths", "suffix", "Abyss") { MinRoll = 10, MaxRoll = 20 },
             new TabletMod("TowerAbyssAdditionalChance", "Map contains an additional Abyss", "suffix", "Abyss") { MinRoll = 1, MaxRoll = 1 },
@@ -134,7 +134,6 @@ namespace StashUtility.Data
             new TabletMod("TowerAbyss4AdditionalChance", "Map has % chance to contain four additional Abysses", "suffix", "Abyss") { MinRoll = 20, MaxRoll = 40 },
             new TabletMod("TowerAbyssExtraModifiers", "% increased chance for Abyssal monsters in Map to have Abyssal Modifiers", "suffix", "Abyss") { MinRoll = 20, MaxRoll = 30 },
             new TabletMod("TowerAbyssExtraTickets", "% increased chance for Desecrated Currency from Abysses in Map", "suffix", "Abyss") { MinRoll = 20, MaxRoll = 30 },
-            new TabletMod("TowerAbyssEnhancedMonstersPerChasm", "Abyssal Monsters in Map have increased Difficulty and Reward for each closed Pit", "suffix", "Abyss"),
 
             // --- Expedition Tablet Specific Suffixes ---
             new TabletMod("TowerExpeditionExplosionRadius", "% increased Expedition Explosive Area of Effect in Map", "suffix", "Expedition") { MinRoll = 5, MaxRoll = 10 },
@@ -144,17 +143,12 @@ namespace StashUtility.Data
             new TabletMod("TowerExpeditionUnearthedRares", "The first # unearthed Runic Monsters will be Rare Monsters in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
             new TabletMod("TowerExpeditionAdditionalSentinels", "Expeditions contain # Additional Verisium Sentries in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
             new TabletMod("TowerExpeditionIncreasedMonsterRarity", "% increased Expedition Monster Rarity in Map", "suffix", "Expedition") { MinRoll = 15, MaxRoll = 25 },
-            new TabletMod("TowerExpeditionFrozenBosses", "Expeditions contain # Additional Bosses encased in ice in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
+            new TabletMod("TowerExpeditionFrozenBosses", "Expeditions contain # Additional Bosses encased in ice in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 1 },
             new TabletMod("TowerExpeditionBuriedStrongboxes", "Expeditions contain # buried Strongboxes in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
             new TabletMod("TowerExpeditionVaalRemnants", "Expeditions contain # Vaal Relics in Map", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
             new TabletMod("TowerExpeditionChanceForVerisiumRemnant", "Expeditions have +% Surpassing chance to contain an additional Verisium Remnant", "suffix", "Expedition") { MinRoll = 30, MaxRoll = 40 },
             new TabletMod("TowerExpeditionChanceForTwinnedElites", "Expeditions have +% Surpassing chance to Duplicate Runic Monsters in Map", "suffix", "Expedition") { MinRoll = 30, MaxRoll = 40 },
             new TabletMod("TowerExpedition2RunicModPassoverChance", "Verisium Remnants have +% chance to add an additional Runic Modifier in Map", "suffix", "Expedition") { MinRoll = 25, MaxRoll = 35 },
-            new TabletMod("TowerExpeditionRelicModEffect", "% increased Effect of Expedition Remnants in Map", "suffix", "Expedition") { MinRoll = 12, MaxRoll = 18 },
-            new TabletMod("TowerExpeditionRareMonsters", "% increased number of Rare Expedition Monsters in Map", "suffix", "Expedition") { MinRoll = 25, MaxRoll = 40 },
-            new TabletMod("TowerExpeditionRelicIncrease", "Expeditions in Map have +Remnants", "suffix", "Expedition") { MinRoll = 1, MaxRoll = 2 },
-            new TabletMod("TowerExpeditionExplosionPlacement", "% increased Expedition Explosive Placement Range in Map", "suffix", "Expedition") { MinRoll = 15, MaxRoll = 30 },
-            new TabletMod("TowerExpeditionArtifactIncrease", "% increased quantity of Expedition Artifacts dropped by Monsters in Map", "suffix", "Expedition") { MinRoll = 15, MaxRoll = 30 },
         };
 
         public static readonly List<JewelMod> AllJewelMods = LoadJewelMods();

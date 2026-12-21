@@ -1,20 +1,20 @@
 [
   {
     "Id": "Jewel_Sapphire_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): (5—15)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): (8—12)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Sapphire_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): (5—15)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): (8—12)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAcrimonious"
   },
   {
@@ -37,84 +37,66 @@
   },
   {
     "Id": "Jewel_Sapphire_Chaotic_Prefix",
-    "Name": "Chaotic (Prefix): (7—13)% increased Chaos Damage",
+    "Name": "Chaotic (Prefix): (8—12)% increased Chaos Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 7.0,
-    "MaxRoll": 13.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelChaosDamage"
   },
   {
     "Id": "Jewel_Sapphire_of_Frost_Suffix",
-    "Name": "of Frost (Suffix): (15—25)% increased Chill Duration on Enemies",
+    "Name": "of Frost (Suffix): (16—24)% increased Chill Duration on Enemies",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelFrost"
   },
   {
     "Id": "Jewel_Sapphire_Chilling_Prefix",
-    "Name": "Chilling (Prefix): (5—15)% increased Cold Damage",
+    "Name": "Chilling (Prefix): (8—12)% increased Cold Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelColdDamage"
   },
   {
     "Id": "Jewel_Sapphire_Numbing_Prefix",
-    "Name": "Numbing (Prefix): Damage Penetrates (5—10)% Cold Resistance",
+    "Name": "Numbing (Prefix): Damage Penetrates (6—9)% Cold Resistance",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelNumbing"
   },
   {
     "Id": "Jewel_Sapphire_Necromantic_Prefix",
-    "Name": "Necromantic (Prefix): (10—20)% increased Damage if you have Consumed a Corpse Recently",
+    "Name": "Necromantic (Prefix): (12—18)% increased Damage if you have Consumed a Corpse Recently",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelNecromantic"
   },
   {
     "Id": "Jewel_Sapphire_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): (10—20)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRancorous"
   },
   {
-    "Id": "Jewel_Sapphire_of_Annihilation_Suffix",
-    "Name": "of Annihilation (Suffix): (5—15)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
     "Id": "Jewel_Sapphire_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (10—20)% increased Critical Damage Bonus",
+    "Name": "of Potency (Suffix): (12—18)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelCriticalDamage"
-  },
-  {
-    "Id": "Jewel_Sapphire_of_Unmaking_Suffix",
-    "Name": "of Unmaking (Suffix): (10—20)% increased Critical Spell Damage Bonus",
-    "Type": "Suffix",
-    "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelSpellCriticalDamage"
   },
   {
     "Id": "Jewel_Sapphire_Expanding_Prefix",
@@ -127,20 +109,20 @@
   },
   {
     "Id": "Jewel_Sapphire_of_Chanting_Suffix",
-    "Name": "of Chanting (Suffix): (5—15)% faster Curse Activation",
+    "Name": "of Chanting (Suffix): 8% faster Curse Activation",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelChanting"
   },
   {
     "Id": "Jewel_Sapphire_of_Continuation_Suffix",
-    "Name": "of Continuation (Suffix): (15—25)% increased Curse Duration",
+    "Name": "of Continuation (Suffix): (16—24)% increased Curse Duration",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelContinuation"
   },
   {
@@ -153,39 +135,48 @@
     "GameModId": "JewelHexing"
   },
   {
+    "Id": "Jewel_Sapphire_Lethal_Prefix",
+    "Name": "Lethal (Prefix): (9—12)% increased Damage with Daggers",
+    "Type": "Prefix",
+    "Category": "Sapphire",
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelDaggerDamage"
+  },
+  {
     "Id": "Jewel_Sapphire_of_Mind_Suffix",
-    "Name": "of Mind (Suffix): (2—4)% of Damage is taken from Mana before Life",
+    "Name": "of Mind (Suffix): 6% of Damage is taken from Mana before Life",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelMind"
   },
   {
     "Id": "Jewel_Sapphire_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): (5—10)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): (6—9)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSuffusion"
   },
   {
     "Id": "Jewel_Sapphire_of_Diminishing_Suffix",
-    "Name": "of Diminishing (Suffix): Debuffs on you expire (5—10)% faster",
+    "Name": "of Diminishing (Suffix): Debuffs on you expire (6—9)% faster",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelDiminishing"
   },
   {
     "Id": "Jewel_Sapphire_Prismatic_Prefix",
-    "Name": "Prismatic (Prefix): (5—15)% increased Elemental Damage",
+    "Name": "Prismatic (Prefix): (8—12)% increased Elemental Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelElementalDamage"
   },
   {
@@ -199,11 +190,11 @@
   },
   {
     "Id": "Jewel_Sapphire_Shimmering_Prefix",
-    "Name": "Shimmering (Prefix): (10—20)% increased maximum Energy Shield",
+    "Name": "Shimmering (Prefix): (12—18)% increased maximum Energy Shield",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEnergyShield"
   },
   {
@@ -217,65 +208,65 @@
   },
   {
     "Id": "Jewel_Sapphire_of_Decrepifying_Suffix",
-    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (3—7)% faster",
+    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (4—6)% faster",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelDecrepifying"
   },
   {
     "Id": "Jewel_Sapphire_Focusing_Prefix",
-    "Name": "Focusing (Prefix): (30—50)% increased Energy Shield from Equipped Focus",
+    "Name": "Focusing (Prefix): (32—48)% increased Energy Shield from Equipped Focus",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 30.0,
-    "MaxRoll": 50.0,
+    "MinRoll": 32.0,
+    "MaxRoll": 48.0,
     "GameModId": "JewelFocusing"
   },
   {
     "Id": "Jewel_Sapphire_of_Freezing_Suffix",
-    "Name": "of Freezing (Suffix): (10—20)% increased Freeze Buildup",
+    "Name": "of Freezing (Suffix): (12—18)% increased Freeze Buildup",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelFreezing"
   },
   {
     "Id": "Jewel_Sapphire_of_Snowbreathing_Suffix",
-    "Name": "of Snowbreathing (Suffix): (18—32)% increased Freeze Threshold",
+    "Name": "of Snowbreathing (Suffix): (20—30)% increased Freeze Threshold",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelFreezeThreshold"
   },
   {
     "Id": "Jewel_Sapphire_of_Ignition_Suffix",
-    "Name": "of Ignition (Suffix): (10—20)% increased Flammability Magnitude",
+    "Name": "of Ignition (Suffix): (12—18)% increased Flammability Magnitude",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelIgnition"
   },
   {
     "Id": "Jewel_Sapphire_Burning_Prefix",
-    "Name": "Burning (Prefix): (5—15)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): (8—12)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBurning"
   },
   {
     "Id": "Jewel_Sapphire_of_Lengthening_Suffix",
-    "Name": "of Lengthening (Suffix): (5—10)% increased Skill Effect Duration",
+    "Name": "of Lengthening (Suffix): (6—9)% increased Skill Effect Duration",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelLengthening"
   },
   {
@@ -307,11 +298,11 @@
   },
   {
     "Id": "Jewel_Sapphire_of_Energy_Suffix",
-    "Name": "of Energy (Suffix): (5—15)% increased Mana Regeneration Rate",
+    "Name": "of Energy (Suffix): (8—12)% increased Mana Regeneration Rate",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergy"
   },
   {
@@ -334,92 +325,83 @@
   },
   {
     "Id": "Jewel_Sapphire_of_Righteousness_Suffix",
-    "Name": "of Righteousness (Suffix): Minions have +(7—13)% to Chaos Resistance",
+    "Name": "of Righteousness (Suffix): Minions have +(8—12)% to Chaos Resistance",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 7.0,
-    "MaxRoll": 13.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRighteousness"
   },
   {
-    "Id": "Jewel_Sapphire_of_Marshalling_Suffix",
-    "Name": "of Marshalling (Suffix): Minions have (10—20)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelMinionCriticalChance"
-  },
-  {
     "Id": "Jewel_Sapphire_of_Gripping_Suffix",
-    "Name": "of Gripping (Suffix): Minions have (15—25)% increased Critical Damage Bonus",
+    "Name": "of Gripping (Suffix): Minions have (16—24)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelMinionCriticalMultiplier"
   },
   {
     "Id": "Jewel_Sapphire_Authoritative_Prefix",
-    "Name": "Authoritative (Prefix): Minions deal (5—15)% increased Damage",
+    "Name": "Authoritative (Prefix): Minions deal (8—12)% increased Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMinionDamage"
   },
   {
     "Id": "Jewel_Sapphire_of_Acclimatisation_Suffix",
-    "Name": "of Acclimatisation (Suffix): Minions have +(5—10)% to all Elemental Resistances",
+    "Name": "of Acclimatisation (Suffix): Minions have +(6—9)% to all Elemental Resistances",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelAcclimatisation"
   },
   {
     "Id": "Jewel_Sapphire_of_Offering_Suffix",
-    "Name": "of Offering (Suffix): Offering Skills have (15—25)% increased Duration",
+    "Name": "of Offering (Suffix): Offering Skills have (16—24)% increased Duration",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelOffering"
   },
   {
     "Id": "Jewel_Sapphire_Sacrificial_Prefix",
-    "Name": "Sacrificial (Prefix): Offerings have (15—25)% increased Maximum Life",
+    "Name": "Sacrificial (Prefix): Offerings have (16—24)% increased Maximum Life",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelOfferingLife"
   },
   {
     "Id": "Jewel_Sapphire_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): (10—20)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): (12—18)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelGlaciers"
   },
   {
     "Id": "Jewel_Sapphire_of_Shocking_Suffix",
-    "Name": "of Shocking (Suffix): (10—20)% increased chance to Shock",
+    "Name": "of Shocking (Suffix): (12—18)% increased chance to Shock",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelShocking"
   },
   {
     "Id": "Jewel_Sapphire_of_Paralyzing_Suffix",
-    "Name": "of Paralyzing (Suffix): (15—25)% increased Shock Duration",
+    "Name": "of Paralyzing (Suffix): (16—24)% increased Shock Duration",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelParalyzing"
   },
   {
@@ -432,76 +414,112 @@
     "GameModId": "JewelJolting"
   },
   {
-    "Id": "Jewel_Sapphire_of_Annihilating_Suffix",
-    "Name": "of Annihilating (Suffix): (5—15)% increased Critical Hit Chance for Spells",
-    "Type": "Suffix",
-    "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
-    "GameModId": "JewelSpellCriticalChance"
-  },
-  {
     "Id": "Jewel_Sapphire_Mystic_Prefix",
-    "Name": "Mystic (Prefix): (5—15)% increased Spell Damage",
+    "Name": "Mystic (Prefix): (8—12)% increased Spell Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelSpellDamage"
   },
   {
     "Id": "Jewel_Sapphire_of_Barriers_Suffix",
-    "Name": "of Barriers (Suffix): Gain additional Stun Threshold equal to (5—15)% of maximum Energy Shield",
+    "Name": "of Barriers (Suffix): Add (8—12)% of maximum Energy Shield to your Stun Threshold",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergyShield"
   },
   {
     "Id": "Jewel_Sapphire_of_Inuring_Suffix",
-    "Name": "of Inuring (Suffix): Gain additional Ailment Threshold equal to (5—15)% of maximum Energy Shield",
+    "Name": "of Inuring (Suffix): Add (8—12)% of maximum Energy Shield to your Ailment Threshold",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergyShield"
   },
   {
-    "Id": "Jewel_Sapphire_Triggered_Prefix",
-    "Name": "Triggered (Prefix): Triggered Spells deal (10—18)% increased Spell Damage",
+    "Id": "Jewel_Sapphire_Trapping_Prefix",
+    "Name": "Trapping (Prefix): (9—12)% increased Trap Damage",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 10.0,
-    "MaxRoll": 18.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelTrapDamage"
+  },
+  {
+    "Id": "Jewel_Sapphire_Triggered_Prefix",
+    "Name": "Triggered (Prefix): Triggered Spells deal (12—16)% increased Spell Damage",
+    "Type": "Prefix",
+    "Category": "Sapphire",
+    "MinRoll": 12.0,
+    "MaxRoll": 16.0,
     "GameModId": "JewelSpellDamage"
   },
   {
     "Id": "Jewel_Sapphire_Withering_Prefix",
-    "Name": "Withering (Prefix): (5—10)% increased Withered Magnitude",
+    "Name": "Withering (Prefix): (6—9)% increased Withered Magnitude",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelWithering"
   },
   {
     "Id": "Jewel_Sapphire_Iconic_Prefix",
-    "Name": "Iconic (Prefix): (15—25)% increased Presence Area of Effect",
+    "Name": "Iconic (Prefix): (16—24)% increased Presence Area of Effect",
     "Type": "Prefix",
     "Category": "Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Sapphire_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): (2—4)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Sapphire_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): (6—10)% increased Cooldown Recovery Rate for throwing Traps",
     "Type": "Suffix",
     "Category": "Sapphire",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Sapphire_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Shades have (10—15)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Sapphire",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Sapphire_of_Night_Suffix",
+    "Name": "of Night (Suffix): (10—15)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Sapphire",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Sapphire_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Hazards have (4—6)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Sapphire",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Sapphire_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Fragment Skills deal (10—15)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Sapphire",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelFragmentSkillDamage"
   },
   {
     "Id": "Jewel_Sapphire_Bestial_Prefix",
@@ -532,146 +550,155 @@
   },
   {
     "Id": "Jewel_Ruby_Armoured_Prefix",
-    "Name": "Armoured (Prefix): (10—20)% increased Armour",
+    "Name": "Armoured (Prefix): (12—18)% increased Armour",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelArmoured"
   },
   {
     "Id": "Jewel_Ruby_Shattering_Prefix",
-    "Name": "Shattering (Prefix): Break (5—15)% increased Armour",
+    "Name": "Shattering (Prefix): Break (8—12)% increased Armour",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelShattering"
   },
   {
-    "Id": "Jewel_Ruby_Resonating_Suffix",
-    "Name": "Resonating (Suffix): (10—20)% increased Armour Break Duration",
+    "Id": "Jewel_Ruby_of_Resonating_Suffix",
+    "Name": "of Resonating (Suffix): (12—18)% increased Armour Break Duration",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelResonating"
   },
   {
     "Id": "Jewel_Ruby_Combat_Prefix",
-    "Name": "Combat (Prefix): (5—15)% increased Attack Damage",
+    "Name": "Combat (Prefix): (8—12)% increased Attack Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelCombat"
   },
   {
-    "Id": "Jewel_Ruby_Bleeding_Prefix",
-    "Name": "Bleeding (Prefix): (3—7)% chance to inflict Bleeding on Hit",
-    "Type": "Prefix",
-    "Category": "Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelBleeding"
-  },
-  {
     "Id": "Jewel_Ruby_of_Haemophilia_Suffix",
-    "Name": "of Haemophilia (Suffix): (5—10)% increased Bleeding Duration",
+    "Name": "of Haemophilia (Suffix): (6—9)% increased Bleeding Duration",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelHaemophilia"
   },
   {
     "Id": "Jewel_Ruby_Protecting_Prefix",
-    "Name": "Protecting (Prefix): (3—7)% increased Block chance",
+    "Name": "Protecting (Prefix): (4—6)% increased Block chance",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelProtecting"
   },
   {
-    "Id": "Jewel_Ruby_Exploiting_Prefix",
-    "Name": "Exploiting (Prefix): (15—25)% increased Damage against Enemies with Fully Broken Armour",
+    "Id": "Jewel_Ruby_Rancorous_Prefix",
+    "Name": "Rancorous (Prefix): (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
+    "GameModId": "JewelRancorous"
+  },
+  {
+    "Id": "Jewel_Ruby_of_Potency_Suffix",
+    "Name": "of Potency (Suffix): (12—18)% increased Critical Damage Bonus",
+    "Type": "Suffix",
+    "Category": "Ruby",
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
+    "GameModId": "JewelPotency"
+  },
+  {
+    "Id": "Jewel_Ruby_Exploiting_Prefix",
+    "Name": "Exploiting (Prefix): (16—24)% increased Damage against Enemies with Fully Broken Armour",
+    "Type": "Prefix",
+    "Category": "Ruby",
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelExploiting"
   },
   {
     "Id": "Jewel_Ruby_Prismatic_Prefix",
-    "Name": "Prismatic (Prefix): (5—15)% increased Elemental Damage",
+    "Name": "Prismatic (Prefix): (8—12)% increased Elemental Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelElementalDamage"
   },
   {
     "Id": "Jewel_Ruby_Empowering_Prefix",
-    "Name": "Empowering (Prefix): Empowered Attacks deal (10—20)% increased Damage",
+    "Name": "Empowering (Prefix): Empowered Attacks deal (12—18)% increased Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEmpowering"
   },
   {
     "Id": "Jewel_Ruby_Flaming_Prefix",
-    "Name": "Flaming (Prefix): (5—15)% increased Fire Damage",
+    "Name": "Flaming (Prefix): (8—12)% increased Fire Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFireDamage"
   },
   {
     "Id": "Jewel_Ruby_Searing_Prefix",
-    "Name": "Searing (Prefix): Damage Penetrates (5—10)% Fire Resistance",
+    "Name": "Searing (Prefix): Damage Penetrates (6—9)% Fire Resistance",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSearing"
   },
   {
     "Id": "Jewel_Ruby_of_Ignition_Suffix",
-    "Name": "of Ignition (Suffix): (10—20)% increased Flammability Magnitude",
+    "Name": "of Ignition (Suffix): (12—18)% increased Flammability Magnitude",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelIgnition"
   },
   {
     "Id": "Jewel_Ruby_Burning_Prefix",
-    "Name": "Burning (Prefix): (5—15)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): (8—12)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBurning"
   },
   {
     "Id": "Jewel_Ruby_of_Lengthening_Suffix",
-    "Name": "of Lengthening (Suffix): (5—10)% increased Skill Effect Duration",
+    "Name": "of Lengthening (Suffix): (6—9)% increased Skill Effect Duration",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelLengthening"
   },
   {
     "Id": "Jewel_Ruby_of_Fending_Suffix",
-    "Name": "of Fending (Suffix): (5—15)% increased Knockback Distance",
+    "Name": "of Fending (Suffix): (8—12)% increased Knockback Distance",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFending"
   },
   {
@@ -685,38 +712,38 @@
   },
   {
     "Id": "Jewel_Ruby_of_Frenzy_Suffix",
-    "Name": "of Frenzy (Suffix): (5—15)% increased amount of Life Leeched",
+    "Name": "of Frenzy (Suffix): (8—12)% increased amount of Life Leeched",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFrenzy"
   },
   {
     "Id": "Jewel_Ruby_of_Regeneration_Suffix",
-    "Name": "of Regeneration (Suffix): (5—10)% increased Life Regeneration rate",
+    "Name": "of Regeneration (Suffix): (6—9)% increased Life Regeneration rate",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelRegeneration"
   },
   {
     "Id": "Jewel_Ruby_Beating_Prefix",
-    "Name": "Beating (Prefix): (6—16)% increased Damage with Maces",
+    "Name": "Beating (Prefix): (9—12)% increased Damage with Maces",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBeating"
   },
   {
     "Id": "Jewel_Ruby_of_Thumping_Suffix",
-    "Name": "of Thumping (Suffix): (15—25)% increased Stun Buildup with Maces",
+    "Name": "of Thumping (Suffix): (16—24)% increased Stun Buildup with Maces",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelThumping"
   },
   {
@@ -739,11 +766,11 @@
   },
   {
     "Id": "Jewel_Ruby_Clashing_Prefix",
-    "Name": "Clashing (Prefix): (5—15)% increased Melee Damage",
+    "Name": "Clashing (Prefix): (8—12)% increased Melee Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelClashing"
   },
   {
@@ -757,29 +784,29 @@
   },
   {
     "Id": "Jewel_Ruby_Fortuitous_Prefix",
-    "Name": "Fortuitous (Prefix): Minions have (5—15)% increased maximum Life",
+    "Name": "Fortuitous (Prefix): Minions have (8—12)% increased maximum Life",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelLife"
   },
   {
     "Id": "Jewel_Ruby_of_Confidence_Suffix",
-    "Name": "of Confidence (Suffix): Minions have (6—16)% additional Physical Damage Reduction",
+    "Name": "of Confidence (Suffix): Minions have (9—12)% additional Physical Damage Reduction",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMinionDamage"
   },
   {
     "Id": "Jewel_Ruby_Sharpened_Prefix",
-    "Name": "Sharpened (Prefix): (5—15)% increased Global Physical Damage",
+    "Name": "Sharpened (Prefix): (8—12)% increased Global Physical Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPhysicalDamage"
   },
   {
@@ -802,156 +829,174 @@
   },
   {
     "Id": "Jewel_Ruby_Shielding_Prefix",
-    "Name": "Shielding (Prefix): (18—32)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+    "Name": "Shielding (Prefix): (20—30)% increased Armour, Evasion and Energy Shield from Equipped Shield",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelShielding"
   },
   {
     "Id": "Jewel_Ruby_of_Stunning_Suffix",
-    "Name": "of Stunning (Suffix): (10—20)% increased Stun Buildup",
+    "Name": "of Stunning (Suffix): (12—18)% increased Stun Buildup",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelStunning"
   },
   {
     "Id": "Jewel_Ruby_of_Withstanding_Suffix",
-    "Name": "of Withstanding (Suffix): (6—16)% increased Stun Threshold",
+    "Name": "of Withstanding (Suffix): (9—12)% increased Stun Threshold",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelWithstanding"
   },
   {
     "Id": "Jewel_Ruby_Haemorrhaging_Prefix",
-    "Name": "Haemorrhaging (Prefix): (5—15)% increased Magnitude of Bleeding you inflict",
+    "Name": "Haemorrhaging (Prefix): (8—12)% increased Magnitude of Bleeding you inflict",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelHaemorrhaging"
   },
   {
-    "Id": "Jewel_Ruby_Retaliating_Prefix",
-    "Name": "Retaliating (Prefix): (10—20)% increased Thorns damage",
+    "Id": "Jewel_Ruby_Vicious_Prefix",
+    "Name": "Vicious (Prefix): (9—12)% increased Damage with Swords",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelSwordDamage"
+  },
+  {
+    "Id": "Jewel_Ruby_Retaliating_Prefix",
+    "Name": "Retaliating (Prefix): (12—18)% increased Thorns damage",
+    "Type": "Prefix",
+    "Category": "Ruby",
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRetaliating"
   },
   {
     "Id": "Jewel_Ruby_Shaman's_Prefix",
-    "Name": "Shaman's (Prefix): (10—18)% increased Totem Damage",
+    "Name": "Shaman's (Prefix): (12—16)% increased Totem Damage",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 18.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 16.0,
     "GameModId": "JewelShaman's"
   },
   {
     "Id": "Jewel_Ruby_Carved_Prefix",
-    "Name": "Carved (Prefix): (10—20)% increased Totem Life",
+    "Name": "Carved (Prefix): (12—18)% increased Totem Life",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelCarved"
   },
   {
     "Id": "Jewel_Ruby_of_Ancestry_Suffix",
-    "Name": "of Ancestry (Suffix): (10—20)% increased Totem Placement speed",
+    "Name": "of Ancestry (Suffix): (12—18)% increased Totem Placement speed",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelAncestry"
   },
   {
     "Id": "Jewel_Ruby_of_Rallying_Suffix",
-    "Name": "of Rallying (Suffix): (5—15)% increased Warcry Cooldown Recovery Rate",
+    "Name": "of Rallying (Suffix): (8—12)% increased Warcry Cooldown Recovery Rate",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRallying"
   },
   {
     "Id": "Jewel_Ruby_Yelling_Prefix",
-    "Name": "Yelling (Prefix): (10—20)% increased Damage with Warcries",
+    "Name": "Yelling (Prefix): (12—18)% increased Damage with Warcries",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelYelling"
   },
   {
     "Id": "Jewel_Ruby_of_Lungs_Suffix",
-    "Name": "of Lungs (Suffix): (10—20)% increased Warcry Speed",
+    "Name": "of Lungs (Suffix): (12—18)% increased Warcry Speed",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelLungs"
   },
   {
-    "Id": "Jewel_Ruby_Incise_Prefix",
-    "Name": "Incise (Prefix): (15—25)% chance for Attack Hits to apply Incision",
-    "Type": "Prefix",
-    "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
-    "GameModId": "JewelIncise"
-  },
-  {
     "Id": "Jewel_Ruby_of_Valour_Suffix",
-    "Name": "of Valour (Suffix): (15—20)% increased Glory generation for Banner Skills",
+    "Name": "of Valour (Suffix): (14—21)% increased Glory generation for Banner Skills",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 14.0,
+    "MaxRoll": 21.0,
     "GameModId": "JewelValour"
   },
   {
     "Id": "Jewel_Ruby_Rallying_Prefix",
-    "Name": "Rallying (Prefix): Banner Skills have (6—16)% increased Area of Effect",
+    "Name": "Rallying (Prefix): Banner Skills have (9—12)% increased Area of Effect",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAreaOfEffect"
   },
   {
     "Id": "Jewel_Ruby_of_Inspiring_Suffix",
-    "Name": "of Inspiring (Suffix): Banner Skills have (15—25)% increased Duration",
+    "Name": "of Inspiring (Suffix): Banner Skills have (16—24)% increased Duration",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelInspiring"
   },
   {
     "Id": "Jewel_Ruby_Iconic_Prefix",
-    "Name": "Iconic (Prefix): (15—25)% increased Presence Area of Effect",
+    "Name": "Iconic (Prefix): (16—24)% increased Presence Area of Effect",
     "Type": "Prefix",
     "Category": "Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Ruby_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): (2—4)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Ruby_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Sand Disks have (4—6)% increased Area of Effect",
     "Type": "Suffix",
     "Category": "Ruby",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Ruby_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): (4—6)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Ruby",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskDistance"
+  },
+  {
+    "Id": "Jewel_Ruby_of_Apocalypse_Suffix",
+    "Name": "of Apocalypse (Suffix): (6—10)% Surpassing Chance to create an additional Fissure",
+    "Type": "Suffix",
+    "Category": "Ruby",
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelAdditionalFissure"
   },
   {
     "Id": "Jewel_Ruby_Bestial_Prefix",
@@ -973,65 +1018,47 @@
   },
   {
     "Id": "Jewel_Emerald_Accurate_Prefix",
-    "Name": "Accurate (Prefix): (5—10)% increased Accuracy Rating",
+    "Name": "Accurate (Prefix): (6—9)% increased Accuracy Rating",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelAccurate"
   },
   {
     "Id": "Jewel_Emerald_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): (5—15)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): (8—12)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Emerald_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): (5—15)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): (8—12)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAcrimonious"
   },
   {
     "Id": "Jewel_Emerald_of_Enduring_Suffix",
-    "Name": "of Enduring (Suffix): (10—20)% increased Elemental Ailment Threshold",
+    "Name": "of Enduring (Suffix): (12—18)% increased Elemental Ailment Threshold",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEnduring"
   },
   {
-    "Id": "Jewel_Emerald_of_Deadliness_Suffix",
-    "Name": "of Deadliness (Suffix): (6—16)% increased Critical Hit Chance for Attacks",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Emerald_of_Demolishing_Suffix",
-    "Name": "of Demolishing (Suffix): (10—20)% increased Critical Damage Bonus for Attack Damage",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelCriticalDamage"
-  },
-  {
     "Id": "Jewel_Emerald_Combat_Prefix",
-    "Name": "Combat (Prefix): (5—15)% increased Attack Damage",
+    "Name": "Combat (Prefix): (8—12)% increased Attack Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelCombat"
   },
   {
@@ -1045,57 +1072,39 @@
   },
   {
     "Id": "Jewel_Emerald_Stifling_Prefix",
-    "Name": "Stifling (Prefix): (5—10)% increased Blind Effect",
+    "Name": "Stifling (Prefix): (6—9)% increased Blind Effect",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelStifling"
   },
   {
-    "Id": "Jewel_Emerald_of_Blinding_Suffix",
-    "Name": "of Blinding (Suffix): (3—7)% chance to Blind Enemies on Hit with Attacks",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelBlinding"
-  },
-  {
     "Id": "Jewel_Emerald_Slaying_Prefix",
-    "Name": "Slaying (Prefix): (10—20)% increased Damage with Hits against Rare and Unique Enemies",
+    "Name": "Slaying (Prefix): (12—18)% increased Damage with Hits against Rare and Unique Enemies",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelSlaying"
   },
   {
     "Id": "Jewel_Emerald_Precise_Prefix",
-    "Name": "Precise (Prefix): (5—15)% increased Accuracy Rating with Bows",
+    "Name": "Precise (Prefix): (8—12)% increased Accuracy Rating with Bows",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPrecise"
   },
   {
     "Id": "Jewel_Emerald_Perforating_Prefix",
-    "Name": "Perforating (Prefix): (6—16)% increased Damage with Bows",
+    "Name": "Perforating (Prefix): (9—12)% increased Damage with Bows",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPerforating"
-  },
-  {
-    "Id": "Jewel_Emerald_of_Nocking_Suffix",
-    "Name": "of Nocking (Suffix): (2—4)% increased Attack Speed with Bows",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Emerald_of_Chaining_Suffix",
@@ -1108,29 +1117,29 @@
   },
   {
     "Id": "Jewel_Emerald_of_the_Woodland_Suffix",
-    "Name": "of the Woodland (Suffix): (5—15)% increased Charm Effect Duration",
+    "Name": "of the Woodland (Suffix): (8—12)% increased Charm Effect Duration",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JeweltheWoodland"
   },
   {
     "Id": "Jewel_Emerald_of_the_Thicker_Suffix",
-    "Name": "of the Thicker (Suffix): (5—15)% increased Charm Charges gained",
+    "Name": "of the Thicker (Suffix): (8—12)% increased Charm Charges gained",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JeweltheThicker"
   },
   {
     "Id": "Jewel_Emerald_Verdant_Prefix",
-    "Name": "Verdant (Prefix): (10—20)% increased Damage while you have an active Charm",
+    "Name": "Verdant (Prefix): (12—18)% increased Damage while you have an active Charm",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelVerdant"
   },
   {
@@ -1144,25 +1153,34 @@
   },
   {
     "Id": "Jewel_Emerald_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): (10—20)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRancorous"
   },
   {
+    "Id": "Jewel_Emerald_of_Potency_Suffix",
+    "Name": "of Potency (Suffix): (12—18)% increased Critical Damage Bonus",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
+    "GameModId": "JewelPotency"
+  },
+  {
     "Id": "Jewel_Emerald_Bolting_Prefix",
-    "Name": "Bolting (Prefix): (6—16)% increased Damage with Crossbows",
+    "Name": "Bolting (Prefix): (9—12)% increased Damage with Crossbows",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBolting"
   },
   {
     "Id": "Jewel_Emerald_of_Reloading_Suffix",
-    "Name": "of Reloading (Suffix): (10—15)% increased Crossbow Reload Speed",
+    "Name": "of Reloading (Suffix): (10—15)% increased Crossbow Reload speed",
     "Type": "Suffix",
     "Category": "Emerald",
     "MinRoll": 10.0,
@@ -1170,93 +1188,75 @@
     "GameModId": "JewelReloading"
   },
   {
-    "Id": "Jewel_Emerald_of_Rapidity_Suffix",
-    "Name": "of Rapidity (Suffix): (2—4)% increased Attack Speed with Crossbows",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
     "Id": "Jewel_Emerald_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): (5—10)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): (6—9)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSuffusion"
   },
   {
-    "Id": "Jewel_Emerald_of_Dazing_Suffix",
-    "Name": "of Dazing (Suffix): (5—10)% chance to Daze on Hit",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelDazing"
-  },
-  {
     "Id": "Jewel_Emerald_of_Diminishing_Suffix",
-    "Name": "of Diminishing (Suffix): Debuffs on you expire (5—10)% faster",
+    "Name": "of Diminishing (Suffix): Debuffs on you expire (6—9)% faster",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelDiminishing"
   },
   {
     "Id": "Jewel_Emerald_of_Suffering_Suffix",
-    "Name": "of Suffering (Suffix): (5—10)% increased Duration of Ignite, Shock and Chill on Enemies",
+    "Name": "of Suffering (Suffix): (6—9)% increased Duration of Ignite, Shock and Chill on Enemies",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSuffering"
   },
   {
     "Id": "Jewel_Emerald_Prismatic_Prefix",
-    "Name": "Prismatic (Prefix): (5—15)% increased Elemental Damage",
+    "Name": "Prismatic (Prefix): (8—12)% increased Elemental Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelElementalDamage"
   },
   {
     "Id": "Jewel_Emerald_Evasive_Prefix",
-    "Name": "Evasive (Prefix): (10—20)% increased Evasion Rating",
+    "Name": "Evasive (Prefix): (12—18)% increased Evasion Rating",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEvasive"
   },
   {
     "Id": "Jewel_Emerald_of_Decrepifying_Suffix",
-    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (3—7)% faster",
+    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (4—6)% faster",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelDecrepifying"
   },
   {
     "Id": "Jewel_Emerald_of_Gathering_Suffix",
-    "Name": "of Gathering (Suffix): (5—10)% increased Flask Charges gained",
+    "Name": "of Gathering (Suffix): (6—9)% increased Flask Charges gained",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelGathering"
   },
   {
     "Id": "Jewel_Emerald_of_Prolonging_Suffix",
-    "Name": "of Prolonging (Suffix): (5—10)% increased Flask Effect Duration",
+    "Name": "of Prolonging (Suffix): (6—9)% increased Flask Effect Duration",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelProlonging"
   },
   {
@@ -1270,92 +1270,92 @@
   },
   {
     "Id": "Jewel_Emerald_Heralding_Prefix",
-    "Name": "Heralding (Prefix): Herald Skills deal (15—25)% increased Damage",
+    "Name": "Heralding (Prefix): Herald Skills deal (16—24)% increased Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelHeralding"
   },
   {
     "Id": "Jewel_Emerald_of_Recovery_Suffix",
-    "Name": "of Recovery (Suffix): (5—15)% increased Life Recovery from Flasks",
+    "Name": "of Recovery (Suffix): (8—12)% increased Life Recovery from Flasks",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRecovery"
   },
   {
     "Id": "Jewel_Emerald_of_Pathfinding_Suffix",
-    "Name": "of Pathfinding (Suffix): (10—20)% increased Life Flask Charges gained",
+    "Name": "of Pathfinding (Suffix): (12—18)% increased Life Flask Charges gained",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPathfinding"
   },
   {
     "Id": "Jewel_Emerald_Humming_Prefix",
-    "Name": "Humming (Prefix): (5—15)% increased Lightning Damage",
+    "Name": "Humming (Prefix): (8—12)% increased Lightning Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelLightningDamage"
   },
   {
     "Id": "Jewel_Emerald_Surging_Prefix",
-    "Name": "Surging (Prefix): Damage Penetrates (5—10)% Lightning Resistance",
+    "Name": "Surging (Prefix): Damage Penetrates (6—9)% Lightning Resistance",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSurging"
   },
   {
     "Id": "Jewel_Emerald_of_Quenching_Suffix",
-    "Name": "of Quenching (Suffix): (5—15)% increased Mana Recovery from Flasks",
+    "Name": "of Quenching (Suffix): (8—12)% increased Mana Recovery from Flasks",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelQuenching"
   },
   {
     "Id": "Jewel_Emerald_of_Fountains_Suffix",
-    "Name": "of Fountains (Suffix): (10—20)% increased Mana Flask Charges gained",
+    "Name": "of Fountains (Suffix): (12—18)% increased Mana Flask Charges gained",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelFountains"
   },
   {
     "Id": "Jewel_Emerald_of_Thirsting_Suffix",
-    "Name": "of Thirsting (Suffix): (5—15)% increased amount of Mana Leeched",
+    "Name": "of Thirsting (Suffix): (8—12)% increased amount of Mana Leeched",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelThirsting"
   },
   {
     "Id": "Jewel_Emerald_of_Targeting_Suffix",
-    "Name": "of Targeting (Suffix): Mark Skills have (5—15)% increased Use Speed",
+    "Name": "of Targeting (Suffix): Mark Skills have (8—12)% increased Use Speed",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelTargeting"
   },
   {
     "Id": "Jewel_Emerald_of_Tracking_Suffix",
-    "Name": "of Tracking (Suffix): Mark Skills have (18—32)% increased Skill Effect Duration",
+    "Name": "of Tracking (Suffix): Mark Skills have (20—30)% increased Skill Effect Duration",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelTracking"
   },
   {
@@ -1387,56 +1387,47 @@
   },
   {
     "Id": "Jewel_Emerald_of_Piercing_Suffix",
-    "Name": "of Piercing (Suffix): (10—20)% chance to Pierce an Enemy",
+    "Name": "of Piercing (Suffix): +(12—18)% Surpassing chance to Pierce a target",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPiercing"
   },
   {
     "Id": "Jewel_Emerald_of_Pinning_Suffix",
-    "Name": "of Pinning (Suffix): (10—20)% increased Pin Buildup",
+    "Name": "of Pinning (Suffix): (12—18)% increased Pin Buildup",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPinning"
   },
   {
-    "Id": "Jewel_Emerald_of_Poisoning_Suffix",
-    "Name": "of Poisoning (Suffix): (5—10)% chance to Poison on Hit",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelPoisoning"
-  },
-  {
     "Id": "Jewel_Emerald_Venomous_Prefix",
-    "Name": "Venomous (Prefix): (5—15)% increased Magnitude of Poison you inflict",
+    "Name": "Venomous (Prefix): (8—12)% increased Magnitude of Poison you inflict",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelVenomous"
   },
   {
     "Id": "Jewel_Emerald_of_Infection_Suffix",
-    "Name": "of Infection (Suffix): (5—10)% increased Poison Duration",
+    "Name": "of Infection (Suffix): (6—9)% increased Poison Duration",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelInfection"
   },
   {
     "Id": "Jewel_Emerald_Archer's_Prefix",
-    "Name": "Archer's (Prefix): (5—15)% increased Projectile Damage",
+    "Name": "Archer's (Prefix): (8—12)% increased Projectile Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelArcher's"
   },
   {
@@ -1450,30 +1441,21 @@
   },
   {
     "Id": "Jewel_Emerald_Monk's_Prefix",
-    "Name": "Monk's (Prefix): (6—16)% increased Damage with Quarterstaves",
+    "Name": "Monk's (Prefix): (9—12)% increased Damage with Quarterstaves",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMonk's"
   },
   {
     "Id": "Jewel_Emerald_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): (10—20)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): (12—18)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelGlaciers"
-  },
-  {
-    "Id": "Jewel_Emerald_of_Sequencing_Suffix",
-    "Name": "of Sequencing (Suffix): (2—4)% increased Attack Speed with Quarterstaves",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Emerald_Fletching_Prefix",
@@ -1486,20 +1468,20 @@
   },
   {
     "Id": "Jewel_Emerald_of_Shocking_Suffix",
-    "Name": "of Shocking (Suffix): (10—20)% increased chance to Shock",
+    "Name": "of Shocking (Suffix): (12—18)% increased chance to Shock",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelShocking"
   },
   {
     "Id": "Jewel_Emerald_of_Paralyzing_Suffix",
-    "Name": "of Paralyzing (Suffix): (15—25)% increased Shock Duration",
+    "Name": "of Paralyzing (Suffix): (16—24)% increased Shock Duration",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelParalyzing"
   },
   {
@@ -1513,74 +1495,56 @@
   },
   {
     "Id": "Jewel_Emerald_of_Hastening_Suffix",
-    "Name": "of Hastening (Suffix): (5—10)% reduced Slowing Potency of Debuffs on You",
+    "Name": "of Hastening (Suffix): 6% reduced Slowing Potency of Debuffs on You",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelHastening"
   },
   {
-    "Id": "Jewel_Emerald_of_Spearing_Suffix",
-    "Name": "of Spearing (Suffix): (2—4)% increased Attack Speed with Spears",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
-    "Id": "Jewel_Emerald_of_Hunting_Suffix",
-    "Name": "of Hunting (Suffix): (10—20)% increased Critical Damage Bonus with Spears",
-    "Type": "Suffix",
-    "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelCriticalDamage"
-  },
-  {
     "Id": "Jewel_Emerald_Spearheaded_Prefix",
-    "Name": "Spearheaded (Prefix): (6—16)% increased Damage with Spears",
+    "Name": "Spearheaded (Prefix): (9—12)% increased Damage with Spears",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelSpearheaded"
   },
   {
     "Id": "Jewel_Emerald_of_Stoutness_Suffix",
-    "Name": "of Stoutness (Suffix): (15—25)% increased Stun Threshold if you haven't been Stunned Recently",
+    "Name": "of Stoutness (Suffix): (16—24)% increased Stun Threshold if you haven't been Stunned Recently",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelStoutness"
   },
   {
     "Id": "Jewel_Emerald_Retreating_Prefix",
-    "Name": "Retreating (Prefix): (10—20)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+    "Name": "Retreating (Prefix): (12—18)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRetreating"
   },
   {
     "Id": "Jewel_Emerald_Engaging_Prefix",
-    "Name": "Engaging (Prefix): (10—20)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+    "Name": "Engaging (Prefix): (12—18)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEngaging"
   },
   {
     "Id": "Jewel_Emerald_Parrying_Prefix",
-    "Name": "Parrying (Prefix): (15—25)% increased Parry Damage",
+    "Name": "Parrying (Prefix): (16—24)% increased Parry Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelParrying"
   },
   {
@@ -1594,39 +1558,129 @@
   },
   {
     "Id": "Jewel_Emerald_of_Biding_Suffix",
-    "Name": "of Biding (Suffix): (15—25)% increased Stun Threshold while Parrying",
+    "Name": "of Biding (Suffix): (16—24)% increased Stun Threshold while Parrying",
     "Type": "Suffix",
     "Category": "Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelBiding"
   },
   {
     "Id": "Jewel_Emerald_Kinship_Prefix",
-    "Name": "Kinship (Prefix): Companions deal (10—20)% increased Damage",
+    "Name": "Kinship (Prefix): Companions deal (12—18)% increased Damage",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelKinship"
   },
   {
     "Id": "Jewel_Emerald_Kindred_Prefix",
-    "Name": "Kindred (Prefix): Companions have (10—20)% increased maximum Life",
+    "Name": "Kindred (Prefix): Companions have (12—18)% increased maximum Life",
     "Type": "Prefix",
     "Category": "Emerald",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelLife"
   },
   {
     "Id": "Jewel_Emerald_Hazardous_Prefix",
-    "Name": "Hazardous (Prefix): (10—20)% increased Hazard Damage",
+    "Name": "Hazardous (Prefix): (12—18)% increased Hazard Damage",
+    "Type": "Prefix",
+    "Category": "Emerald",
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
+    "GameModId": "JewelHazardous"
+  },
+  {
+    "Id": "Jewel_Emerald_Surprising_Prefix",
+    "Name": "Surprising (Prefix): (10—15)% increased Damage with Ambushing Skills",
     "Type": "Prefix",
     "Category": "Emerald",
     "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelHazardous"
+    "MaxRoll": 15.0,
+    "GameModId": "JewelAmbushDamage"
+  },
+  {
+    "Id": "Jewel_Emerald_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): (6—10)% increased Cooldown Recovery Rate for throwing Traps",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Emerald_Shanking_Prefix",
+    "Name": "Shanking (Prefix): (8—12)% increased Impale Magnitude",
+    "Type": "Prefix",
+    "Category": "Emerald",
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelImpaleMagnitude"
+  },
+  {
+    "Id": "Jewel_Emerald_Sadistic_Prefix",
+    "Name": "Sadistic (Prefix): (6—10)% Surpassing chance to extract an additional Impale",
+    "Type": "Prefix",
+    "Category": "Emerald",
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelImpaleExtract"
+  },
+  {
+    "Id": "Jewel_Emerald_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Shades have (10—15)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Emerald_of_Night_Suffix",
+    "Name": "of Night (Suffix): (10—15)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Emerald_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Hazards have (4—6)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Emerald_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Fragment Skills deal (10—15)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Emerald",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelFragmentSkillDamage"
+  },
+  {
+    "Id": "Jewel_Emerald_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Sand Disks have (4—6)% increased Area of Effect",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Emerald_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): (4—6)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Emerald",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskDistance"
   },
   {
     "Id": "Jewel_Emerald_Overgrown_Prefix",
@@ -1639,38 +1693,38 @@
   },
   {
     "Id": "Jewel_Diamond_Accurate_Prefix",
-    "Name": "Accurate (Prefix): (5—10)% increased Accuracy Rating",
+    "Name": "Accurate (Prefix): (6—9)% increased Accuracy Rating",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelAccurate"
   },
   {
     "Id": "Jewel_Diamond_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): (5—15)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): (8—12)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Diamond_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): (5—15)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): (8—12)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAcrimonious"
   },
   {
     "Id": "Jewel_Diamond_of_Enduring_Suffix",
-    "Name": "of Enduring (Suffix): (10—20)% increased Elemental Ailment Threshold",
+    "Name": "of Enduring (Suffix): (12—18)% increased Elemental Ailment Threshold",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEnduring"
   },
   {
@@ -1684,56 +1738,38 @@
   },
   {
     "Id": "Jewel_Diamond_Armoured_Prefix",
-    "Name": "Armoured (Prefix): (10—20)% increased Armour",
+    "Name": "Armoured (Prefix): (12—18)% increased Armour",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelArmoured"
   },
   {
     "Id": "Jewel_Diamond_Shattering_Prefix",
-    "Name": "Shattering (Prefix): Break (5—15)% increased Armour",
+    "Name": "Shattering (Prefix): Break (8—12)% increased Armour",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelShattering"
   },
   {
-    "Id": "Jewel_Diamond_Resonating_Suffix",
-    "Name": "Resonating (Suffix): (10—20)% increased Armour Break Duration",
+    "Id": "Jewel_Diamond_of_Resonating_Suffix",
+    "Name": "of Resonating (Suffix): (12—18)% increased Armour Break Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelResonating"
   },
   {
-    "Id": "Jewel_Diamond_of_Deadliness_Suffix",
-    "Name": "of Deadliness (Suffix): (6—16)% increased Critical Hit Chance for Attacks",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Diamond_of_Demolishing_Suffix",
-    "Name": "of Demolishing (Suffix): (10—20)% increased Critical Damage Bonus for Attack Damage",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelCriticalDamage"
-  },
-  {
     "Id": "Jewel_Diamond_Combat_Prefix",
-    "Name": "Combat (Prefix): (5—15)% increased Attack Damage",
+    "Name": "Combat (Prefix): (8—12)% increased Attack Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelCombat"
   },
   {
@@ -1746,85 +1782,58 @@
     "GameModId": "JewelAttackSpeed"
   },
   {
-    "Id": "Jewel_Diamond_Bleeding_Prefix",
-    "Name": "Bleeding (Prefix): (3—7)% chance to inflict Bleeding on Hit",
-    "Type": "Prefix",
-    "Category": "Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelBleeding"
-  },
-  {
     "Id": "Jewel_Diamond_of_Haemophilia_Suffix",
-    "Name": "of Haemophilia (Suffix): (5—10)% increased Bleeding Duration",
+    "Name": "of Haemophilia (Suffix): (6—9)% increased Bleeding Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelHaemophilia"
   },
   {
     "Id": "Jewel_Diamond_Stifling_Prefix",
-    "Name": "Stifling (Prefix): (5—10)% increased Blind Effect",
+    "Name": "Stifling (Prefix): (6—9)% increased Blind Effect",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelStifling"
   },
   {
-    "Id": "Jewel_Diamond_of_Blinding_Suffix",
-    "Name": "of Blinding (Suffix): (3—7)% chance to Blind Enemies on Hit with Attacks",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelBlinding"
-  },
-  {
     "Id": "Jewel_Diamond_Protecting_Prefix",
-    "Name": "Protecting (Prefix): (3—7)% increased Block chance",
+    "Name": "Protecting (Prefix): (4—6)% increased Block chance",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelProtecting"
   },
   {
     "Id": "Jewel_Diamond_Slaying_Prefix",
-    "Name": "Slaying (Prefix): (10—20)% increased Damage with Hits against Rare and Unique Enemies",
+    "Name": "Slaying (Prefix): (12—18)% increased Damage with Hits against Rare and Unique Enemies",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelSlaying"
   },
   {
     "Id": "Jewel_Diamond_Precise_Prefix",
-    "Name": "Precise (Prefix): (5—15)% increased Accuracy Rating with Bows",
+    "Name": "Precise (Prefix): (8—12)% increased Accuracy Rating with Bows",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPrecise"
   },
   {
     "Id": "Jewel_Diamond_Perforating_Prefix",
-    "Name": "Perforating (Prefix): (6—16)% increased Damage with Bows",
+    "Name": "Perforating (Prefix): (9—12)% increased Damage with Bows",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPerforating"
-  },
-  {
-    "Id": "Jewel_Diamond_of_Nocking_Suffix",
-    "Name": "of Nocking (Suffix): (2—4)% increased Attack Speed with Bows",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Diamond_of_Enchanting_Suffix",
@@ -1846,65 +1855,65 @@
   },
   {
     "Id": "Jewel_Diamond_of_the_Woodland_Suffix",
-    "Name": "of the Woodland (Suffix): (5—15)% increased Charm Effect Duration",
+    "Name": "of the Woodland (Suffix): (8—12)% increased Charm Effect Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JeweltheWoodland"
   },
   {
     "Id": "Jewel_Diamond_of_the_Thicker_Suffix",
-    "Name": "of the Thicker (Suffix): (5—15)% increased Charm Charges gained",
+    "Name": "of the Thicker (Suffix): (8—12)% increased Charm Charges gained",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JeweltheThicker"
   },
   {
     "Id": "Jewel_Diamond_Verdant_Prefix",
-    "Name": "Verdant (Prefix): (10—20)% increased Damage while you have an active Charm",
+    "Name": "Verdant (Prefix): (12—18)% increased Damage while you have an active Charm",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelVerdant"
   },
   {
     "Id": "Jewel_Diamond_Chaotic_Prefix",
-    "Name": "Chaotic (Prefix): (7—13)% increased Chaos Damage",
+    "Name": "Chaotic (Prefix): (8—12)% increased Chaos Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 7.0,
-    "MaxRoll": 13.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelChaosDamage"
   },
   {
     "Id": "Jewel_Diamond_of_Frost_Suffix",
-    "Name": "of Frost (Suffix): (15—25)% increased Chill Duration on Enemies",
+    "Name": "of Frost (Suffix): (16—24)% increased Chill Duration on Enemies",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelFrost"
   },
   {
     "Id": "Jewel_Diamond_Chilling_Prefix",
-    "Name": "Chilling (Prefix): (5—15)% increased Cold Damage",
+    "Name": "Chilling (Prefix): (8—12)% increased Cold Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelColdDamage"
   },
   {
     "Id": "Jewel_Diamond_Numbing_Prefix",
-    "Name": "Numbing (Prefix): Damage Penetrates (5—10)% Cold Resistance",
+    "Name": "Numbing (Prefix): Damage Penetrates (6—9)% Cold Resistance",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelNumbing"
   },
   {
@@ -1918,75 +1927,48 @@
   },
   {
     "Id": "Jewel_Diamond_Necromantic_Prefix",
-    "Name": "Necromantic (Prefix): (10—20)% increased Damage if you have Consumed a Corpse Recently",
+    "Name": "Necromantic (Prefix): (12—18)% increased Damage if you have Consumed a Corpse Recently",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelNecromantic"
   },
   {
     "Id": "Jewel_Diamond_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): (10—20)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): (12—18)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRancorous"
   },
   {
-    "Id": "Jewel_Diamond_of_Annihilation_Suffix",
-    "Name": "of Annihilation (Suffix): (5—15)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
     "Id": "Jewel_Diamond_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (10—20)% increased Critical Damage Bonus",
+    "Name": "of Potency (Suffix): (12—18)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelCriticalDamage"
   },
   {
-    "Id": "Jewel_Diamond_of_Unmaking_Suffix",
-    "Name": "of Unmaking (Suffix): (10—20)% increased Critical Spell Damage Bonus",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelSpellCriticalDamage"
-  },
-  {
     "Id": "Jewel_Diamond_Bolting_Prefix",
-    "Name": "Bolting (Prefix): (6—16)% increased Damage with Crossbows",
+    "Name": "Bolting (Prefix): (9—12)% increased Damage with Crossbows",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBolting"
   },
   {
     "Id": "Jewel_Diamond_of_Reloading_Suffix",
-    "Name": "of Reloading (Suffix): (10—15)% increased Crossbow Reload Speed",
+    "Name": "of Reloading (Suffix): (10—15)% increased Crossbow Reload speed",
     "Type": "Suffix",
     "Category": "Diamond",
     "MinRoll": 10.0,
     "MaxRoll": 15.0,
     "GameModId": "JewelReloading"
-  },
-  {
-    "Id": "Jewel_Diamond_of_Rapidity_Suffix",
-    "Name": "of Rapidity (Suffix): (2—4)% increased Attack Speed with Crossbows",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Diamond_Expanding_Prefix",
@@ -1999,20 +1981,20 @@
   },
   {
     "Id": "Jewel_Diamond_of_Chanting_Suffix",
-    "Name": "of Chanting (Suffix): (5—15)% faster Curse Activation",
+    "Name": "of Chanting (Suffix): 8% faster Curse Activation",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelChanting"
   },
   {
     "Id": "Jewel_Diamond_of_Continuation_Suffix",
-    "Name": "of Continuation (Suffix): (15—25)% increased Curse Duration",
+    "Name": "of Continuation (Suffix): (16—24)% increased Curse Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelContinuation"
   },
   {
@@ -2025,75 +2007,75 @@
     "GameModId": "JewelHexing"
   },
   {
+    "Id": "Jewel_Diamond_Lethal_Prefix",
+    "Name": "Lethal (Prefix): (9—12)% increased Damage with Daggers",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelDaggerDamage"
+  },
+  {
     "Id": "Jewel_Diamond_of_Mind_Suffix",
-    "Name": "of Mind (Suffix): (2—4)% of Damage is taken from Mana before Life",
+    "Name": "of Mind (Suffix): 6% of Damage is taken from Mana before Life",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelMind"
   },
   {
     "Id": "Jewel_Diamond_Exploiting_Prefix",
-    "Name": "Exploiting (Prefix): (15—25)% increased Damage against Enemies with Fully Broken Armour",
+    "Name": "Exploiting (Prefix): (16—24)% increased Damage against Enemies with Fully Broken Armour",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelExploiting"
   },
   {
     "Id": "Jewel_Diamond_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): (5—10)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): (6—9)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSuffusion"
   },
   {
-    "Id": "Jewel_Diamond_of_Dazing_Suffix",
-    "Name": "of Dazing (Suffix): (5—10)% chance to Daze on Hit",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelDazing"
-  },
-  {
     "Id": "Jewel_Diamond_of_Diminishing_Suffix",
-    "Name": "of Diminishing (Suffix): Debuffs on you expire (5—10)% faster",
+    "Name": "of Diminishing (Suffix): Debuffs on you expire (6—9)% faster",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelDiminishing"
   },
   {
     "Id": "Jewel_Diamond_of_Suffering_Suffix",
-    "Name": "of Suffering (Suffix): (5—10)% increased Duration of Ignite, Shock and Chill on Enemies",
+    "Name": "of Suffering (Suffix): (6—9)% increased Duration of Ignite, Shock and Chill on Enemies",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSuffering"
   },
   {
     "Id": "Jewel_Diamond_Prismatic_Prefix",
-    "Name": "Prismatic (Prefix): (5—15)% increased Elemental Damage",
+    "Name": "Prismatic (Prefix): (8—12)% increased Elemental Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelElementalDamage"
   },
   {
     "Id": "Jewel_Diamond_Empowering_Prefix",
-    "Name": "Empowering (Prefix): Empowered Attacks deal (10—20)% increased Damage",
+    "Name": "Empowering (Prefix): Empowered Attacks deal (12—18)% increased Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEmpowering"
   },
   {
@@ -2107,11 +2089,11 @@
   },
   {
     "Id": "Jewel_Diamond_Shimmering_Prefix",
-    "Name": "Shimmering (Prefix): (10—20)% increased maximum Energy Shield",
+    "Name": "Shimmering (Prefix): (12—18)% increased maximum Energy Shield",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEnergyShield"
   },
   {
@@ -2125,65 +2107,65 @@
   },
   {
     "Id": "Jewel_Diamond_Evasive_Prefix",
-    "Name": "Evasive (Prefix): (10—20)% increased Evasion Rating",
+    "Name": "Evasive (Prefix): (12—18)% increased Evasion Rating",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEvasive"
   },
   {
     "Id": "Jewel_Diamond_of_Decrepifying_Suffix",
-    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (3—7)% faster",
+    "Name": "of Decrepifying (Suffix): Damaging Ailments deal damage (4—6)% faster",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelDecrepifying"
   },
   {
     "Id": "Jewel_Diamond_Flaming_Prefix",
-    "Name": "Flaming (Prefix): (5—15)% increased Fire Damage",
+    "Name": "Flaming (Prefix): (8—12)% increased Fire Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFireDamage"
   },
   {
     "Id": "Jewel_Diamond_Searing_Prefix",
-    "Name": "Searing (Prefix): Damage Penetrates (5—10)% Fire Resistance",
+    "Name": "Searing (Prefix): Damage Penetrates (6—9)% Fire Resistance",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSearing"
   },
   {
     "Id": "Jewel_Diamond_of_Gathering_Suffix",
-    "Name": "of Gathering (Suffix): (5—10)% increased Flask Charges gained",
+    "Name": "of Gathering (Suffix): (6—9)% increased Flask Charges gained",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelGathering"
   },
   {
     "Id": "Jewel_Diamond_of_Prolonging_Suffix",
-    "Name": "of Prolonging (Suffix): (5—10)% increased Flask Effect Duration",
+    "Name": "of Prolonging (Suffix): (6—9)% increased Flask Effect Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelProlonging"
   },
   {
     "Id": "Jewel_Diamond_Focusing_Prefix",
-    "Name": "Focusing (Prefix): (30—50)% increased Energy Shield from Equipped Focus",
+    "Name": "Focusing (Prefix): (32—48)% increased Energy Shield from Equipped Focus",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 30.0,
-    "MaxRoll": 50.0,
+    "MinRoll": 32.0,
+    "MaxRoll": 48.0,
     "GameModId": "JewelFocusing"
   },
   {
@@ -2197,65 +2179,65 @@
   },
   {
     "Id": "Jewel_Diamond_of_Freezing_Suffix",
-    "Name": "of Freezing (Suffix): (10—20)% increased Freeze Buildup",
+    "Name": "of Freezing (Suffix): (12—18)% increased Freeze Buildup",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelFreezing"
   },
   {
     "Id": "Jewel_Diamond_of_Snowbreathing_Suffix",
-    "Name": "of Snowbreathing (Suffix): (18—32)% increased Freeze Threshold",
+    "Name": "of Snowbreathing (Suffix): (20—30)% increased Freeze Threshold",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelFreezeThreshold"
   },
   {
     "Id": "Jewel_Diamond_Heralding_Prefix",
-    "Name": "Heralding (Prefix): Herald Skills deal (15—25)% increased Damage",
+    "Name": "Heralding (Prefix): Herald Skills deal (16—24)% increased Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelHeralding"
   },
   {
     "Id": "Jewel_Diamond_of_Ignition_Suffix",
-    "Name": "of Ignition (Suffix): (10—20)% increased Flammability Magnitude",
+    "Name": "of Ignition (Suffix): (12—18)% increased Flammability Magnitude",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelIgnition"
   },
   {
     "Id": "Jewel_Diamond_Burning_Prefix",
-    "Name": "Burning (Prefix): (5—15)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): (8—12)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBurning"
   },
   {
     "Id": "Jewel_Diamond_of_Lengthening_Suffix",
-    "Name": "of Lengthening (Suffix): (5—10)% increased Skill Effect Duration",
+    "Name": "of Lengthening (Suffix): (6—9)% increased Skill Effect Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelLengthening"
   },
   {
     "Id": "Jewel_Diamond_of_Fending_Suffix",
-    "Name": "of Fending (Suffix): (5—15)% increased Knockback Distance",
+    "Name": "of Fending (Suffix): (8—12)% increased Knockback Distance",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFending"
   },
   {
@@ -2269,29 +2251,29 @@
   },
   {
     "Id": "Jewel_Diamond_of_Recovery_Suffix",
-    "Name": "of Recovery (Suffix): (5—15)% increased Life Recovery from Flasks",
+    "Name": "of Recovery (Suffix): (8—12)% increased Life Recovery from Flasks",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRecovery"
   },
   {
     "Id": "Jewel_Diamond_of_Pathfinding_Suffix",
-    "Name": "of Pathfinding (Suffix): (10—20)% increased Life Flask Charges gained",
+    "Name": "of Pathfinding (Suffix): (12—18)% increased Life Flask Charges gained",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPathfinding"
   },
   {
     "Id": "Jewel_Diamond_of_Frenzy_Suffix",
-    "Name": "of Frenzy (Suffix): (5—15)% increased amount of Life Leeched",
+    "Name": "of Frenzy (Suffix): (8—12)% increased amount of Life Leeched",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelFrenzy"
   },
   {
@@ -2314,74 +2296,74 @@
   },
   {
     "Id": "Jewel_Diamond_of_Regeneration_Suffix",
-    "Name": "of Regeneration (Suffix): (5—10)% increased Life Regeneration rate",
+    "Name": "of Regeneration (Suffix): (6—9)% increased Life Regeneration rate",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelRegeneration"
   },
   {
     "Id": "Jewel_Diamond_Humming_Prefix",
-    "Name": "Humming (Prefix): (5—15)% increased Lightning Damage",
+    "Name": "Humming (Prefix): (8—12)% increased Lightning Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelLightningDamage"
   },
   {
     "Id": "Jewel_Diamond_Surging_Prefix",
-    "Name": "Surging (Prefix): Damage Penetrates (5—10)% Lightning Resistance",
+    "Name": "Surging (Prefix): Damage Penetrates (6—9)% Lightning Resistance",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelSurging"
   },
   {
     "Id": "Jewel_Diamond_Beating_Prefix",
-    "Name": "Beating (Prefix): (6—16)% increased Damage with Maces",
+    "Name": "Beating (Prefix): (9—12)% increased Damage with Maces",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelBeating"
   },
   {
     "Id": "Jewel_Diamond_of_Thumping_Suffix",
-    "Name": "of Thumping (Suffix): (15—25)% increased Stun Buildup with Maces",
+    "Name": "of Thumping (Suffix): (16—24)% increased Stun Buildup with Maces",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelThumping"
   },
   {
     "Id": "Jewel_Diamond_of_Quenching_Suffix",
-    "Name": "of Quenching (Suffix): (5—15)% increased Mana Recovery from Flasks",
+    "Name": "of Quenching (Suffix): (8—12)% increased Mana Recovery from Flasks",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelQuenching"
   },
   {
     "Id": "Jewel_Diamond_of_Fountains_Suffix",
-    "Name": "of Fountains (Suffix): (10—20)% increased Mana Flask Charges gained",
+    "Name": "of Fountains (Suffix): (12—18)% increased Mana Flask Charges gained",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelFountains"
   },
   {
     "Id": "Jewel_Diamond_of_Thirsting_Suffix",
-    "Name": "of Thirsting (Suffix): (5—15)% increased amount of Mana Leeched",
+    "Name": "of Thirsting (Suffix): (8—12)% increased amount of Mana Leeched",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelThirsting"
   },
   {
@@ -2395,29 +2377,29 @@
   },
   {
     "Id": "Jewel_Diamond_of_Energy_Suffix",
-    "Name": "of Energy (Suffix): (5—15)% increased Mana Regeneration Rate",
+    "Name": "of Energy (Suffix): (8—12)% increased Mana Regeneration Rate",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergy"
   },
   {
     "Id": "Jewel_Diamond_of_Targeting_Suffix",
-    "Name": "of Targeting (Suffix): Mark Skills have (5—15)% increased Use Speed",
+    "Name": "of Targeting (Suffix): Mark Skills have (8—12)% increased Use Speed",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelTargeting"
   },
   {
     "Id": "Jewel_Diamond_of_Tracking_Suffix",
-    "Name": "of Tracking (Suffix): Mark Skills have (18—32)% increased Skill Effect Duration",
+    "Name": "of Tracking (Suffix): Mark Skills have (20—30)% increased Skill Effect Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelTracking"
   },
   {
@@ -2467,11 +2449,11 @@
   },
   {
     "Id": "Jewel_Diamond_Clashing_Prefix",
-    "Name": "Clashing (Prefix): (5—15)% increased Melee Damage",
+    "Name": "Clashing (Prefix): (8—12)% increased Melee Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelClashing"
   },
   {
@@ -2494,65 +2476,56 @@
   },
   {
     "Id": "Jewel_Diamond_of_Righteousness_Suffix",
-    "Name": "of Righteousness (Suffix): Minions have +(7—13)% to Chaos Resistance",
+    "Name": "of Righteousness (Suffix): Minions have +(8—12)% to Chaos Resistance",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 7.0,
-    "MaxRoll": 13.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRighteousness"
   },
   {
-    "Id": "Jewel_Diamond_of_Marshalling_Suffix",
-    "Name": "of Marshalling (Suffix): Minions have (10—20)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelMinionCriticalChance"
-  },
-  {
     "Id": "Jewel_Diamond_of_Gripping_Suffix",
-    "Name": "of Gripping (Suffix): Minions have (15—25)% increased Critical Damage Bonus",
+    "Name": "of Gripping (Suffix): Minions have (16—24)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelMinionCriticalMultiplier"
   },
   {
     "Id": "Jewel_Diamond_Authoritative_Prefix",
-    "Name": "Authoritative (Prefix): Minions deal (5—15)% increased Damage",
+    "Name": "Authoritative (Prefix): Minions deal (8—12)% increased Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMinionDamage"
   },
   {
     "Id": "Jewel_Diamond_Fortuitous_Prefix",
-    "Name": "Fortuitous (Prefix): Minions have (5—15)% increased maximum Life",
+    "Name": "Fortuitous (Prefix): Minions have (8—12)% increased maximum Life",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelLife"
   },
   {
     "Id": "Jewel_Diamond_of_Confidence_Suffix",
-    "Name": "of Confidence (Suffix): Minions have (6—16)% additional Physical Damage Reduction",
+    "Name": "of Confidence (Suffix): Minions have (9—12)% additional Physical Damage Reduction",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMinionDamage"
   },
   {
     "Id": "Jewel_Diamond_of_Acclimatisation_Suffix",
-    "Name": "of Acclimatisation (Suffix): Minions have +(5—10)% to all Elemental Resistances",
+    "Name": "of Acclimatisation (Suffix): Minions have +(6—9)% to all Elemental Resistances",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelAcclimatisation"
   },
   {
@@ -2566,83 +2539,74 @@
   },
   {
     "Id": "Jewel_Diamond_of_Offering_Suffix",
-    "Name": "of Offering (Suffix): Offering Skills have (15—25)% increased Duration",
+    "Name": "of Offering (Suffix): Offering Skills have (16—24)% increased Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelOffering"
   },
   {
     "Id": "Jewel_Diamond_Sacrificial_Prefix",
-    "Name": "Sacrificial (Prefix): Offerings have (15—25)% increased Maximum Life",
+    "Name": "Sacrificial (Prefix): Offerings have (16—24)% increased Maximum Life",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelOfferingLife"
   },
   {
     "Id": "Jewel_Diamond_Sharpened_Prefix",
-    "Name": "Sharpened (Prefix): (5—15)% increased Global Physical Damage",
+    "Name": "Sharpened (Prefix): (8—12)% increased Global Physical Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelPhysicalDamage"
   },
   {
     "Id": "Jewel_Diamond_of_Piercing_Suffix",
-    "Name": "of Piercing (Suffix): (10—20)% chance to Pierce an Enemy",
+    "Name": "of Piercing (Suffix): +(12—18)% Surpassing chance to Pierce a target",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPiercing"
   },
   {
     "Id": "Jewel_Diamond_of_Pinning_Suffix",
-    "Name": "of Pinning (Suffix): (10—20)% increased Pin Buildup",
+    "Name": "of Pinning (Suffix): (12—18)% increased Pin Buildup",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelPinning"
   },
   {
-    "Id": "Jewel_Diamond_of_Poisoning_Suffix",
-    "Name": "of Poisoning (Suffix): (5—10)% chance to Poison on Hit",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelPoisoning"
-  },
-  {
     "Id": "Jewel_Diamond_Venomous_Prefix",
-    "Name": "Venomous (Prefix): (5—15)% increased Magnitude of Poison you inflict",
+    "Name": "Venomous (Prefix): (8—12)% increased Magnitude of Poison you inflict",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelVenomous"
   },
   {
     "Id": "Jewel_Diamond_of_Infection_Suffix",
-    "Name": "of Infection (Suffix): (5—10)% increased Poison Duration",
+    "Name": "of Infection (Suffix): (6—9)% increased Poison Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelInfection"
   },
   {
     "Id": "Jewel_Diamond_Archer's_Prefix",
-    "Name": "Archer's (Prefix): (5—15)% increased Projectile Damage",
+    "Name": "Archer's (Prefix): (8—12)% increased Projectile Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelArcher's"
   },
   {
@@ -2656,30 +2620,21 @@
   },
   {
     "Id": "Jewel_Diamond_Monk's_Prefix",
-    "Name": "Monk's (Prefix): (6—16)% increased Damage with Quarterstaves",
+    "Name": "Monk's (Prefix): (9—12)% increased Damage with Quarterstaves",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelMonk's"
   },
   {
     "Id": "Jewel_Diamond_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): (10—20)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): (12—18)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelGlaciers"
-  },
-  {
-    "Id": "Jewel_Diamond_of_Sequencing_Suffix",
-    "Name": "of Sequencing (Suffix): (2—4)% increased Attack Speed with Quarterstaves",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Diamond_Fletching_Prefix",
@@ -2710,29 +2665,29 @@
   },
   {
     "Id": "Jewel_Diamond_Shielding_Prefix",
-    "Name": "Shielding (Prefix): (18—32)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+    "Name": "Shielding (Prefix): (20—30)% increased Armour, Evasion and Energy Shield from Equipped Shield",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 18.0,
-    "MaxRoll": 32.0,
+    "MinRoll": 20.0,
+    "MaxRoll": 30.0,
     "GameModId": "JewelShielding"
   },
   {
     "Id": "Jewel_Diamond_of_Shocking_Suffix",
-    "Name": "of Shocking (Suffix): (10—20)% increased chance to Shock",
+    "Name": "of Shocking (Suffix): (12—18)% increased chance to Shock",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelShocking"
   },
   {
     "Id": "Jewel_Diamond_of_Paralyzing_Suffix",
-    "Name": "of Paralyzing (Suffix): (15—25)% increased Shock Duration",
+    "Name": "of Paralyzing (Suffix): (16—24)% increased Shock Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelParalyzing"
   },
   {
@@ -2746,218 +2701,209 @@
   },
   {
     "Id": "Jewel_Diamond_of_Hastening_Suffix",
-    "Name": "of Hastening (Suffix): (5—10)% reduced Slowing Potency of Debuffs on You",
+    "Name": "of Hastening (Suffix): 6% reduced Slowing Potency of Debuffs on You",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 0.0,
+    "MaxRoll": 0.0,
     "GameModId": "JewelHastening"
   },
   {
-    "Id": "Jewel_Diamond_of_Spearing_Suffix",
-    "Name": "of Spearing (Suffix): (2—4)% increased Attack Speed with Spears",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
-    "Id": "Jewel_Diamond_of_Hunting_Suffix",
-    "Name": "of Hunting (Suffix): (10—20)% increased Critical Damage Bonus with Spears",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
-    "GameModId": "JewelCriticalDamage"
-  },
-  {
     "Id": "Jewel_Diamond_Spearheaded_Prefix",
-    "Name": "Spearheaded (Prefix): (6—16)% increased Damage with Spears",
+    "Name": "Spearheaded (Prefix): (9—12)% increased Damage with Spears",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelSpearheaded"
   },
   {
-    "Id": "Jewel_Diamond_of_Annihilating_Suffix",
-    "Name": "of Annihilating (Suffix): (5—15)% increased Critical Hit Chance for Spells",
-    "Type": "Suffix",
-    "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
-    "GameModId": "JewelSpellCriticalChance"
-  },
-  {
     "Id": "Jewel_Diamond_Mystic_Prefix",
-    "Name": "Mystic (Prefix): (5—15)% increased Spell Damage",
+    "Name": "Mystic (Prefix): (8—12)% increased Spell Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelSpellDamage"
   },
   {
     "Id": "Jewel_Diamond_of_Stunning_Suffix",
-    "Name": "of Stunning (Suffix): (10—20)% increased Stun Buildup",
+    "Name": "of Stunning (Suffix): (12—18)% increased Stun Buildup",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelStunning"
   },
   {
     "Id": "Jewel_Diamond_of_Withstanding_Suffix",
-    "Name": "of Withstanding (Suffix): (6—16)% increased Stun Threshold",
+    "Name": "of Withstanding (Suffix): (9—12)% increased Stun Threshold",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelWithstanding"
   },
   {
     "Id": "Jewel_Diamond_of_Barriers_Suffix",
-    "Name": "of Barriers (Suffix): Gain additional Stun Threshold equal to (5—15)% of maximum Energy Shield",
+    "Name": "of Barriers (Suffix): Add (8—12)% of maximum Energy Shield to your Stun Threshold",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergyShield"
   },
   {
     "Id": "Jewel_Diamond_of_Inuring_Suffix",
-    "Name": "of Inuring (Suffix): Gain additional Ailment Threshold equal to (5—15)% of maximum Energy Shield",
+    "Name": "of Inuring (Suffix): Add (8—12)% of maximum Energy Shield to your Ailment Threshold",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelEnergyShield"
   },
   {
     "Id": "Jewel_Diamond_of_Stoutness_Suffix",
-    "Name": "of Stoutness (Suffix): (15—25)% increased Stun Threshold if you haven't been Stunned Recently",
+    "Name": "of Stoutness (Suffix): (16—24)% increased Stun Threshold if you haven't been Stunned Recently",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelStoutness"
   },
   {
     "Id": "Jewel_Diamond_Haemorrhaging_Prefix",
-    "Name": "Haemorrhaging (Prefix): (5—15)% increased Magnitude of Bleeding you inflict",
+    "Name": "Haemorrhaging (Prefix): (8—12)% increased Magnitude of Bleeding you inflict",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelHaemorrhaging"
   },
   {
-    "Id": "Jewel_Diamond_Retaliating_Prefix",
-    "Name": "Retaliating (Prefix): (10—20)% increased Thorns damage",
+    "Id": "Jewel_Diamond_Vicious_Prefix",
+    "Name": "Vicious (Prefix): (9—12)% increased Damage with Swords",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelSwordDamage"
+  },
+  {
+    "Id": "Jewel_Diamond_Retaliating_Prefix",
+    "Name": "Retaliating (Prefix): (12—18)% increased Thorns damage",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRetaliating"
   },
   {
     "Id": "Jewel_Diamond_Shaman's_Prefix",
-    "Name": "Shaman's (Prefix): (10—18)% increased Totem Damage",
+    "Name": "Shaman's (Prefix): (12—16)% increased Totem Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 18.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 16.0,
     "GameModId": "JewelShaman's"
   },
   {
     "Id": "Jewel_Diamond_Carved_Prefix",
-    "Name": "Carved (Prefix): (10—20)% increased Totem Life",
+    "Name": "Carved (Prefix): (12—18)% increased Totem Life",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelCarved"
   },
   {
     "Id": "Jewel_Diamond_of_Ancestry_Suffix",
-    "Name": "of Ancestry (Suffix): (10—20)% increased Totem Placement speed",
+    "Name": "of Ancestry (Suffix): (12—18)% increased Totem Placement speed",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelAncestry"
   },
   {
-    "Id": "Jewel_Diamond_Triggered_Prefix",
-    "Name": "Triggered (Prefix): Triggered Spells deal (10—18)% increased Spell Damage",
+    "Id": "Jewel_Diamond_Trapping_Prefix",
+    "Name": "Trapping (Prefix): (9—12)% increased Trap Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 18.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelTrapDamage"
+  },
+  {
+    "Id": "Jewel_Diamond_Triggered_Prefix",
+    "Name": "Triggered (Prefix): Triggered Spells deal (12—16)% increased Spell Damage",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 12.0,
+    "MaxRoll": 16.0,
     "GameModId": "JewelSpellDamage"
   },
   {
     "Id": "Jewel_Diamond_of_Rallying_Suffix",
-    "Name": "of Rallying (Suffix): (5—15)% increased Warcry Cooldown Recovery Rate",
+    "Name": "of Rallying (Suffix): (8—12)% increased Warcry Cooldown Recovery Rate",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelRallying"
   },
   {
     "Id": "Jewel_Diamond_Yelling_Prefix",
-    "Name": "Yelling (Prefix): (10—20)% increased Damage with Warcries",
+    "Name": "Yelling (Prefix): (12—18)% increased Damage with Warcries",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelYelling"
   },
   {
     "Id": "Jewel_Diamond_of_Lungs_Suffix",
-    "Name": "of Lungs (Suffix): (10—20)% increased Warcry Speed",
+    "Name": "of Lungs (Suffix): (12—18)% increased Warcry Speed",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelLungs"
   },
   {
     "Id": "Jewel_Diamond_Withering_Prefix",
-    "Name": "Withering (Prefix): (5—10)% increased Withered Magnitude",
+    "Name": "Withering (Prefix): (6—9)% increased Withered Magnitude",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelWithering"
   },
   {
     "Id": "Jewel_Diamond_Retreating_Prefix",
-    "Name": "Retreating (Prefix): (10—20)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
+    "Name": "Retreating (Prefix): (12—18)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelRetreating"
   },
   {
     "Id": "Jewel_Diamond_Engaging_Prefix",
-    "Name": "Engaging (Prefix): (10—20)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+    "Name": "Engaging (Prefix): (12—18)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelEngaging"
   },
   {
     "Id": "Jewel_Diamond_Parrying_Prefix",
-    "Name": "Parrying (Prefix): (15—25)% increased Parry Damage",
+    "Name": "Parrying (Prefix): (16—24)% increased Parry Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelParrying"
   },
   {
@@ -2971,93 +2917,174 @@
   },
   {
     "Id": "Jewel_Diamond_of_Biding_Suffix",
-    "Name": "of Biding (Suffix): (15—25)% increased Stun Threshold while Parrying",
+    "Name": "of Biding (Suffix): (16—24)% increased Stun Threshold while Parrying",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelBiding"
   },
   {
     "Id": "Jewel_Diamond_Kinship_Prefix",
-    "Name": "Kinship (Prefix): Companions deal (10—20)% increased Damage",
+    "Name": "Kinship (Prefix): Companions deal (12—18)% increased Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelKinship"
   },
   {
     "Id": "Jewel_Diamond_Kindred_Prefix",
-    "Name": "Kindred (Prefix): Companions have (10—20)% increased maximum Life",
+    "Name": "Kindred (Prefix): Companions have (12—18)% increased maximum Life",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelLife"
   },
   {
     "Id": "Jewel_Diamond_Hazardous_Prefix",
-    "Name": "Hazardous (Prefix): (10—20)% increased Hazard Damage",
+    "Name": "Hazardous (Prefix): (12—18)% increased Hazard Damage",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 10.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 12.0,
+    "MaxRoll": 18.0,
     "GameModId": "JewelHazardous"
   },
   {
-    "Id": "Jewel_Diamond_Incise_Prefix",
-    "Name": "Incise (Prefix): (15—25)% chance for Attack Hits to apply Incision",
-    "Type": "Prefix",
-    "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
-    "GameModId": "JewelIncise"
-  },
-  {
     "Id": "Jewel_Diamond_of_Valour_Suffix",
-    "Name": "of Valour (Suffix): (15—20)% increased Glory generation for Banner Skills",
+    "Name": "of Valour (Suffix): (14—21)% increased Glory generation for Banner Skills",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 20.0,
+    "MinRoll": 14.0,
+    "MaxRoll": 21.0,
     "GameModId": "JewelValour"
   },
   {
     "Id": "Jewel_Diamond_Rallying_Prefix",
-    "Name": "Rallying (Prefix): Banner Skills have (6—16)% increased Area of Effect",
+    "Name": "Rallying (Prefix): Banner Skills have (9—12)% increased Area of Effect",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 6.0,
-    "MaxRoll": 16.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 12.0,
     "GameModId": "JewelAreaOfEffect"
   },
   {
     "Id": "Jewel_Diamond_of_Inspiring_Suffix",
-    "Name": "of Inspiring (Suffix): Banner Skills have (15—25)% increased Duration",
+    "Name": "of Inspiring (Suffix): Banner Skills have (16—24)% increased Duration",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelInspiring"
   },
   {
     "Id": "Jewel_Diamond_Iconic_Prefix",
-    "Name": "Iconic (Prefix): (15—25)% increased Presence Area of Effect",
+    "Name": "Iconic (Prefix): (16—24)% increased Presence Area of Effect",
     "Type": "Prefix",
     "Category": "Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Diamond_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): (2—4)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Diamond_Surprising_Prefix",
+    "Name": "Surprising (Prefix): (10—15)% increased Damage with Ambushing Skills",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelAmbushDamage"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): (6—10)% increased Cooldown Recovery Rate for throwing Traps",
     "Type": "Suffix",
     "Category": "Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 4.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Diamond_Shanking_Prefix",
+    "Name": "Shanking (Prefix): (8—12)% increased Impale Magnitude",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 8.0,
+    "MaxRoll": 12.0,
+    "GameModId": "JewelImpaleMagnitude"
+  },
+  {
+    "Id": "Jewel_Diamond_Sadistic_Prefix",
+    "Name": "Sadistic (Prefix): (6—10)% Surpassing chance to extract an additional Impale",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelImpaleExtract"
+  },
+  {
+    "Id": "Jewel_Diamond_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Shades have (10—15)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Night_Suffix",
+    "Name": "of Night (Suffix): (10—15)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Hazards have (4—6)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Diamond_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Fragment Skills deal (10—15)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Diamond",
+    "MinRoll": 10.0,
+    "MaxRoll": 15.0,
+    "GameModId": "JewelFragmentSkillDamage"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Sand Disks have (4—6)% increased Area of Effect",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): (4—6)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
+    "GameModId": "JewelSandDiskDistance"
+  },
+  {
+    "Id": "Jewel_Diamond_of_Apocalypse_Suffix",
+    "Name": "of Apocalypse (Suffix): (6—10)% Surpassing Chance to create an additional Fissure",
+    "Type": "Suffix",
+    "Category": "Diamond",
+    "MinRoll": 6.0,
+    "MaxRoll": 10.0,
+    "GameModId": "JewelAdditionalFissure"
   },
   {
     "Id": "Jewel_Diamond_Bestial_Prefix",
@@ -3088,7 +3115,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Grand_Prefix",
-    "Name": "Grand (Prefix): Upgrades Radius to Largelocal jewel effect base radius [300]",
+    "Name": "Grand (Prefix): Upgrades Radius to Large25% reduced Effect of Small Passive Skills in Radiuslocal jewel effect base radius [300]",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
     "MinRoll": 0.0,
@@ -3097,38 +3124,38 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (15—25)% increased Effect of Small Passive Skills in Radius",
+    "Name": "of Potency (Suffix): (16—24)% increased Effect of Small Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelPotency"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Supremacy_Suffix",
-    "Name": "of Supremacy (Suffix): (15—25)% increased Effect of Notable Passive Skills in Radius",
+    "Name": "of Supremacy (Suffix): (16—24)% increased Effect of Notable Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelSupremacy"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAcrimonious"
   },
   {
@@ -3160,10 +3187,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Frost_Suffix",
-    "Name": "of Frost (Suffix): Notable Passive Skills in Radius also grant (6—12)% increased Chill Duration on Enemies",
+    "Name": "of Frost (Suffix): Notable Passive Skills in Radius also grant (8—12)% increased Chill Duration on Enemies",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelFrost"
   },
@@ -3196,37 +3223,19 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (5—10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (6—9)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelRancorous"
   },
   {
-    "Id": "Jewel_Time-Lost_Sapphire_of_Annihilation_Suffix",
-    "Name": "of Annihilation (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Sapphire_of_Unmaking_Suffix",
-    "Name": "of Unmaking (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Spell Damage Bonus",
-    "Type": "Suffix",
-    "Category": "Time-Lost Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelSpellCriticalDamage"
-  },
-  {
     "Id": "Jewel_Time-Lost_Sapphire_Expanding_Prefix",
-    "Name": "Expanding (Prefix): Notable Passive Skills in Radius also grant (3—6)% increased Area of Effect of Curses",
+    "Name": "Expanding (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Area of Effect of Curses",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
+    "MinRoll": 4.0,
     "MaxRoll": 6.0,
     "GameModId": "JewelAreaOfEffect"
   },
@@ -3249,6 +3258,15 @@
     "GameModId": "JewelHexing"
   },
   {
+    "Id": "Jewel_Time-Lost_Sapphire_Lethal_Prefix",
+    "Name": "Lethal (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Daggers",
+    "Type": "Prefix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelDaggerDamage"
+  },
+  {
     "Id": "Jewel_Time-Lost_Sapphire_of_Mind_Suffix",
     "Name": "of Mind (Suffix): Notable Passive Skills in Radius also grant 1% of Damage is taken from Mana before Life",
     "Type": "Suffix",
@@ -3259,10 +3277,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (3—5)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (4—5)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
+    "MinRoll": 4.0,
     "MaxRoll": 5.0,
     "GameModId": "JewelSuffusion"
   },
@@ -3322,20 +3340,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Focusing_Prefix",
-    "Name": "Focusing (Prefix): Notable Passive Skills in Radius also grant (15—25)% increased Energy Shield from Equipped Focus",
+    "Name": "Focusing (Prefix): Notable Passive Skills in Radius also grant (16—24)% increased Energy Shield from Equipped Focus",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelFocusing"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Freezing_Suffix",
-    "Name": "of Freezing (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Freeze Buildup",
+    "Name": "of Freezing (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Freeze Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelFreezing"
   },
   {
@@ -3358,11 +3376,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Burning_Prefix",
-    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelBurning"
   },
   {
@@ -3430,19 +3448,19 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Marshalling_Suffix",
-    "Name": "of Marshalling (Suffix): Notable Passive Skills in Radius also grant Minions have (5—10)% increased Critical Hit Chance",
+    "Name": "of Marshalling (Suffix): Notable Passive Skills in Radius also grant Minions have (6—9)% increased Critical Hit Chance",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelMinionCriticalChance"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Gripping_Suffix",
-    "Name": "of Gripping (Suffix): Notable Passive Skills in Radius also grant Minions have (6—12)% increased Critical Damage Bonus",
+    "Name": "of Gripping (Suffix): Notable Passive Skills in Radius also grant Minions have (8—12)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelMinionCriticalMultiplier"
   },
@@ -3466,10 +3484,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Offering_Suffix",
-    "Name": "of Offering (Suffix): Notable Passive Skills in Radius also grant Offering Skills have (6—12)% increased Duration",
+    "Name": "of Offering (Suffix): Notable Passive Skills in Radius also grant Offering Skills have (8—12)% increased Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelOffering"
   },
@@ -3484,11 +3502,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelGlaciers"
   },
   {
@@ -3519,15 +3537,6 @@
     "GameModId": "JewelJolting"
   },
   {
-    "Id": "Jewel_Time-Lost_Sapphire_of_Annihilating_Suffix",
-    "Name": "of Annihilating (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance for Spells",
-    "Type": "Suffix",
-    "Category": "Time-Lost Sapphire",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelSpellCriticalChance"
-  },
-  {
     "Id": "Jewel_Time-Lost_Sapphire_Mystic_Prefix",
     "Name": "Mystic (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Spell Damage",
     "Type": "Prefix",
@@ -3538,7 +3547,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Barriers_Suffix",
-    "Name": "of Barriers (Suffix): Small Passive Skills in Radius also grant Gain additional Stun Threshold equal to (1—2)% of maximum Energy Shield",
+    "Name": "of Barriers (Suffix): Small Passive Skills in Radius also grant Add (1—2)% of maximum Energy Shield to your Stun Threshold",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
     "MinRoll": 1.0,
@@ -3547,12 +3556,21 @@
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_of_Inuring_Suffix",
-    "Name": "of Inuring (Suffix): Small Passive Skills in Radius also grant Gain additional Ailment Threshold equal to (1—2)% of maximum Energy Shield",
+    "Name": "of Inuring (Suffix): Small Passive Skills in Radius also grant Add (1—2)% of maximum Energy Shield to your Ailment Threshold",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
     "MinRoll": 1.0,
     "MaxRoll": 2.0,
     "GameModId": "JewelEnergyShield"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Sapphire_Trapping_Prefix",
+    "Name": "Trapping (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Trap Damage",
+    "Type": "Prefix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelTrapDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Triggered_Prefix",
@@ -3582,13 +3600,49 @@
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Time-Lost_Sapphire_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Time-Lost_Sapphire_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Cooldown Recovery Rate for throwing Traps",
     "Type": "Suffix",
     "Category": "Time-Lost Sapphire",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Sapphire_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Small Passive Skills in Radius also grant Shades have (2—3)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Sapphire_of_Night_Suffix",
+    "Name": "of Night (Suffix): Small Passive Skills in Radius also grant (2—3)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Sapphire_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Notable Passive Skills in Radius also grant Hazards have (3—5)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 3.0,
+    "MaxRoll": 5.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Sapphire_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Small Passive Skills in Radius also grant Fragment Skills deal (2—3)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Time-Lost Sapphire",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelFragmentSkillDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Sapphire_Bestial_Prefix",
@@ -3619,7 +3673,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Grand_Prefix",
-    "Name": "Grand (Prefix): Upgrades Radius to Largelocal jewel effect base radius [300]",
+    "Name": "Grand (Prefix): Upgrades Radius to Large25% reduced Effect of Small Passive Skills in Radiuslocal jewel effect base radius [300]",
     "Type": "Prefix",
     "Category": "Time-Lost Ruby",
     "MinRoll": 0.0,
@@ -3628,20 +3682,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (15—25)% increased Effect of Small Passive Skills in Radius",
+    "Name": "of Potency (Suffix): (16—24)% increased Effect of Small Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelPotency"
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Supremacy_Suffix",
-    "Name": "of Supremacy (Suffix): (15—25)% increased Effect of Notable Passive Skills in Radius",
+    "Name": "of Supremacy (Suffix): (16—24)% increased Effect of Notable Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelSupremacy"
   },
   {
@@ -3672,12 +3726,12 @@
     "GameModId": "JewelShattering"
   },
   {
-    "Id": "Jewel_Time-Lost_Ruby_Resonating_Suffix",
-    "Name": "Resonating (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Armour Break Duration",
+    "Id": "Jewel_Time-Lost_Ruby_of_Resonating_Suffix",
+    "Name": "of Resonating (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Armour Break Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelResonating"
   },
   {
@@ -3690,21 +3744,12 @@
     "GameModId": "JewelCombat"
   },
   {
-    "Id": "Jewel_Time-Lost_Ruby_Bleeding_Prefix",
-    "Name": "Bleeding (Prefix): Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit",
-    "Type": "Prefix",
-    "Category": "Time-Lost Ruby",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelBleeding"
-  },
-  {
     "Id": "Jewel_Time-Lost_Ruby_of_Haemophilia_Suffix",
-    "Name": "of Haemophilia (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Bleeding Duration",
+    "Name": "of Haemophilia (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Bleeding Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelHaemophilia"
   },
   {
@@ -3717,11 +3762,20 @@
     "GameModId": "JewelProtecting"
   },
   {
-    "Id": "Jewel_Time-Lost_Ruby_Exploiting_Prefix",
-    "Name": "Exploiting (Prefix): Small Passive Skills in Radius also grant (2—4)% increased Damage against Enemies with Fully Broken Armour",
+    "Id": "Jewel_Time-Lost_Ruby_Rancorous_Prefix",
+    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (6—9)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 2.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
+    "GameModId": "JewelRancorous"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Ruby_Exploiting_Prefix",
+    "Name": "Exploiting (Prefix): Small Passive Skills in Radius also grant (3—4)% increased Damage against Enemies with Fully Broken Armour",
+    "Type": "Prefix",
+    "Category": "Time-Lost Ruby",
+    "MinRoll": 3.0,
     "MaxRoll": 4.0,
     "GameModId": "JewelExploiting"
   },
@@ -3772,11 +3826,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Burning_Prefix",
-    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelBurning"
   },
   {
@@ -3790,11 +3844,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Fending_Suffix",
-    "Name": "of Fending (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Knockback Distance",
+    "Name": "of Fending (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Knockback Distance",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelFending"
   },
   {
@@ -3835,10 +3889,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Thumping_Suffix",
-    "Name": "of Thumping (Suffix): Notable Passive Skills in Radius also grant (6—12)% increased Stun Buildup with Maces",
+    "Name": "of Thumping (Suffix): Notable Passive Skills in Radius also grant (8—12)% increased Stun Buildup with Maces",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelThumping"
   },
@@ -3916,20 +3970,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Shielding_Prefix",
-    "Name": "Shielding (Prefix): Notable Passive Skills in Radius also grant (8—15)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+    "Name": "Shielding (Prefix): Notable Passive Skills in Radius also grant (9—14)% increased Armour, Evasion and Energy Shield from Equipped Shield",
     "Type": "Prefix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 8.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 14.0,
     "GameModId": "JewelShielding"
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Stunning_Suffix",
-    "Name": "of Stunning (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Stun Buildup",
+    "Name": "of Stunning (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Stun Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelStunning"
   },
   {
@@ -3943,12 +3997,21 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Haemorrhaging_Prefix",
-    "Name": "Haemorrhaging (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Bleeding you inflict",
+    "Name": "Haemorrhaging (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Bleeding you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelHaemorrhaging"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Ruby_Vicious_Prefix",
+    "Name": "Vicious (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Swords",
+    "Type": "Prefix",
+    "Category": "Time-Lost Ruby",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelSwordDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Retaliating_Prefix",
@@ -3988,11 +4051,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Rallying_Suffix",
-    "Name": "of Rallying (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Warcry Cooldown Recovery Rate",
+    "Name": "of Rallying (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Warcry Cooldown Recovery Rate",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelRallying"
   },
   {
@@ -4012,15 +4075,6 @@
     "MinRoll": 2.0,
     "MaxRoll": 3.0,
     "GameModId": "JewelLungs"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Ruby_Incise_Prefix",
-    "Name": "Incise (Prefix): Small Passive Skills in Radius also grant (3—5)% chance for Attack Hits to apply Incision",
-    "Type": "Prefix",
-    "Category": "Time-Lost Ruby",
-    "MinRoll": 3.0,
-    "MaxRoll": 5.0,
-    "GameModId": "JewelIncise"
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_of_Valour_Suffix",
@@ -4059,13 +4113,31 @@
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Time-Lost_Ruby_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Time-Lost_Ruby_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Notable Passive Skills in Radius also grant Sand Disks have (3—4)% increased Area of Effect",
     "Type": "Suffix",
     "Category": "Time-Lost Ruby",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Ruby_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Time-Lost Ruby",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskDistance"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Ruby_of_Apocalypse_Suffix",
+    "Name": "of Apocalypse (Suffix): Notable Passive Skills in Radius also grant (3—4)% Surpassing Chance to create an additional Fissure",
+    "Type": "Suffix",
+    "Category": "Time-Lost Ruby",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelAdditionalFissure"
   },
   {
     "Id": "Jewel_Time-Lost_Ruby_Bestial_Prefix",
@@ -4096,7 +4168,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Grand_Prefix",
-    "Name": "Grand (Prefix): Upgrades Radius to Largelocal jewel effect base radius [300]",
+    "Name": "Grand (Prefix): Upgrades Radius to Large25% reduced Effect of Small Passive Skills in Radiuslocal jewel effect base radius [300]",
     "Type": "Prefix",
     "Category": "Time-Lost Emerald",
     "MinRoll": 0.0,
@@ -4105,20 +4177,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (15—25)% increased Effect of Small Passive Skills in Radius",
+    "Name": "of Potency (Suffix): (16—24)% increased Effect of Small Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelPotency"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Supremacy_Suffix",
-    "Name": "of Supremacy (Suffix): (15—25)% increased Effect of Notable Passive Skills in Radius",
+    "Name": "of Supremacy (Suffix): (16—24)% increased Effect of Notable Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelSupremacy"
   },
   {
@@ -4132,20 +4204,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAcrimonious"
   },
   {
@@ -4156,24 +4228,6 @@
     "MinRoll": 2.0,
     "MaxRoll": 3.0,
     "GameModId": "JewelEnduring"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Deadliness_Suffix",
-    "Name": "of Deadliness (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance for Attacks",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Demolishing_Suffix",
-    "Name": "of Demolishing (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Damage Bonus for Attack Damage",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelCriticalDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Combat_Prefix",
@@ -4203,15 +4257,6 @@
     "GameModId": "JewelStifling"
   },
   {
-    "Id": "Jewel_Time-Lost_Emerald_of_Blinding_Suffix",
-    "Name": "of Blinding (Suffix): Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelBlinding"
-  },
-  {
     "Id": "Jewel_Time-Lost_Emerald_Slaying_Prefix",
     "Name": "Slaying (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Hits against Rare and Unique Enemies",
     "Type": "Prefix",
@@ -4231,21 +4276,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Perforating_Prefix",
-    "Name": "Perforating (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Bows",
+    "Name": "Perforating (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Bows",
     "Type": "Prefix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 3.0,
-    "GameModId": "JewelPerforating"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Nocking_Suffix",
-    "Name": "of Nocking (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Bows",
-    "Type": "Suffix",
     "Category": "Time-Lost Emerald",
     "MinRoll": 1.0,
     "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
+    "GameModId": "JewelPerforating"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Chaining_Suffix",
@@ -4267,11 +4303,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_the_Thicker_Suffix",
-    "Name": "of the Thicker (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Charm Charges gained",
+    "Name": "of the Thicker (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Charm Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JeweltheThicker"
   },
   {
@@ -4294,25 +4330,25 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (5—10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (6—9)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelRancorous"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Bolting_Prefix",
-    "Name": "Bolting (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Crossbows",
+    "Name": "Bolting (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Crossbows",
     "Type": "Prefix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 3.0,
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
     "GameModId": "JewelBolting"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Reloading_Suffix",
-    "Name": "of Reloading (Suffix): Notable Passive Skills in Radius also grant (5—7)% increased Crossbow Reload Speed",
+    "Name": "of Reloading (Suffix): Notable Passive Skills in Radius also grant (5—7)% increased Crossbow Reload speed",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
     "MinRoll": 5.0,
@@ -4320,31 +4356,13 @@
     "GameModId": "JewelReloading"
   },
   {
-    "Id": "Jewel_Time-Lost_Emerald_of_Rapidity_Suffix",
-    "Name": "of Rapidity (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Crossbows",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
     "Id": "Jewel_Time-Lost_Emerald_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (3—5)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (4—5)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
+    "MinRoll": 4.0,
     "MaxRoll": 5.0,
     "GameModId": "JewelSuffusion"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Dazing_Suffix",
-    "Name": "of Dazing (Suffix): Small Passive Skills in Radius also grant 1% chance to Daze on Hit",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelDazing"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Diminishing_Suffix",
@@ -4438,11 +4456,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Pathfinding_Suffix",
-    "Name": "of Pathfinding (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Life Flask Charges gained",
+    "Name": "of Pathfinding (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Life Flask Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPathfinding"
   },
   {
@@ -4474,11 +4492,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Fountains_Suffix",
-    "Name": "of Fountains (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Mana Flask Charges gained",
+    "Name": "of Fountains (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Mana Flask Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelFountains"
   },
   {
@@ -4528,47 +4546,38 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Piercing_Suffix",
-    "Name": "of Piercing (Suffix): Notable Passive Skills in Radius also grant (5—10)% chance to Pierce an Enemy",
+    "Name": "of Piercing (Suffix): Notable Passive Skills in Radius also grant +(6—9)% Surpassing chance to Pierce a target",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPiercing"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Pinning_Suffix",
-    "Name": "of Pinning (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup",
+    "Name": "of Pinning (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Pin Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPinning"
   },
   {
-    "Id": "Jewel_Time-Lost_Emerald_of_Poisoning_Suffix",
-    "Name": "of Poisoning (Suffix): Small Passive Skills in Radius also grant 1% chance to Poison on Hit",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelPoisoning"
-  },
-  {
     "Id": "Jewel_Time-Lost_Emerald_Venomous_Prefix",
-    "Name": "Venomous (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Poison you inflict",
+    "Name": "Venomous (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Poison you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelVenomous"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Infection_Suffix",
-    "Name": "of Infection (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Poison Duration",
+    "Name": "of Infection (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Poison Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelInfection"
   },
   {
@@ -4600,21 +4609,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelGlaciers"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Sequencing_Suffix",
-    "Name": "of Sequencing (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Quarterstaves",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Fletching_Prefix",
@@ -4654,30 +4654,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Hastening_Suffix",
-    "Name": "of Hastening (Suffix): Notable Passive Skills in Radius also grant (2—5)% reduced Slowing Potency of Debuffs on You",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 2.0,
-    "MaxRoll": 5.0,
-    "GameModId": "JewelHastening"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Spearing_Suffix",
-    "Name": "of Spearing (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Spears",
-    "Type": "Suffix",
-    "Category": "Time-Lost Emerald",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Emerald_of_Hunting_Suffix",
-    "Name": "of Hunting (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Damage Bonus with Spears",
+    "Name": "of Hastening (Suffix): Notable Passive Skills in Radius also grant (5—2)% reduced Slowing Potency of Debuffs on You",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
     "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelCriticalDamage"
+    "MaxRoll": 2.0,
+    "GameModId": "JewelHastening"
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_Spearheaded_Prefix",
@@ -4726,11 +4708,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Emerald_of_Unsettling_Suffix",
-    "Name": "of Unsettling (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Parried Debuff Duration",
+    "Name": "of Unsettling (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Parried Debuff Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Emerald",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelUnsettling"
   },
   {
@@ -4770,6 +4752,96 @@
     "GameModId": "JewelHazardous"
   },
   {
+    "Id": "Jewel_Time-Lost_Emerald_Surprising_Prefix",
+    "Name": "Surprising (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Ambushing Skills",
+    "Type": "Prefix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelAmbushDamage"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Cooldown Recovery Rate for throwing Traps",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_Shanking_Prefix",
+    "Name": "Shanking (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Impale Magnitude",
+    "Type": "Prefix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelImpaleMagnitude"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_Sadistic_Suffix",
+    "Name": "Sadistic (Suffix): Notable Passive Skills in Radius also grant (3—4)% Surpassing chance to extract an additional Impale",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelImpaleExtract"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Small Passive Skills in Radius also grant Shades have (2—3)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_of_Night_Suffix",
+    "Name": "of Night (Suffix): Small Passive Skills in Radius also grant (2—3)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Notable Passive Skills in Radius also grant Hazards have (3—5)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 3.0,
+    "MaxRoll": 5.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Small Passive Skills in Radius also grant Fragment Skills deal (2—3)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelFragmentSkillDamage"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Notable Passive Skills in Radius also grant Sand Disks have (3—4)% increased Area of Effect",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Emerald_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Time-Lost Emerald",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskDistance"
+  },
+  {
     "Id": "Jewel_Time-Lost_Emerald_Overgrown_Prefix",
     "Name": "Overgrown (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Plant Skills",
     "Type": "Prefix",
@@ -4789,7 +4861,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Grand_Prefix",
-    "Name": "Grand (Prefix): Upgrades Radius to Largelocal jewel effect base radius [300]",
+    "Name": "Grand (Prefix): Upgrades Radius to Large25% reduced Effect of Small Passive Skills in Radiuslocal jewel effect base radius [300]",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 0.0,
@@ -4798,20 +4870,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Potency_Suffix",
-    "Name": "of Potency (Suffix): (15—25)% increased Effect of Small Passive Skills in Radius",
+    "Name": "of Potency (Suffix): (16—24)% increased Effect of Small Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelPotency"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Supremacy_Suffix",
-    "Name": "of Supremacy (Suffix): (15—25)% increased Effect of Notable Passive Skills in Radius",
+    "Name": "of Supremacy (Suffix): (16—24)% increased Effect of Notable Passive Skills in Radius",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelSupremacy"
   },
   {
@@ -4825,20 +4897,20 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Ailing_Suffix",
-    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased chance to inflict Ailments",
+    "Name": "of Ailing (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased chance to inflict Ailments",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAiling"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Acrimonious_Prefix",
-    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Ailments you inflict",
+    "Name": "Acrimonious (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Ailments you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelAcrimonious"
   },
   {
@@ -4878,31 +4950,13 @@
     "GameModId": "JewelShattering"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_Resonating_Suffix",
-    "Name": "Resonating (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Armour Break Duration",
+    "Id": "Jewel_Time-Lost_Diamond_of_Resonating_Suffix",
+    "Name": "of Resonating (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Armour Break Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelResonating"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Deadliness_Suffix",
-    "Name": "of Deadliness (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance for Attacks",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Demolishing_Suffix",
-    "Name": "of Demolishing (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Damage Bonus for Attack Damage",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelCriticalDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Combat_Prefix",
@@ -4923,21 +4977,12 @@
     "GameModId": "JewelAttackSpeed"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_Bleeding_Prefix",
-    "Name": "Bleeding (Prefix): Small Passive Skills in Radius also grant 1% chance to inflict Bleeding on Hit",
-    "Type": "Prefix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelBleeding"
-  },
-  {
     "Id": "Jewel_Time-Lost_Diamond_of_Haemophilia_Suffix",
-    "Name": "of Haemophilia (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Bleeding Duration",
+    "Name": "of Haemophilia (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Bleeding Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelHaemophilia"
   },
   {
@@ -4948,15 +4993,6 @@
     "MinRoll": 3.0,
     "MaxRoll": 5.0,
     "GameModId": "JewelStifling"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Blinding_Suffix",
-    "Name": "of Blinding (Suffix): Small Passive Skills in Radius also grant 1% chance to Blind Enemies on Hit with Attacks",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelBlinding"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Protecting_Prefix",
@@ -4987,21 +5023,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Perforating_Prefix",
-    "Name": "Perforating (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Bows",
+    "Name": "Perforating (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Bows",
     "Type": "Prefix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 3.0,
-    "GameModId": "JewelPerforating"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Nocking_Suffix",
-    "Name": "of Nocking (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Bows",
-    "Type": "Suffix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 1.0,
     "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
+    "GameModId": "JewelPerforating"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Enchanting_Suffix",
@@ -5032,11 +5059,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_the_Thicker_Suffix",
-    "Name": "of the Thicker (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Charm Charges gained",
+    "Name": "of the Thicker (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Charm Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JeweltheThicker"
   },
   {
@@ -5059,10 +5086,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Frost_Suffix",
-    "Name": "of Frost (Suffix): Notable Passive Skills in Radius also grant (6—12)% increased Chill Duration on Enemies",
+    "Name": "of Frost (Suffix): Notable Passive Skills in Radius also grant (8—12)% increased Chill Duration on Enemies",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelFrost"
   },
@@ -5104,43 +5131,25 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Rancorous_Prefix",
-    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (5—10)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
+    "Name": "Rancorous (Prefix): Notable Passive Skills in Radius also grant (6—9)% increased Magnitude of Damaging Ailments you inflict with Critical Hits",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelRancorous"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_of_Annihilation_Suffix",
-    "Name": "of Annihilation (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelCriticalChance"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Unmaking_Suffix",
-    "Name": "of Unmaking (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Spell Damage Bonus",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelSpellCriticalDamage"
-  },
-  {
     "Id": "Jewel_Time-Lost_Diamond_Bolting_Prefix",
-    "Name": "Bolting (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Crossbows",
+    "Name": "Bolting (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Crossbows",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 3.0,
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
     "GameModId": "JewelBolting"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Reloading_Suffix",
-    "Name": "of Reloading (Suffix): Notable Passive Skills in Radius also grant (5—7)% increased Crossbow Reload Speed",
+    "Name": "of Reloading (Suffix): Notable Passive Skills in Radius also grant (5—7)% increased Crossbow Reload speed",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 5.0,
@@ -5148,20 +5157,11 @@
     "GameModId": "JewelReloading"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_of_Rapidity_Suffix",
-    "Name": "of Rapidity (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Crossbows",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
     "Id": "Jewel_Time-Lost_Diamond_Expanding_Prefix",
-    "Name": "Expanding (Prefix): Notable Passive Skills in Radius also grant (3—6)% increased Area of Effect of Curses",
+    "Name": "Expanding (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Area of Effect of Curses",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
+    "MinRoll": 4.0,
     "MaxRoll": 6.0,
     "GameModId": "JewelAreaOfEffect"
   },
@@ -5184,6 +5184,15 @@
     "GameModId": "JewelHexing"
   },
   {
+    "Id": "Jewel_Time-Lost_Diamond_Lethal_Prefix",
+    "Name": "Lethal (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Daggers",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelDaggerDamage"
+  },
+  {
     "Id": "Jewel_Time-Lost_Diamond_of_Mind_Suffix",
     "Name": "of Mind (Suffix): Notable Passive Skills in Radius also grant 1% of Damage is taken from Mana before Life",
     "Type": "Suffix",
@@ -5194,30 +5203,21 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Exploiting_Prefix",
-    "Name": "Exploiting (Prefix): Small Passive Skills in Radius also grant (2—4)% increased Damage against Enemies with Fully Broken Armour",
+    "Name": "Exploiting (Prefix): Small Passive Skills in Radius also grant (3—4)% increased Damage against Enemies with Fully Broken Armour",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 2.0,
+    "MinRoll": 3.0,
     "MaxRoll": 4.0,
     "GameModId": "JewelExploiting"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Suffusion_Suffix",
-    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (3—5)% increased Duration of Damaging Ailments on Enemies",
+    "Name": "of Suffusion (Suffix): Notable Passive Skills in Radius also grant (4—5)% increased Duration of Damaging Ailments on Enemies",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
+    "MinRoll": 4.0,
     "MaxRoll": 5.0,
     "GameModId": "JewelSuffusion"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Dazing_Suffix",
-    "Name": "of Dazing (Suffix): Small Passive Skills in Radius also grant 1% chance to Daze on Hit",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelDazing"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Diminishing_Suffix",
@@ -5338,11 +5338,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Focusing_Prefix",
-    "Name": "Focusing (Prefix): Notable Passive Skills in Radius also grant (15—25)% increased Energy Shield from Equipped Focus",
+    "Name": "Focusing (Prefix): Notable Passive Skills in Radius also grant (16—24)% increased Energy Shield from Equipped Focus",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 15.0,
-    "MaxRoll": 25.0,
+    "MinRoll": 16.0,
+    "MaxRoll": 24.0,
     "GameModId": "JewelFocusing"
   },
   {
@@ -5356,11 +5356,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Freezing_Suffix",
-    "Name": "of Freezing (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Freeze Buildup",
+    "Name": "of Freezing (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Freeze Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelFreezing"
   },
   {
@@ -5392,11 +5392,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Burning_Prefix",
-    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Ignite Magnitude",
+    "Name": "Burning (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Ignite Magnitude",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelBurning"
   },
   {
@@ -5410,11 +5410,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Fending_Suffix",
-    "Name": "of Fending (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Knockback Distance",
+    "Name": "of Fending (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Knockback Distance",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelFending"
   },
   {
@@ -5437,11 +5437,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Pathfinding_Suffix",
-    "Name": "of Pathfinding (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Life Flask Charges gained",
+    "Name": "of Pathfinding (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Life Flask Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPathfinding"
   },
   {
@@ -5509,10 +5509,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Thumping_Suffix",
-    "Name": "of Thumping (Suffix): Notable Passive Skills in Radius also grant (6—12)% increased Stun Buildup with Maces",
+    "Name": "of Thumping (Suffix): Notable Passive Skills in Radius also grant (8—12)% increased Stun Buildup with Maces",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelThumping"
   },
@@ -5527,11 +5527,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Fountains_Suffix",
-    "Name": "of Fountains (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Mana Flask Charges gained",
+    "Name": "of Fountains (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Mana Flask Charges gained",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelFountains"
   },
   {
@@ -5635,19 +5635,19 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Marshalling_Suffix",
-    "Name": "of Marshalling (Suffix): Notable Passive Skills in Radius also grant Minions have (5—10)% increased Critical Hit Chance",
+    "Name": "of Marshalling (Suffix): Notable Passive Skills in Radius also grant Minions have (6—9)% increased Critical Hit Chance",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelMinionCriticalChance"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Gripping_Suffix",
-    "Name": "of Gripping (Suffix): Notable Passive Skills in Radius also grant Minions have (6—12)% increased Critical Damage Bonus",
+    "Name": "of Gripping (Suffix): Notable Passive Skills in Radius also grant Minions have (8—12)% increased Critical Damage Bonus",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelMinionCriticalMultiplier"
   },
@@ -5698,10 +5698,10 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Offering_Suffix",
-    "Name": "of Offering (Suffix): Notable Passive Skills in Radius also grant Offering Skills have (6—12)% increased Duration",
+    "Name": "of Offering (Suffix): Notable Passive Skills in Radius also grant Offering Skills have (8—12)% increased Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 6.0,
+    "MinRoll": 8.0,
     "MaxRoll": 12.0,
     "GameModId": "JewelOffering"
   },
@@ -5725,47 +5725,38 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Piercing_Suffix",
-    "Name": "of Piercing (Suffix): Notable Passive Skills in Radius also grant (5—10)% chance to Pierce an Enemy",
+    "Name": "of Piercing (Suffix): Notable Passive Skills in Radius also grant +(6—9)% Surpassing chance to Pierce a target",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPiercing"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Pinning_Suffix",
-    "Name": "of Pinning (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Pin Buildup",
+    "Name": "of Pinning (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Pin Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelPinning"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_of_Poisoning_Suffix",
-    "Name": "of Poisoning (Suffix): Small Passive Skills in Radius also grant 1% chance to Poison on Hit",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 0.0,
-    "MaxRoll": 0.0,
-    "GameModId": "JewelPoisoning"
-  },
-  {
     "Id": "Jewel_Time-Lost_Diamond_Venomous_Prefix",
-    "Name": "Venomous (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Poison you inflict",
+    "Name": "Venomous (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Poison you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelVenomous"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Infection_Suffix",
-    "Name": "of Infection (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Poison Duration",
+    "Name": "of Infection (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Poison Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelInfection"
   },
   {
@@ -5797,21 +5788,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Glaciers_Suffix",
-    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Freeze Buildup with Quarterstaves",
+    "Name": "of Glaciers (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Freeze Buildup with Quarterstaves",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelGlaciers"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Sequencing_Suffix",
-    "Name": "of Sequencing (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Quarterstaves",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Fletching_Prefix",
@@ -5842,11 +5824,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Shielding_Prefix",
-    "Name": "Shielding (Prefix): Notable Passive Skills in Radius also grant (8—15)% increased Armour, Evasion and Energy Shield from Equipped Shield",
+    "Name": "Shielding (Prefix): Notable Passive Skills in Radius also grant (9—14)% increased Armour, Evasion and Energy Shield from Equipped Shield",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 8.0,
-    "MaxRoll": 15.0,
+    "MinRoll": 9.0,
+    "MaxRoll": 14.0,
     "GameModId": "JewelShielding"
   },
   {
@@ -5878,30 +5860,12 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Hastening_Suffix",
-    "Name": "of Hastening (Suffix): Notable Passive Skills in Radius also grant (2—5)% reduced Slowing Potency of Debuffs on You",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 2.0,
-    "MaxRoll": 5.0,
-    "GameModId": "JewelHastening"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Spearing_Suffix",
-    "Name": "of Spearing (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Attack Speed with Spears",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JewelAttackSpeed"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Hunting_Suffix",
-    "Name": "of Hunting (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Critical Damage Bonus with Spears",
+    "Name": "of Hastening (Suffix): Notable Passive Skills in Radius also grant (5—2)% reduced Slowing Potency of Debuffs on You",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 5.0,
-    "MaxRoll": 10.0,
-    "GameModId": "JewelCriticalDamage"
+    "MaxRoll": 2.0,
+    "GameModId": "JewelHastening"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Spearheaded_Prefix",
@@ -5911,15 +5875,6 @@
     "MinRoll": 1.0,
     "MaxRoll": 2.0,
     "GameModId": "JewelSpearheaded"
-  },
-  {
-    "Id": "Jewel_Time-Lost_Diamond_of_Annihilating_Suffix",
-    "Name": "of Annihilating (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Critical Hit Chance for Spells",
-    "Type": "Suffix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
-    "GameModId": "JewelSpellCriticalChance"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Mystic_Prefix",
@@ -5932,11 +5887,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Stunning_Suffix",
-    "Name": "of Stunning (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Stun Buildup",
+    "Name": "of Stunning (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Stun Buildup",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelStunning"
   },
   {
@@ -5950,7 +5905,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Barriers_Suffix",
-    "Name": "of Barriers (Suffix): Small Passive Skills in Radius also grant Gain additional Stun Threshold equal to (1—2)% of maximum Energy Shield",
+    "Name": "of Barriers (Suffix): Small Passive Skills in Radius also grant Add (1—2)% of maximum Energy Shield to your Stun Threshold",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 1.0,
@@ -5959,7 +5914,7 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Inuring_Suffix",
-    "Name": "of Inuring (Suffix): Small Passive Skills in Radius also grant Gain additional Ailment Threshold equal to (1—2)% of maximum Energy Shield",
+    "Name": "of Inuring (Suffix): Small Passive Skills in Radius also grant Add (1—2)% of maximum Energy Shield to your Ailment Threshold",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
     "MinRoll": 1.0,
@@ -5977,12 +5932,21 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Haemorrhaging_Prefix",
-    "Name": "Haemorrhaging (Prefix): Notable Passive Skills in Radius also grant (3—7)% increased Magnitude of Bleeding you inflict",
+    "Name": "Haemorrhaging (Prefix): Notable Passive Skills in Radius also grant (4—6)% increased Magnitude of Bleeding you inflict",
     "Type": "Prefix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelHaemorrhaging"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_Vicious_Prefix",
+    "Name": "Vicious (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Damage with Swords",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelSwordDamage"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Retaliating_Prefix",
@@ -6021,6 +5985,15 @@
     "GameModId": "JewelAncestry"
   },
   {
+    "Id": "Jewel_Time-Lost_Diamond_Trapping_Prefix",
+    "Name": "Trapping (Prefix): Small Passive Skills in Radius also grant (1—2)% increased Trap Damage",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 1.0,
+    "MaxRoll": 2.0,
+    "GameModId": "JewelTrapDamage"
+  },
+  {
     "Id": "Jewel_Time-Lost_Diamond_Triggered_Prefix",
     "Name": "Triggered (Prefix): Small Passive Skills in Radius also grant Triggered Spells deal (2—3)% increased Spell Damage",
     "Type": "Prefix",
@@ -6031,11 +6004,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Rallying_Suffix",
-    "Name": "of Rallying (Suffix): Notable Passive Skills in Radius also grant (3—7)% increased Warcry Cooldown Recovery Rate",
+    "Name": "of Rallying (Suffix): Notable Passive Skills in Radius also grant (4—6)% increased Warcry Cooldown Recovery Rate",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 7.0,
+    "MinRoll": 4.0,
+    "MaxRoll": 6.0,
     "GameModId": "JewelRallying"
   },
   {
@@ -6094,11 +6067,11 @@
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_of_Unsettling_Suffix",
-    "Name": "of Unsettling (Suffix): Notable Passive Skills in Radius also grant (5—10)% increased Parried Debuff Duration",
+    "Name": "of Unsettling (Suffix): Notable Passive Skills in Radius also grant (6—9)% increased Parried Debuff Duration",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 5.0,
-    "MaxRoll": 10.0,
+    "MinRoll": 6.0,
+    "MaxRoll": 9.0,
     "GameModId": "JewelUnsettling"
   },
   {
@@ -6138,15 +6111,6 @@
     "GameModId": "JewelHazardous"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_Incise_Prefix",
-    "Name": "Incise (Prefix): Small Passive Skills in Radius also grant (3—5)% chance for Attack Hits to apply Incision",
-    "Type": "Prefix",
-    "Category": "Time-Lost Diamond",
-    "MinRoll": 3.0,
-    "MaxRoll": 5.0,
-    "GameModId": "JewelIncise"
-  },
-  {
     "Id": "Jewel_Time-Lost_Diamond_of_Valour_Suffix",
     "Name": "of Valour (Suffix): Notable Passive Skills in Radius also grant (8—12)% increased Glory generation for Banner Skills",
     "Type": "Suffix",
@@ -6183,13 +6147,103 @@
     "GameModId": "JewelAreaOfEffect"
   },
   {
-    "Id": "Jewel_Time-Lost_Diamond_of_the_Wild_Suffix",
-    "Name": "of the Wild (Suffix): Notable Passive Skills in Radius also grant (1—2)% increased Skill Speed while Shapeshifted",
+    "Id": "Jewel_Time-Lost_Diamond_Surprising_Prefix",
+    "Name": "Surprising (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Damage with Ambushing Skills",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelAmbushDamage"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Scavenging_Suffix",
+    "Name": "of Scavenging (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Cooldown Recovery Rate for throwing Traps",
     "Type": "Suffix",
     "Category": "Time-Lost Diamond",
-    "MinRoll": 1.0,
-    "MaxRoll": 2.0,
-    "GameModId": "JeweltheWild"
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelTrapCooldownRecovery"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_Shanking_Prefix",
+    "Name": "Shanking (Prefix): Small Passive Skills in Radius also grant (2—3)% increased Impale Magnitude",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelImpaleMagnitude"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_Sadistic_Suffix",
+    "Name": "Sadistic (Suffix): Notable Passive Skills in Radius also grant (3—4)% Surpassing chance to extract an additional Impale",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelImpaleExtract"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_Deepening_Suffix",
+    "Name": "Deepening (Suffix): Small Passive Skills in Radius also grant Shades have (2—3)% increased maximum Life",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeLife"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Night_Suffix",
+    "Name": "of Night (Suffix): Small Passive Skills in Radius also grant (2—3)% increased Shade duration",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelShadeDuration"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Rearming_Suffix",
+    "Name": "of Rearming (Suffix): Notable Passive Skills in Radius also grant Hazards have (3—5)% Surpassing Chance to Rearm",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 3.0,
+    "MaxRoll": 5.0,
+    "GameModId": "JewelHazardRearm"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_Clustered_Prefix",
+    "Name": "Clustered (Prefix): Small Passive Skills in Radius also grant Fragment Skills deal (2—3)% increased Damage",
+    "Type": "Prefix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 2.0,
+    "MaxRoll": 3.0,
+    "GameModId": "JewelFragmentSkillDamage"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Kinesis_Suffix",
+    "Name": "of Kinesis (Suffix): Notable Passive Skills in Radius also grant Sand Disks have (3—4)% increased Area of Effect",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskAreaOfEffect"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Hurling_Suffix",
+    "Name": "of Hurling (Suffix): Notable Passive Skills in Radius also grant (3—4)% increased Sand Disk Travel Distance",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelSandDiskDistance"
+  },
+  {
+    "Id": "Jewel_Time-Lost_Diamond_of_Apocalypse_Suffix",
+    "Name": "of Apocalypse (Suffix): Notable Passive Skills in Radius also grant (3—4)% Surpassing Chance to create an additional Fissure",
+    "Type": "Suffix",
+    "Category": "Time-Lost Diamond",
+    "MinRoll": 3.0,
+    "MaxRoll": 4.0,
+    "GameModId": "JewelAdditionalFissure"
   },
   {
     "Id": "Jewel_Time-Lost_Diamond_Bestial_Prefix",
