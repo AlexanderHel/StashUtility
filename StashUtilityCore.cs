@@ -1491,8 +1491,11 @@ namespace StashUtility
             // 4. Process Merchant Purchase Panel if open
             if (Settings.EnableMerchantPurchasePanel)
             {
-                var merchantPanelParent = ResolvePath(gameUi.Address, new int[] { 80, 8, 1 });
-                if (merchantPanelParent != IntPtr.Zero)
+                var merchantPanelRoot = ResolvePath(gameUi.Address, new int[] { 86 });
+                var merchantPanelParent = (merchantPanelRoot != IntPtr.Zero && IsElementVisible(merchantPanelRoot))
+                    ? ResolvePath(merchantPanelRoot, new int[] { 7, 1 })
+                    : IntPtr.Zero;
+                if (merchantPanelParent != IntPtr.Zero && IsElementVisible(merchantPanelParent))
                 {
                     var parentOff = ReadMemory<UiElementBaseOffset>(merchantPanelParent);
                     var tabs = ReadStdVector<IntPtr>(parentOff.ChildrensPtr);
