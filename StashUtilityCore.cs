@@ -2213,11 +2213,11 @@ namespace StashUtility
                 explicitModsCount = modsComponent.ExplicitMods.Count;
                 revives = Math.Max(0, Math.Min(5, 6 - explicitModsCount));
                 var statsFromMods = GetStatsFromMods(modsComponent);
-                bool hasDropChance = statsFromMods.TryGetValue((GameStats)8106, out var rawDropChance);
-                bool hasRarity = statsFromMods.TryGetValue((GameStats)8102, out var rawRarity);
-                bool hasPackSize = statsFromMods.TryGetValue((GameStats)8103, out var rawPackSize);
-                bool hasMonsterRarity = statsFromMods.TryGetValue((GameStats)8104, out var rawMonsterRarity);
-                bool hasMonsterEffectiveness = statsFromMods.TryGetValue((GameStats)8105, out var rawMonsterEffectiveness);
+                bool hasDropChance = statsFromMods.TryGetValue(GameStats.map_map_item_drop_chance_positive_percentage_final_from_map, out var rawDropChance);
+                bool hasRarity = statsFromMods.TryGetValue(GameStats.map_item_drop_rarity_positive_percentage_final_from_map, out var rawRarity);
+                bool hasPackSize = statsFromMods.TryGetValue(GameStats.map_pack_size_positive_percentage_final_from_map, out var rawPackSize);
+                bool hasMonsterRarity = statsFromMods.TryGetValue(GameStats.map_number_of_magic_and_rare_packs_positive_percentage_final_and_rare_monster_modifiers_chance_positive_percentage_final_from_map, out var rawMonsterRarity);
+                bool hasMonsterEffectiveness = statsFromMods.TryGetValue(GameStats.map_monster_potency_positive_percentage_final_from_map, out var rawMonsterEffectiveness);
                 bool hasMemoryStats = hasDropChance || hasRarity || hasPackSize || hasMonsterRarity || hasMonsterEffectiveness;
                 if (hasDropChance) sumDropChance = rawDropChance;
                 if (hasRarity) sumRarity = rawRarity;
