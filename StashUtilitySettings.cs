@@ -129,6 +129,16 @@ namespace StashUtility
         public Dictionary<string, float> JewelModRequiredMinRolls = new();
         public Dictionary<string, List<StashUtility.Models.JewelGroup>> JewelCategoryGroups = new();
 
+        // Jewelry & Relic Tier Filters
+        public Dictionary<string, StashUtility.Models.ItemCategoryFilterSettings> ItemFilterCategories = new();
+        public bool ShowJewelryModBorder = true;
+        public bool ShowRelicModBorder = true;
+        public bool ShowMatchCountBadge = true;
+        public Vector4 JewelryGoodColor = new(1.0f, 0.72f, 0.15f, 1.0f);  // Warm Amber/Gold
+        public Vector4 JewelryColorGreat = new(0.2f, 1.0f, 0.85f, 1.0f);   // Bright Teal
+        public Vector4 RelicGoodColor = new(0.35f, 0.85f, 1.0f, 1.0f);     // Sky Cyan
+        public Vector4 RelicColorGreat = new(1.0f, 0.84f, 0.0f, 1.0f);     // Gold
+
         // Debug Probe Mode
         public bool EnableDebugProbe = false;
         public bool EnableMerchantPurchasePanel = false;

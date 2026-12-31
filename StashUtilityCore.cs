@@ -19,7 +19,7 @@ namespace StashUtility
     using System.Reflection;
     using System.Runtime.InteropServices;
 
-    public sealed class StashUtilityCore : PCore<StashUtilitySettings>
+    public sealed partial class StashUtilityCore : PCore<StashUtilitySettings>
     {
         private object handleObj;
         private MethodInfo readStdWStringMethod;
@@ -210,7 +210,131 @@ namespace StashUtility
                 }
             }
 
+            InitItemFilterCategories();
             InitReflection();
+        }
+
+        private void InitItemFilterCategories()
+        {
+            if (Settings.ItemFilterCategories == null)
+            {
+                Settings.ItemFilterCategories = new Dictionary<string, Models.ItemCategoryFilterSettings>();
+            }
+
+            foreach (var cat in Data.ItemModDatabase.AllCategories)
+            {
+                if (!Settings.ItemFilterCategories.TryGetValue(cat, out var cfg) || cfg == null)
+                {
+                    bool isRelic = Data.ItemModDatabase.IsRelicCategory(cat);
+                    cfg = new Models.ItemCategoryFilterSettings
+                    {
+                        Enabled = false,
+                        AllowMagic = isRelic,
+                        AllowRare = !isRelic,
+                        DefaultMinTier = 3,
+                        Profiles = new List<Models.ItemFilterProfileGroup>
+                        {
+                            new Models.ItemFilterProfileGroup
+                            {
+                                Name = "Default",
+                                Enabled = true,
+                                MinMatchingMods = 2,
+                                FilterGreat = false,
+                                MinGreatMatchingMods = 3
+                            }
+                        }
+                    };
+                    Settings.ItemFilterCategories[cat] = cfg;
+                }
+                else
+                {
+                    cfg.Profiles ??= new List<Models.ItemFilterProfileGroup>();
+                    cfg.ModRules ??= new Dictionary<string, int>();
+                    if (cfg.DefaultMinTier < 0) cfg.DefaultMinTier = 3;
+
+                    if (cfg.Profiles.Count == 0)
+                    {
+                        var migrated = new Models.ItemFilterProfileGroup
+                        {
+                            Name = "Default",
+                            Enabled = true,
+                            MinMatchingMods = Math.Clamp(cfg.MinMatchingMods, 1, 6),
+                            FilterGreat = cfg.FilterGreat,
+                            MinGreatMatchingMods = Math.Clamp(cfg.MinGreatMatchingMods, 1, 6),
+                            ModRules = new Dictionary<string, int>(cfg.ModRules)
+                        };
+                        cfg.Profiles.Add(migrated);
+                        cfg.ModRules.Clear();
+                    }
+
+                    foreach (var p in cfg.Profiles)
+                    {
+                        p.ModRules ??= new Dictionary<string, int>();
+                    }
+                }
+            }
+        }
+
+        private bool HasAnyItemFilterEnabled()
+        {
+            if (Settings.ItemFilterCategories == null) return false;
+            foreach (var cfg in Settings.ItemFilterCategories.Values)
+            {
+                if (cfg != null && cfg.Enabled) return true;
+            }
+            return false;
+        }
+
+        private static bool TryGetItemFilterCategory(string baseName, string path, out string categoryKey, out bool isRelic)
+        {
+            categoryKey = string.Empty;
+            isRelic = false;
+
+            string p = path ?? string.Empty;
+            string n = baseName ?? string.Empty;
+
+            if (p.StartsWith("Metadata/Items/Rings/", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Rings";
+                return true;
+            }
+            if (p.StartsWith("Metadata/Items/Amulets/", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Amulets";
+                return true;
+            }
+            if (p.StartsWith("Metadata/Items/Belts/", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Belts";
+                return true;
+            }
+
+            if (p.Equals("Metadata/Items/Relics/SanctumRelic1x3", StringComparison.OrdinalIgnoreCase) || n.Equals("Amphora Relic", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Amphora Relic";
+                isRelic = true;
+                return true;
+            }
+            if (p.Equals("Metadata/Items/Relics/SanctumRelic1x4", StringComparison.OrdinalIgnoreCase) || n.Equals("Vase Relic", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Vase Relic";
+                isRelic = true;
+                return true;
+            }
+            if (p.Equals("Metadata/Items/Relics/SanctumRelic2x1", StringComparison.OrdinalIgnoreCase) || n.Equals("Seal Relic", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Seal Relic";
+                isRelic = true;
+                return true;
+            }
+            if (p.Equals("Metadata/Items/Relics/SanctumRelic3x1", StringComparison.OrdinalIgnoreCase) || n.Equals("Tapestry Relic", StringComparison.OrdinalIgnoreCase))
+            {
+                categoryKey = "Tapestry Relic";
+                isRelic = true;
+                return true;
+            }
+
+            return false;
         }
 
         public override void SaveSettings()
@@ -229,909 +353,6 @@ namespace StashUtility
             catch
             {
                 // Ignored
-            }
-        }
-
-        private void DrawMinMaxFilterTableRow(string label, string id, int maxSliderVal, ref bool filterMin, ref int minVal, ref bool filterMax, ref int maxVal)
-        {
-            ImGui.PushID(id);
-            ImGui.TableNextRow();
-            
-            // Column 1: Label
-            ImGui.TableNextColumn();
-            ImGui.AlignTextToFramePadding();
-            ImGui.Text(PluginText.T($"stashutility.criteria.{id}", label));
-            
-            // Column 2: Min
-            ImGui.TableNextColumn();
-            ImGui.Checkbox(PluginText.T("stashutility.min", "Min"), ref filterMin);
-            if (filterMin)
-            {
-                ImGui.SameLine();
-                ImGui.SetNextItemWidth(120f);
-                ImGui.SliderInt("##minval", ref minVal, 0, maxSliderVal);
-            }
-            
-            // Column 3: Max
-            ImGui.TableNextColumn();
-            ImGui.Checkbox(PluginText.T("stashutility.max", "Max"), ref filterMax);
-            if (filterMax)
-            {
-                ImGui.SameLine();
-                ImGui.SetNextItemWidth(120f);
-                ImGui.SliderInt("##maxval", ref maxVal, 0, maxSliderVal);
-            }
-            
-            ImGui.PopID();
-        }
-
-        public override void DrawSettings()
-        {
-            ImGui.Checkbox(PluginText.T("stashutility.show_in_bg", "Show Overlay When Game in Background"), ref Settings.ShowOverlayInBackground);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.show_in_bg_tooltip", "If checked, the waystone highlights will remain visible even when the game window is in the background."));
-
-            ImGui.Checkbox(PluginText.T("stashutility.enable_merchant_purchase", "Enable Merchant Purchase Panel Overlay"), ref Settings.EnableMerchantPurchasePanel);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.enable_merchant_purchase_tooltip", "When checked, waystones and tablets in the active merchant purchase panel tab will be highlighted based on your criteria."));
-
-            ImGui.Checkbox(PluginText.T("stashutility.enable_debug", "Enable Debug Settings"), ref Settings.EnableDebugProbe);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.enable_debug_tooltip", "Enables advanced debugging options, interactive explorer, and hovered item inspector."));
-
-            if (Settings.EnableDebugProbe)
-            {
-                var settingsGameUi = Core.States.InGameStateObject.GameUi;
-                if (settingsGameUi != null && settingsGameUi.Address != IntPtr.Zero)
-                {
-                    ImGui.SeparatorText("Active Stash Processing Debug Info");
-                    bool isCoopMode = Core.GHSettings.EnableControllerMode && settingsGameUi.LeftPanel.Address != IntPtr.Zero;
-                    if (isCoopMode)
-                    {
-                        ImGui.Text($"Coop Mode: TRUE");
-                        ImGui.Text($"P1 LeftPanel: 0x{coopDebug.P1LeftPanel.ToInt64():X}");
-                        ImGui.Text($"P1 StashTabsContainer: 0x{coopDebug.P1StashTabsContainer.ToInt64():X}");
-                        ImGui.Text($"P1 ActiveTab: 0x{coopDebug.P1ActiveTab.ToInt64():X}");
-                        ImGui.Text($"P1 Status: {coopDebug.P1Status}");
-                        
-                        if (coopDebug.P1TabsInfo != null && coopDebug.P1TabsInfo.Count > 0 && ImGui.TreeNode("P1 Tabs List Details"))
-                        {
-                            foreach (var info in coopDebug.P1TabsInfo)
-                            {
-                                ImGui.Text(info);
-                            }
-                            ImGui.TreePop();
-                        }
-
-                        ImGui.Separator();
-                        ImGui.Text($"P2 RightPanel: 0x{coopDebug.P2RightPanel.ToInt64():X}");
-                        ImGui.Text($"P2 StashTabsContainer: 0x{coopDebug.P2StashTabsContainer.ToInt64():X}");
-                        ImGui.Text($"P2 ActiveTab: 0x{coopDebug.P2ActiveTab.ToInt64():X}");
-                        ImGui.Text($"P2 Status: {coopDebug.P2Status}");
-
-                        if (coopDebug.P2TabsInfo != null && coopDebug.P2TabsInfo.Count > 0 && ImGui.TreeNode("P2 Tabs List Details"))
-                        {
-                            foreach (var info in coopDebug.P2TabsInfo)
-                            {
-                                ImGui.Text(info);
-                            }
-                            ImGui.TreePop();
-                        }
-                    }
-                    else
-                    {
-                        ImGui.Text($"Coop Mode: FALSE (Single Player)");
-                        ImGui.Text($"LeftPanel: 0x{spDebug.LeftPanel.ToInt64():X}");
-                        ImGui.Text($"StashTabsPath: {spDebug.StashTabsPath}");
-                        ImGui.Text($"StashTabsContainer: 0x{spDebug.StashTabsContainer.ToInt64():X}");
-                        ImGui.Text($"ActiveTab: 0x{spDebug.ActiveTab.ToInt64():X}");
-                        ImGui.Text($"Status: {spDebug.Status}");
-                    }
-                    ImGui.Spacing();
-                }
-
-                debugHoveredCurrentElement = false;
-                debugHoveredAllChildren = false;
-                debugHoveredChildIndex = -1;
-
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.debug.explorer_header", "UI Path Offsets (Debug Explorer)")))
-                {
-                    ImGui.SeparatorText(PluginText.T("stashutility.debug.path_nav", "Path Navigation"));
-
-                    // Sync currentDebugPath with Settings.PathString
-                    string expectedPathStr = string.Join(",", currentDebugPath);
-                    if (Settings.PathString != expectedPathStr)
-                    {
-                        try
-                        {
-                            if (string.IsNullOrWhiteSpace(Settings.PathString))
-                            {
-                                currentDebugPath.Clear();
-                            }
-                            else
-                            {
-                                currentDebugPath.Clear();
-                                currentDebugPath.AddRange(Settings.PathString
-                                    .Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
-                                    .Select(int.Parse));
-                            }
-                        }
-                        catch
-                        {
-                            // Invalid input, don't update list
-                        }
-                    }
-
-                    ImGui.InputText(PluginText.T("stashutility.debug.path_indices", "Path Indices"), ref Settings.PathString, 128);
-                    ImGuiHelper.ToolTip(PluginText.T("stashutility.debug.path_indices_tooltip", "Comma-separated indices starting from the LeftPanel root. Edit manually or click through the explorer."));
-
-                    if (ImGui.Button(PluginText.T("stashutility.debug.reset_path", "Reset Path to Default")))
-                    {
-                        Settings.PathString = "2,0,0,0,1,1,45,0,1";
-                    }
-                    ImGui.SameLine();
-                    if (ImGui.Button(PluginText.T("stashutility.debug.dump_tree", "Dump UI Tree to File")))
-                    {
-                        var gameUi = Core.States.InGameStateObject.GameUi;
-                        if (gameUi != null && gameUi.Address != IntPtr.Zero)
-                        {
-                            if (this.handleObj == null)
-                            {
-                                InitReflection();
-                            }
-                            if (this.handleObj != null)
-                            {
-                                try
-                                {
-                                    var pathIndices = Settings.PathString.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
-                                        .Select(int.Parse)
-                                        .ToArray();
-                                    var resolved = ResolvePath(gameUi.LeftPanel.Address, pathIndices);
-                                    if (resolved != IntPtr.Zero)
-                                    {
-                                        DumpUiTreeToFile(resolved);
-                                    }
-                                }
-                                catch (Exception ex)
-                                {
-                                    Console.WriteLine($"[StashUtility] Dump error: {ex}");
-                                }
-                            }
-                        }
-                    }
-
-                    ImGui.SeparatorText(PluginText.T("stashutility.debug.interactive_explorer", "Interactive Explorer"));
-
-                    ImGui.InputText(PluginText.T("stashutility.debug.custom_root", "Custom Root Address (Hex)"), ref explorerRootAddressStr, 64);
-                    ImGuiHelper.ToolTip(PluginText.T("stashutility.debug.custom_root_tooltip", "Leave empty to use gameUi.LeftPanel.Address as root."));
-
-                    ImGui.Text(PluginText.T("stashutility.debug.breadcrumbs", "Breadcrumbs:"));
-                    ImGui.SameLine();
-                    if (ImGui.Button(PluginText.T("stashutility.debug.root", "Root")))
-                    {
-                        currentDebugPath.Clear();
-                        Settings.PathString = string.Join(",", currentDebugPath);
-                    }
-                    for (int i = 0; i < currentDebugPath.Count; i++)
-                    {
-                        ImGui.SameLine();
-                        ImGui.Text("->");
-                        ImGui.SameLine();
-                        if (ImGui.Button($"[{currentDebugPath[i]}]##path_{i}"))
-                        {
-                            var truncated = currentDebugPath.Take(i + 1).ToList();
-                            currentDebugPath.Clear();
-                            currentDebugPath.AddRange(truncated);
-                            Settings.PathString = string.Join(",", currentDebugPath);
-                        }
-                    }
-
-                    var root = GetExplorerRootAddress();
-                    var current = root;
-                    bool pathValid = true;
-                    int failedIndex = -1;
-
-                    for (int i = 0; i < currentDebugPath.Count; i++)
-                    {
-                        if (current == IntPtr.Zero)
-                        {
-                            pathValid = false;
-                            failedIndex = i;
-                            break;
-                        }
-                        var off = ReadMemory<UiElementBaseOffset>(current);
-                        var kids = ReadStdVector<IntPtr>(off.ChildrensPtr);
-                        var idx = currentDebugPath[i];
-                        if (idx < 0 || idx >= kids.Length)
-                        {
-                            pathValid = false;
-                            failedIndex = i;
-                            break;
-                        }
-                        current = kids[idx];
-                    }
-
-                    this.debugCurrentAddress = current;
-
-                    if (root == IntPtr.Zero)
-                    {
-                        ImGui.TextColored(new Vector4(1, 0, 0, 1), PluginText.T("stashutility.debug.root_null", "Root address is null. (Game UI not loaded?)"));
-                    }
-                    else if (!pathValid)
-                    {
-                        ImGui.TextColored(new Vector4(1, 0, 0, 1), PluginText.F("stashutility.debug.path_failed", "Path resolution failed at index step {0}.", failedIndex));
-                    }
-                    else if (current != IntPtr.Zero)
-                    {
-                        var off = ReadMemory<UiElementBaseOffset>(current);
-                        var stringId = ReadStdWString(off.StringIdPtr);
-                        var isVis = UiElementBaseFuncs.IsVisibleChecker(off.Flags);
-
-                        ImGui.TextColored(new Vector4(0, 1, 0, 1), PluginText.T("stashutility.debug.path_success", "Path resolved successfully!"));
-                        ImGui.SameLine();
-                        ImGui.SmallButton(PluginText.T("stashutility.debug.hover_active", "Hover me to highlight active node in game"));
-                        if (ImGui.IsItemHovered())
-                        {
-                            debugHoveredCurrentElement = true;
-                        }
-
-                        ImGuiHelper.IntPtrToImGui(PluginText.T("stashutility.debug.active_node_addr", "Active Node Addr"), current);
-                        ImGui.Text(PluginText.F("stashutility.debug.string_id_visible", "String ID: {0}  |  Visible: {1}", stringId, isVis));
-
-                        var kids = ReadStdVector<IntPtr>(off.ChildrensPtr);
-                        ImGui.SeparatorText(PluginText.F("stashutility.debug.children_count", "Children ({0})", kids.Length));
-
-                        ImGui.SmallButton(PluginText.T("stashutility.debug.hover_all_children", "Hover me to highlight all children bounds"));
-                        if (ImGui.IsItemHovered())
-                        {
-                            debugHoveredAllChildren = true;
-                        }
-
-                        if (ImGui.BeginChild("ExplorerChildrenList", new Vector2(0, 200), ImGuiChildFlags.Borders))
-                        {
-                            debugChildrenAddresses.Clear();
-                            for (int j = 0; j < kids.Length; j++)
-                            {
-                                var childAddr = kids[j];
-                                debugChildrenAddresses.Add(childAddr);
-                                if (childAddr == IntPtr.Zero)
-                                {
-                                    ImGui.Text(PluginText.F("stashutility.debug.null_pointer", "[{0}] Null Pointer", j));
-                                    continue;
-                                }
-
-                                var childOff = ReadMemory<UiElementBaseOffset>(childAddr);
-                                var childId = ReadStdWString(childOff.StringIdPtr);
-                                var childVis = UiElementBaseFuncs.IsVisibleChecker(childOff.Flags);
-
-                                if (childVis)
-                                {
-                                    ImGui.PushStyleColor(ImGuiCol.Text, new Vector4(0, 1, 0, 1));
-                                }
-                                else
-                                {
-                                    ImGui.PushStyleColor(ImGuiCol.Text, new Vector4(0.7f, 0.7f, 0.7f, 1));
-                                }
-
-                                if (ImGui.Selectable($"[{j}] Addr: 0x{childAddr.ToInt64():X} | ID: {childId}##child_{j}"))
-                                {
-                                    currentDebugPath.Add(j);
-                                    Settings.PathString = string.Join(",", currentDebugPath);
-                                }
-                                if (ImGui.IsItemHovered())
-                                {
-                                    debugHoveredChildIndex = j;
-                                }
-
-                                ImGui.PopStyleColor();
-                            }
-                        }
-                        ImGui.EndChild();
-                    }
-                }
-
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.debug.waystone_inspector_header", "Hovered Waystone Inspector (Debug)")))
-                {
-                    ImGui.Checkbox(PluginText.T("stashutility.debug.freeze_waystone", "Freeze Hovered Waystone"), ref freezeHoveredWaystone);
-                    ImGui.SameLine();
-                    if (ImGui.Button(PluginText.T("stashutility.debug.clear", "Clear")))
-                    {
-                        lastHoveredWaystone = null;
-                    }
-
-                    if (lastHoveredWaystone != null)
-                    {
-                        ImGui.SeparatorText(PluginText.T("stashutility.debug.item_details", "Item Details"));
-                        ImGuiHelper.IntPtrToImGui(PluginText.T("stashutility.debug.entity_address", "Entity Address"), lastHoveredWaystone.Address);
-                        ImGuiHelper.DisplayTextAndCopyOnClick($"Path: {lastHoveredWaystone.Path}", lastHoveredWaystone.Path);
-
-                        if (lastHoveredWaystone.TryGetComponent<Base>(out var baseComp))
-                        {
-                            ImGuiHelper.DisplayTextAndCopyOnClick($"Base Name: {baseComp.BaseItemName}", baseComp.BaseItemName);
-                            ImGuiHelper.DisplayTextAndCopyOnClick($"Internal Name: {baseComp.InternalName}", baseComp.InternalName);
-                        }
-
-                        if (lastHoveredWaystone.TryGetComponent<Mods>(out var modsComp))
-                        {
-                            ImGui.Text($"Rarity: {modsComp.Rarity}");
-
-                            if (modsComp.ImplicitMods.Count > 0 && ImGui.TreeNode("Implicit Mods"))
-                            {
-                                foreach (var mod in modsComp.ImplicitMods)
-                                {
-                                    ImGui.Text($"{mod.name}: ({mod.values.value0}, {mod.values.value1})");
-                                }
-                                ImGui.TreePop();
-                            }
-                            if (modsComp.ExplicitMods.Count > 0 && ImGui.TreeNode("Explicit Mods"))
-                            {
-                                foreach (var mod in modsComp.ExplicitMods)
-                                {
-                                    ImGui.Text($"{mod.name}: ({mod.values.value0}, {mod.values.value1})");
-                                }
-                                ImGui.TreePop();
-                            }
-                            if (modsComp.EnchantMods.Count > 0 && ImGui.TreeNode("Enchant Mods"))
-                            {
-                                foreach (var mod in modsComp.EnchantMods)
-                                {
-                                    ImGui.Text($"{mod.name}: ({mod.values.value0}, {mod.values.value1})");
-                                }
-                                ImGui.TreePop();
-                            }
-                            var statsFromMods = GetStatsFromMods(modsComp);
-                            if (statsFromMods.Count > 0)
-                            {
-                                ImGuiHelper.StatsWidget(statsFromMods, "Stats From Mods");
-                            }
-                        }
-
-                        if (lastHoveredWaystone.TryGetComponent<ObjectMagicProperties>(out var omp))
-                        {
-                            if (omp.ModStats.Count > 0)
-                            {
-                                ImGuiHelper.StatsWidget(omp.ModStats, "Stats From Magic Properties");
-                            }
-                        }
-
-                        if (lastHoveredWaystone.TryGetComponent<Mods>(out var modsCompForDebug))
-                        {
-                            var allRawMods = modsCompForDebug.ImplicitMods.Concat(modsCompForDebug.ExplicitMods).Concat(modsCompForDebug.EnchantMods).ToList();
-                            if (allRawMods.Count > 0 && ImGui.TreeNode("Raw Game Memory Mods (For Matching)"))
-                            {
-                                foreach (var mod in allRawMods)
-                                {
-                                    ImGui.Text($"Raw ID: {mod.name}");
-                                }
-                                ImGui.TreePop();
-                            }
-                        }
-
-                        ImGui.SeparatorText(PluginText.T("stashutility.debug.advanced", "Advanced"));
-                        if (ImGui.Button(PluginText.T("stashutility.debug.dump_full_memory", "Dump Full Memory To File")))
-                        {
-                            DumpAllWaystonesMemory(lastHoveredWaystone);
-                        }
-
-                        var field = typeof(Entity).GetField("componentAddresses", BindingFlags.Instance | BindingFlags.NonPublic);
-                        if (field != null)
-                        {
-                            if (field.GetValue(lastHoveredWaystone) is System.Collections.Concurrent.ConcurrentDictionary<string, IntPtr> dict)
-                            {
-                                if (ImGui.TreeNode("All Components (Raw Addresses)"))
-                                {
-                                    foreach (var kv in dict)
-                                    {
-                                        ImGuiHelper.IntPtrToImGui(kv.Key, kv.Value);
-                                    }
-                                    ImGui.TreePop();
-                                }
-                            }
-                        }
-                    }
-                    else
-                    {
-                        ImGui.TextColored(new Vector4(1, 1, 0, 1), PluginText.T("stashutility.debug.hover_hint", "Hover over a waystone in your Stash Tab to inspect it."));
-                    }
-                }
-            }
-
-            ImGui.Checkbox(PluginText.T("stashutility.enable_waystone_manager", "Enable Waystone Manager"), ref Settings.EnableWaystoneManager);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.enable_waystone_manager_tooltip", "Enables or disables highlighting of waystones."));
-
-            if (Settings.EnableWaystoneManager)
-            {
-                ImGui.Indent();
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.waystone_criteria_header", "Waystone Highlight Criteria (Normal)")))
-                {
-                    ImGui.SliderInt(PluginText.T("stashutility.min_tier", "Min Tier"), ref Settings.MinTier, 1, 16);
-                    ImGuiHelper.ToolTip(PluginText.T("stashutility.min_tier_tooltip", "Minimum Waystone Tier to highlight (Normal rarity is always ignored if Hide Normal Waystones is checked)."));
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_revives", "Filter Revives"), ref Settings.FilterMaxRevives);
-                    if (Settings.FilterMaxRevives)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.max_revives", "Max Revives Allowed##val"), ref Settings.MaxRevivesAvailable, 0, 5);
-                    }
-
-                    if (ImGui.BeginTable("FiltersTable", 3, ImGuiTableFlags.BordersInnerH | ImGuiTableFlags.PadOuterX))
-                    {
-                        ImGui.TableSetupColumn(PluginText.T("stashutility.table.criteria", "Criteria"), ImGuiTableColumnFlags.WidthFixed, 180f);
-                        ImGui.TableSetupColumn(PluginText.T("stashutility.table.min_limit", "Minimum Limit"), ImGuiTableColumnFlags.WidthFixed, 190f);
-                        ImGui.TableSetupColumn(PluginText.T("stashutility.table.max_limit", "Maximum Limit"), ImGuiTableColumnFlags.WidthFixed, 190f);
-
-                        DrawMinMaxFilterTableRow("Explicit Mods", "ExplicitMods", 10, ref Settings.FilterMinExplicitMods, ref Settings.MinExplicitMods, ref Settings.FilterMaxExplicitMods, ref Settings.MaxExplicitMods);
-                        DrawMinMaxFilterTableRow("Item Rarity", "ItemRarity", 200, ref Settings.FilterMinItemRarity, ref Settings.MinItemRarity, ref Settings.FilterMaxItemRarity, ref Settings.MaxItemRarity);
-                        DrawMinMaxFilterTableRow("Pack Size", "PackSize", 100, ref Settings.FilterMinPackSize, ref Settings.MinPackSize, ref Settings.FilterMaxPackSize, ref Settings.MaxPackSize);
-                        DrawMinMaxFilterTableRow("Monster Rarity", "MonsterRarity", 100, ref Settings.FilterMinMonsterRarity, ref Settings.MinMonsterRarity, ref Settings.FilterMaxMonsterRarity, ref Settings.MaxMonsterRarity);
-                        DrawMinMaxFilterTableRow("Monster Effectiveness", "MonsterEffectiveness", 100, ref Settings.FilterMinMonsterEffectiveness, ref Settings.MinMonsterEffectiveness, ref Settings.FilterMaxMonsterEffectiveness, ref Settings.MaxMonsterEffectiveness);
-                        DrawMinMaxFilterTableRow("Waystone Drop Chance", "DropChance", 300, ref Settings.FilterMinWaystoneDropChance, ref Settings.MinWaystoneDropChance, ref Settings.FilterMaxWaystoneDropChance, ref Settings.MaxWaystoneDropChance);
-
-                        ImGui.EndTable();
-                    }
-                }
-
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.waystone_mod_manager_header", "Waystone Mod Filter Manager")))
-                {
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_bad_mods_only_on_highlighted", "Only Filter Bad Mods on Criteria-Meeting Waystones"), ref Settings.FilterBadModsOnlyOnHighlighted);
-                    ImGuiHelper.ToolTip(PluginText.T("stashutility.filter_bad_mods_tooltip", "When checked, bad mod filtering is only applied to waystones that already meet the Tier and other active numerical criteria."));
-
-                    if (ImGui.BeginCombo(PluginText.T("stashutility.add_waystone_mod", "Add Waystone Mod"), PluginText.T("stashutility.select_from_database", "Select from database...")))
-                    {
-                        ImGui.InputTextWithHint("##searchWaystone", PluginText.T("stashutility.search_database", "Search database..."), ref waystoneSearchTerm, 64);
-                        var filtered = Data.ModDatabase.AllWaystoneMods
-                            .Where(m => m.Name.Contains(waystoneSearchTerm, StringComparison.OrdinalIgnoreCase) ||
-                                        m.Id.Contains(waystoneSearchTerm, StringComparison.OrdinalIgnoreCase))
-                            .ToList();
-
-                        foreach (var mod in filtered)
-                        {
-                            if (ImGui.Selectable($"{mod.Name}##{mod.Id}"))
-                            {
-                                if (!Settings.BadModPatterns.Contains(mod.Id) && !Settings.GoodModPatterns.Contains(mod.Id))
-                                {
-                                    Settings.BadModPatterns.Add(mod.Id);
-                                    SaveSettings();
-                                }
-                            }
-                        }
-                        ImGui.EndCombo();
-                    }
-
-                    DrawModListUI(PluginText.T("stashutility.bad_mods_title", "BAD WAYSTONE MODS (RED HIGHLIGHT)"), Settings.BadModPatterns, Settings.GoodModPatterns, new Vector4(1f, 0.4f, 0.4f, 1f), true);
-                    DrawModListUI(PluginText.T("stashutility.good_mods_title", "GOOD WAYSTONE MODS (GREEN HIGHLIGHT)"), Settings.GoodModPatterns, Settings.BadModPatterns, new Vector4(0.4f, 1f, 0.4f, 1f), false);
-                }
-
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.waystone_great_conditions_header", "Waystone GREAT Highlight Conditions")))
-                {
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_explicit_mods", "Filter Great Min Explicit Mods Count"), ref Settings.FilterGreatExplicitMods);
-                    if (Settings.FilterGreatExplicitMods)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_explicit_mods", "Min Great Explicit Mods"), ref Settings.MinGreatExplicitMods, 0, 10);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_max_explicit_mods", "Filter Great Max Explicit Mods Count"), ref Settings.FilterGreatMaxExplicitMods);
-                    if (Settings.FilterGreatMaxExplicitMods)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.max_great_explicit_mods", "Max Great Explicit Mods"), ref Settings.MaxGreatExplicitMods, 0, 10);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_rarity", "Filter Great Item Rarity"), ref Settings.FilterGreatRarity);
-                    if (Settings.FilterGreatRarity)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_rarity", "Min Great Rarity (%)"), ref Settings.MinGreatRarity, 0, 200);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_pack_size", "Filter Great Pack Size"), ref Settings.FilterGreatPackSize);
-                    if (Settings.FilterGreatPackSize)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_pack_size", "Min Great Pack Size (%)"), ref Settings.MinGreatPackSize, 0, 100);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_monster_rarity", "Filter Great Monster Rarity"), ref Settings.FilterGreatMonstRarity);
-                    if (Settings.FilterGreatMonstRarity)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_monster_rarity", "Min Great Monster Rarity (%)"), ref Settings.MinGreatMonstRarity, 0, 100);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_monster_effectiveness", "Filter Great Monster Effectiveness"), ref Settings.FilterGreatEffect);
-                    if (Settings.FilterGreatEffect)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_monster_effectiveness", "Min Great Effectiveness (%)"), ref Settings.MinGreatEffect, 0, 100);
-                    }
-
-                    ImGui.Checkbox(PluginText.T("stashutility.filter_great_waystone_drop_chance", "Filter Great Waystone Drop Chance"), ref Settings.FilterGreatDropChance);
-                    if (Settings.FilterGreatDropChance)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        ImGui.SliderInt(PluginText.T("stashutility.min_great_waystone_drop_chance", "Min Great Drop Chance (%)"), ref Settings.MinGreatDropChance, 0, 300);
-                    }
-                }
-                ImGui.Unindent();
-            }
-
-            ImGui.Checkbox(PluginText.T("stashutility.enable_tablet_manager", "Enable Tablet Manager"), ref Settings.EnableTabletManager);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.enable_tablet_manager_tooltip", "Enables or disables highlighting of precursor/breach tablets."));
-            if (Settings.EnableTabletManager)
-            {
-                ImGui.Indent();
-                ImGui.Checkbox(PluginText.T("stashutility.disable_bad_tablet_highlight", "Disable Bad Tablet Highlight"), ref Settings.DisableBadTabletHighlight);
-                ImGui.Unindent();
-            }
-
-            if (Settings.EnableTabletManager)
-            {
-                ImGui.Indent();
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.tablet_mod_manager_header", "Tablet Mod Filter Manager")))
-                {
-                    ImGui.SetNextItemWidth(150f);
-                    if (ImGui.SliderInt(PluginText.T("stashutility.min_tablet_mods_to_highlight", "Min Good Mods To Highlight"), ref Settings.MinTabletGoodModsToHighlight, 1, 5)) SaveSettings();
-                    
-                    ImGui.SetNextItemWidth(150f);
-                    if (ImGui.SliderInt(PluginText.T("stashutility.min_good_mods_to_ignore_bad", "Min Good Mods To Ignore Bad"), ref Settings.MinGoodModsToIgnoreBad, 0, 6)) SaveSettings();
-                    ImGuiHelper.ToolTip(PluginText.T("stashutility.min_good_mods_to_ignore_bad_tooltip", "If a tablet has this many good mods, it will ignore any bad mods and still be highlighted as Good/Great."));
-
-                    if (ImGui.Checkbox(PluginText.T("stashutility.filter_tablet_great", "Filter Tablet Great Status"), ref Settings.FilterTabletGreat)) SaveSettings();
-                    if (Settings.FilterTabletGreat)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        if (ImGui.SliderInt(PluginText.T("stashutility.min_good_tablet_mods", "Min Good Tablet Mods Count"), ref Settings.MinTabletGoodMods, 1, 5)) SaveSettings();
-                    }
-                    ImGui.Spacing();
-
-                    if (ImGui.BeginTabBar("TabletMechanicsTabs"))
-                    {
-                        foreach (var tabletType in StashUtilitySettings.TabletTypes)
-                        {
-                            string tabName = tabletType;
-                            string tabId = tabletType.Replace(" ", "");
-
-                            if (ImGui.BeginTabItem(PluginText.T($"stashutility.tablet.category.{tabId}", tabName)))
-                            {
-                                var profile = Settings.TabletProfiles[tabletType];
-
-                                Func<Models.TabletMod, bool> filterFunc = tabletType switch
-                                {
-                                    "Breach Tablet" => m => m.Category == "General" || m.Category == "Breach",
-                                    "Expedition Tablet" => m => m.Category == "General" || m.Category == "Expedition",
-                                    "Delirium Tablet" => m => m.Category == "General" || m.Category == "Delirium",
-                                    "Ritual Tablet" => m => m.Category == "General" || m.Category == "Ritual",
-                                    "Abyss Tablet" => m => m.Category == "General" || m.Category == "Abyss",
-                                    "Temple Tablet" => m => m.Category == "General" || m.Category == "Temple" || m.Category == "Incursion",
-                                    "Overseer Tablet" => m => m.Category == "General" || m.Category == "Overseer",
-                                    "Irradiated Tablet" => m => m.Category == "General" || m.Category == "Irradiated",
-                                    _ => m => m.Category == "General"
-                                };
-
-                                var tabMods = Data.ModDatabase.AllTabletMods.Where(filterFunc).ToList();
-
-                                ImGui.InputTextWithHint($"##search{tabId}", PluginText.F("stashutility.tablet.search_category", "Search {0} Mods...", tabName), ref tabletSearchTerm, 64);
-                                var filtered = tabMods.Where(m => m.Name.Contains(tabletSearchTerm, StringComparison.OrdinalIgnoreCase) || m.Id.Contains(tabletSearchTerm, StringComparison.OrdinalIgnoreCase)).ToList();
-
-                                var prefixes = filtered.Where(m => m.Affix == "prefix").ToList();
-                                var suffixes = filtered.Where(m => m.Affix == "suffix").ToList();
-
-                                if (ImGui.BeginTable($"Table_{tabId}", 2, ImGuiTableFlags.BordersInnerV | ImGuiTableFlags.SizingStretchProp))
-                                {
-                                    ImGui.TableSetupColumn(PluginText.T("stashutility.tablet.prefixes", "Base Prefixes"));
-                                    ImGui.TableSetupColumn(PluginText.T("stashutility.tablet.suffixes", "Base Suffixes"));
-                                    ImGui.TableHeadersRow();
-
-                                    ImGui.TableNextRow();
-
-                                    // Left Column: Prefixes
-                                    ImGui.TableSetColumnIndex(0);
-                                    if (ImGui.BeginChild($"ChildPrefix_{tabId}", new Vector2(0, 300), ImGuiChildFlags.None))
-                                    {
-                                        foreach (var mod in prefixes)
-                                        {
-                                            DrawModConfigRow(profile, tabId, mod);
-                                        }
-                                    }
-                                    ImGui.EndChild();
-
-                                    // Right Column: Suffixes
-                                    ImGui.TableSetColumnIndex(1);
-                                    if (ImGui.BeginChild($"ChildSuffix_{tabId}", new Vector2(0, 300), ImGuiChildFlags.None))
-                                    {
-                                        foreach (var mod in suffixes)
-                                        {
-                                            DrawModConfigRow(profile, tabId, mod);
-                                        }
-                                    }
-                                    ImGui.EndChild();
-
-                                    ImGui.EndTable();
-                                }
-                                ImGui.EndTabItem();
-                            }
-                        }
-                        ImGui.EndTabBar();
-                    }
-                }
-
-                ImGui.Unindent();
-            }
-
-            ImGui.Checkbox(PluginText.T("stashutility.enable_jewel_manager", "Enable Jewel Manager"), ref Settings.EnableJewelManager);
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.enable_jewel_manager_tooltip", "Enables or disables highlighting of Jewels in stash tabs."));
-            if (Settings.EnableJewelManager)
-            {
-                ImGui.Indent();
-                if (ImGui.CollapsingHeader(PluginText.T("stashutility.jewel_mod_manager_header", "Jewel Mod Filter Manager")))
-                {
-                    if (ImGui.Checkbox(PluginText.T("stashutility.filter_jewel_great", "Filter Jewel Great Status"), ref Settings.FilterJewelGreat)) SaveSettings();
-                    if (Settings.FilterJewelGreat)
-                    {
-                        ImGui.SameLine();
-                        ImGui.SetCursorPosX(300f);
-                        ImGui.SetNextItemWidth(150f);
-                        if (ImGui.SliderInt(PluginText.T("stashutility.min_good_jewel_mods", "Min Good Jewel Mods Count"), ref Settings.MinJewelGoodMods, 1, 4)) SaveSettings();
-                    }
-                    ImGui.Spacing();
-
-                    if (ImGui.BeginTabBar("JewelCategoryTabs"))
-                    {
-                        var categories = new Dictionary<string, Func<Models.JewelMod, bool>>
-                        {
-                            { "Sapphire", m => m.Category == "Sapphire" },
-                            { "Ruby", m => m.Category == "Ruby" },
-                            { "Emerald", m => m.Category == "Emerald" },
-                            { "Diamond", m => m.Category == "Diamond" },
-                            { "Time-Lost Sapphire", m => m.Category == "Time-Lost Sapphire" },
-                            { "Time-Lost Ruby", m => m.Category == "Time-Lost Ruby" },
-                            { "Time-Lost Emerald", m => m.Category == "Time-Lost Emerald" },
-                            { "Time-Lost Diamond", m => m.Category == "Time-Lost Diamond" }
-                        };
-
-                        foreach (var kvp in categories)
-                        {
-                            if (ImGui.BeginTabItem(kvp.Key))
-                            {
-                                string cat = kvp.Key;
-                                var allCatMods = Data.ModDatabase.AllJewelMods.Where(kvp.Value).ToList();
-
-                                if (!Settings.JewelCategoryGroups.TryGetValue(cat, out var groupList) || groupList == null)
-                                {
-                                    groupList = new List<StashUtility.Models.JewelGroup>();
-                                    Settings.JewelCategoryGroups[cat] = groupList;
-                                }
-
-                                // Migration / Default initialization
-                                if (groupList.Count == 0)
-                                {
-                                    var defGroup = new StashUtility.Models.JewelGroup { Name = "Default Profile", MinMatchCount = Settings.MinJewelGoodModsToHighlight };
-                                    var catModIds = allCatMods.Select(m => m.Id).ToHashSet();
-                                    defGroup.ModPatternIds = Settings.JewelGoodModPatterns.Where(id => catModIds.Contains(id)).ToList();
-                                    foreach (var id in defGroup.ModPatternIds)
-                                    {
-                                        if (Settings.JewelModRequiredMinRolls.TryGetValue(id, out float roll))
-                                            defGroup.ModRequiredMinRolls[id] = roll;
-                                    }
-                                    groupList.Add(defGroup);
-                                    SaveSettings();
-                                }
-
-                                if (ImGui.Button($"+ Add New Profile Group##add_group_{cat}"))
-                                {
-                                    groupList.Add(new StashUtility.Models.JewelGroup { Name = $"Profile Group {groupList.Count + 1}", MinMatchCount = 2 });
-                                    SaveSettings();
-                                }
-                                ImGui.Separator();
-
-                                for (int gIdx = 0; gIdx < groupList.Count; gIdx++)
-                                {
-                                    var group = groupList[gIdx];
-                                    ImGui.PushID($"Group_{cat}_{group.Id}");
-
-                                    string groupHeaderName = string.IsNullOrWhiteSpace(group.Name) ? $"Group {gIdx + 1}" : group.Name;
-                                    if (ImGui.CollapsingHeader($"{groupHeaderName} (Min Match: {group.MinMatchCount})##header_{group.Id}", ImGuiTreeNodeFlags.DefaultOpen))
-                                    {
-                                        ImGui.Indent(10f);
-
-                                        string nameBuf = group.Name ?? string.Empty;
-                                        ImGui.SetNextItemWidth(180f);
-                                        if (ImGui.InputText($"Group Name##name_{group.Id}", ref nameBuf, 50))
-                                        {
-                                            group.Name = nameBuf;
-                                            SaveSettings();
-                                        }
-
-                                        ImGui.SameLine();
-                                        ImGui.SetNextItemWidth(140f);
-                                        int minMatch = group.MinMatchCount;
-                                        if (ImGui.SliderInt($"Min Match##min_{group.Id}", ref minMatch, 1, 4))
-                                        {
-                                            group.MinMatchCount = minMatch;
-                                            SaveSettings();
-                                        }
-
-                                        if (groupList.Count > 1)
-                                        {
-                                            ImGui.SameLine();
-                                            if (ImGui.Button($"Delete Group##del_{group.Id}"))
-                                            {
-                                                groupList.RemoveAt(gIdx);
-                                                SaveSettings();
-                                                ImGui.Unindent(10f);
-                                                ImGui.PopID();
-                                                break;
-                                            }
-                                        }
-
-                                        // Search & Add Mod inside this group
-                                        string searchKey = $"{cat}_{group.Id}";
-                                        if (!jewelCategorySearchTerms.ContainsKey(searchKey)) jewelCategorySearchTerms[searchKey] = string.Empty;
-                                        if (!jewelCategorySelectedIndices.ContainsKey(searchKey)) jewelCategorySelectedIndices[searchKey] = 0;
-
-                                        string filter = jewelCategorySearchTerms[searchKey];
-                                        var matchingMods = string.IsNullOrWhiteSpace(filter)
-                                            ? allCatMods
-                                            : allCatMods.Where(m => m.Name.Contains(filter, StringComparison.OrdinalIgnoreCase) || m.Id.Contains(filter, StringComparison.OrdinalIgnoreCase)).ToList();
-
-                                        ImGui.SetNextItemWidth(220f);
-                                        if (ImGui.InputText($"Search Mod##search_{searchKey}", ref filter, 100))
-                                        {
-                                            jewelCategorySearchTerms[searchKey] = filter;
-                                            jewelCategorySelectedIndices[searchKey] = 0;
-                                        }
-
-                                        if (matchingMods.Count > 0)
-                                        {
-                                            int selIdx = Math.Clamp(jewelCategorySelectedIndices[searchKey], 0, matchingMods.Count - 1);
-                                            string comboLabel = matchingMods[selIdx].Name;
-
-                                            ImGui.SetNextItemWidth(450f);
-                                            if (ImGui.BeginCombo($"Select Mod##combo_{searchKey}", comboLabel))
-                                            {
-                                                for (int i = 0; i < matchingMods.Count; i++)
-                                                {
-                                                    bool isSel = (i == selIdx);
-                                                    if (ImGui.Selectable(matchingMods[i].Name, isSel))
-                                                    {
-                                                        jewelCategorySelectedIndices[searchKey] = i;
-                                                    }
-                                                    if (isSel) ImGui.SetItemDefaultFocus();
-                                                }
-                                                ImGui.EndCombo();
-                                            }
-
-                                            ImGui.SameLine();
-                                            var targetMod = matchingMods[selIdx];
-                                            if (ImGui.Button($"Add Mod##add_mod_{searchKey}"))
-                                            {
-                                                if (!group.ModPatternIds.Contains(targetMod.Id))
-                                                {
-                                                    group.ModPatternIds.Add(targetMod.Id);
-                                                    SaveSettings();
-                                                }
-                                            }
-                                        }
-
-                                        // Active Mods List inside Group
-                                        ImGui.TextColored(new Vector4(0.4f, 0.8f, 1f, 1f), $"Active Group Modifiers ({group.ModPatternIds.Count}):");
-                                        ImGui.BeginChild($"ActiveGroupMods_{searchKey}", new Vector2(0, 160), ImGuiChildFlags.Borders);
-
-                                        var activeGroupMods = allCatMods.Where(m => group.ModPatternIds.Contains(m.Id)).ToList();
-                                        if (activeGroupMods.Count == 0)
-                                        {
-                                            ImGui.TextDisabled("No modifiers added to this group profile yet.");
-                                        }
-                                        else
-                                        {
-                                            foreach (var mod in activeGroupMods)
-                                            {
-                                                ImGui.PushID($"GrpMod_{searchKey}_{mod.Id}");
-                                                if (ImGui.Button(" X "))
-                                                {
-                                                    group.ModPatternIds.Remove(mod.Id);
-                                                    SaveSettings();
-                                                }
-                                                ImGui.SameLine();
-                                                ImGui.TextUnformatted(mod.Name);
-
-                                                if (mod.MinRoll != mod.MaxRoll)
-                                                {
-                                                    ImGui.Indent(25f);
-                                                    if (!group.ModRequiredMinRolls.ContainsKey(mod.Id))
-                                                        group.ModRequiredMinRolls[mod.Id] = mod.MinRoll;
-
-                                                    float reqRoll = group.ModRequiredMinRolls[mod.Id];
-                                                    int intRoll = (int)reqRoll;
-                                                    if (ImGui.SliderInt($"Req. Min Roll##min_{mod.Id}", ref intRoll, (int)mod.MinRoll, (int)mod.MaxRoll))
-                                                    {
-                                                        group.ModRequiredMinRolls[mod.Id] = (float)intRoll;
-                                                        SaveSettings();
-                                                    }
-                                                    ImGui.Unindent(25f);
-                                                }
-                                                ImGui.PopID();
-                                                ImGui.Separator();
-                                            }
-                                        }
-                                        ImGui.EndChild();
-                                        ImGui.Unindent(10f);
-                                    }
-                                    ImGui.PopID();
-                                    ImGui.Spacing();
-                                }
-
-                                ImGui.EndTabItem();
-                            }
-                        }
-                        ImGui.EndTabBar();
-                    }
-                }
-
-                ImGui.Unindent();
-            }
-
-            if (ImGui.CollapsingHeader(PluginText.T("stashutility.visual_settings_header", "Overlay Visual Settings")))
-            {
-                ImGui.Checkbox(PluginText.T("stashutility.show_waystone_mod_border", "Show Waystone Mod Highlight Border"), ref Settings.ShowModBorder);
-                ImGui.Checkbox(PluginText.T("stashutility.show_tablet_mod_border", "Show Tablet Mod Highlight Border"), ref Settings.ShowTabletModBorder);
-                ImGui.Checkbox(PluginText.T("stashutility.show_rarity_border", "Show Rarity Corner Indicator"), ref Settings.ShowRarityBorder);
-                if (Settings.ShowRarityBorder)
-                {
-                    ImGui.SameLine();
-                    ImGui.SetNextItemWidth(150f);
-                    ImGui.SliderFloat(PluginText.T("stashutility.rarity_indicator_size", "Indicator Size##size"), ref Settings.RarityIndicatorSize, 5f, 30f);
-                }
-                ImGui.Checkbox(PluginText.T("stashutility.hide_normal_waystones", "Hide Normal (White) Waystones"), ref Settings.HideNormalWaystones);
-                ImGui.SliderFloat(PluginText.T("stashutility.border_thickness", "Border Thickness"), ref Settings.BorderThickness, 1f, 10f);
-                ImGui.SliderFloat(PluginText.T("stashutility.border_margin", "Border Margin"), ref Settings.BorderMargin, 0f, 10f);
-
-                string[] borderStyles = { 
-                    PluginText.T("stashutility.style_solid", "Solid"), 
-                    PluginText.T("stashutility.style_dashed", "Dashed"), 
-                    PluginText.T("stashutility.style_dotted", "Dotted") 
-                };
-                ImGui.Combo(PluginText.T("stashutility.bad_border_style", "Bad Highlight Border Style"), ref Settings.FrameStyleBad, borderStyles, borderStyles.Length);
-                ImGui.Combo(PluginText.T("stashutility.good_border_style", "Good Highlight Border Style"), ref Settings.FrameStyleGood, borderStyles, borderStyles.Length);
-
-                string[] arrowPositions = { 
-                    PluginText.T("stashutility.pos_top_left", "Top-Left"), 
-                    PluginText.T("stashutility.pos_top_right", "Top-Right"), 
-                    PluginText.T("stashutility.pos_bottom_left", "Bottom-Left"), 
-                    PluginText.T("stashutility.pos_bottom_right", "Bottom-Right") 
-                };
-                ImGui.Combo(PluginText.T("stashutility.great_arrow_position", "GREAT Arrow Position"), ref Settings.GreatIndicatorPosition, arrowPositions, arrowPositions.Length);
-                ImGui.SliderFloat(PluginText.T("stashutility.great_arrow_size", "GREAT Arrow Size"), ref Settings.GreatIndicatorSize, 5f, 40f);
-
-                ImGui.SeparatorText(PluginText.T("stashutility.colors_section", "Colors"));
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.good_color", "Waystone Good Highlight Color"), ref Settings.GoodColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.bad_color", "Waystone Bad Highlight Color"), ref Settings.BadColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.tablet_good_color", "Tablet Good Highlight Color"), ref Settings.TabletGoodColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.tablet_bad_color", "Tablet Bad Highlight Color"), ref Settings.TabletBadColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.jewel_good_color", "Jewel Good Highlight Color"), ref Settings.JewelGoodColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.jewel_bad_color", "Jewel Bad Highlight Color"), ref Settings.JewelBadColor)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.waystone_great_color", "Waystone GREAT Arrow Color"), ref Settings.ColorGreat)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.tablet_great_color", "Tablet GREAT Arrow Color"), ref Settings.TabletColorGreat)) SaveSettings();
-                if (ImGui.ColorEdit4(PluginText.T("stashutility.jewel_great_color", "Jewel GREAT Arrow Color"), ref Settings.JewelColorGreat)) SaveSettings();
-                ImGui.ColorEdit4(PluginText.T("stashutility.rare_color", "Rare Rarity Color"), ref Settings.RareRarityColor);
-                ImGui.ColorEdit4(PluginText.T("stashutility.magic_color", "Magic Rarity Color"), ref Settings.MagicRarityColor);
-                ImGui.ColorEdit4(PluginText.T("stashutility.normal_color", "Normal Rarity Color"), ref Settings.NormalRarityColor);
             }
         }
 
@@ -1278,7 +499,7 @@ namespace StashUtility
 
         public override void DrawUI()
         {
-            if (!Settings.EnableWaystoneManager && !Settings.EnableTabletManager && !Settings.EnableJewelManager && !Settings.EnableDebugProbe && !Settings.EnableMerchantPurchasePanel) return;
+            if (!Settings.EnableWaystoneManager && !Settings.EnableTabletManager && !Settings.EnableJewelManager && !HasAnyItemFilterEnabled() && !Settings.EnableDebugProbe && !Settings.EnableMerchantPurchasePanel) return;
 
             if (!Settings.ShowOverlayInBackground && !Core.Process.Foreground)
             {
@@ -1307,7 +528,7 @@ namespace StashUtility
                 DrawDebugOverlay();
             }
 
-            if (Settings.EnableWaystoneManager || Settings.EnableTabletManager || Settings.EnableJewelManager)
+            if (Settings.EnableWaystoneManager || Settings.EnableTabletManager || Settings.EnableJewelManager || HasAnyItemFilterEnabled())
             {
                 bool isCoopMode = Core.GHSettings.EnableControllerMode && gameUi.LeftPanel.Address != IntPtr.Zero;
 
@@ -2150,12 +1371,17 @@ namespace StashUtility
             bool isWaystone = (!string.IsNullOrEmpty(name) && name.Contains("Waystone")) || path.Contains("MapKey", StringComparison.OrdinalIgnoreCase) || path.Contains("Waystone", StringComparison.OrdinalIgnoreCase);
             bool isTablet = (!string.IsNullOrEmpty(name) && name.Contains("Tablet")) || path.Contains("TowerAugment", StringComparison.OrdinalIgnoreCase) || path.Contains("Tablet", StringComparison.OrdinalIgnoreCase);
             bool isJewel = (!string.IsNullOrEmpty(name) && (name.Contains("Jewel") || name == "Sapphire" || name == "Ruby" || name == "Emerald" || name == "Diamond" || name.Contains("Time-Lost"))) || path.Contains("Metadata/Items/Jewels", StringComparison.OrdinalIgnoreCase) || path.Contains("Jewel", StringComparison.OrdinalIgnoreCase) || (!string.IsNullOrEmpty(internalNameStr) && internalNameStr.Contains("Jewel", StringComparison.OrdinalIgnoreCase));
+            string itemFilterCategory = string.Empty;
+            bool isRelicFilter = false;
+            bool isItemFilter = !isWaystone && !isTablet && !isJewel && TryGetItemFilterCategory(name, path, out itemFilterCategory, out isRelicFilter);
 
-            if (!isWaystone && !isTablet && !isJewel) return;
+            if (!isWaystone && !isTablet && !isJewel && !isItemFilter) return;
 
             if (isWaystone && !Settings.EnableWaystoneManager) return;
             if (isTablet && !Settings.EnableTabletManager) return;
             if (isJewel && !Settings.EnableJewelManager) return;
+            Models.ItemCategoryFilterSettings itemFilterCfg = null;
+            if (isItemFilter && (Settings.ItemFilterCategories == null || !Settings.ItemFilterCategories.TryGetValue(itemFilterCategory, out itemFilterCfg) || itemFilterCfg == null || !itemFilterCfg.Enabled)) return;
 
             if (Settings.EnableDebugProbe && !freezeHoveredWaystone)
             {
@@ -2207,6 +1433,7 @@ namespace StashUtility
 
             int tabletGoodCount = 0;
             int jewelGoodCount = 0;
+            int itemMatchCount = 0;
 
             if (modsComponent != null)
             {
@@ -2401,6 +1628,7 @@ namespace StashUtility
                     {
                         isGreat = isGod || tabletGoodCount >= Settings.MinTabletGoodMods;
                     }
+                    itemMatchCount = tabletGoodCount;
                 }
                 else if (isJewel)
                 {
@@ -2493,6 +1721,50 @@ namespace StashUtility
                     {
                         isGreat = jewelGoodCount >= Settings.MinJewelGoodMods;
                     }
+                    itemMatchCount = jewelGoodCount;
+                }
+                else if (isItemFilter)
+                {
+                    if (rarity == GameHelper.RemoteEnums.Rarity.Normal || rarity == GameHelper.RemoteEnums.Rarity.Unique) return;
+
+                    bool rarityAllowed = (rarity == GameHelper.RemoteEnums.Rarity.Magic && itemFilterCfg.AllowMagic)
+                                      || (rarity == GameHelper.RemoteEnums.Rarity.Rare && itemFilterCfg.AllowRare);
+                    if (!rarityAllowed) return;
+
+                    if (itemFilterCfg.Profiles != null && itemFilterCfg.Profiles.Count > 0 &&
+                        Data.ItemModDatabase.ModIdLookupByCategory.TryGetValue(itemFilterCategory, out var modLookup))
+                    {
+                        foreach (var profile in itemFilterCfg.Profiles)
+                        {
+                            if (profile == null || !profile.Enabled || profile.ModRules == null || profile.ModRules.Count == 0)
+                                continue;
+
+                            var matchedGroupIds = new HashSet<string>(StringComparer.Ordinal);
+                            foreach (var mod in modsComponent.ExplicitMods)
+                            {
+                                if (string.IsNullOrEmpty(mod.name)) continue;
+                                if (!modLookup.TryGetValue(mod.name, out var matches)) continue;
+
+                                foreach (var (groupId, modTier) in matches)
+                                {
+                                    if (profile.ModRules.TryGetValue(groupId, out int minTier) && modTier <= minTier)
+                                    {
+                                        matchedGroupIds.Add(groupId);
+                                    }
+                                }
+                            }
+
+                            if (matchedGroupIds.Count >= profile.MinMatchingMods)
+                            {
+                                isGood = true;
+                                itemMatchCount = Math.Max(itemMatchCount, matchedGroupIds.Count);
+                                if (profile.FilterGreat && matchedGroupIds.Count >= profile.MinGreatMatchingMods)
+                                {
+                                    isGreat = true;
+                                }
+                            }
+                        }
+                    }
                 }
             }
 
@@ -2514,7 +1786,7 @@ namespace StashUtility
                 if (Settings.FilterMaxExplicitMods && explicitModsCount > Settings.MaxExplicitMods) passesNumericalFilters = false;
             }
 
-            if ((isTablet || isJewel) && !isBad && !isGood) return;
+            if ((isTablet || isJewel || isItemFilter) && !isBad && !isGood) return;
 
             if (isWaystone && Settings.FilterBadModsOnlyOnHighlighted && !passesNumericalFilters) return;
 
@@ -2524,7 +1796,10 @@ namespace StashUtility
             float margin = Settings.BorderMargin * scale; // Adaptive margin for 4K scaling where bounding boxes overlap
             float activeBorderThickness = 0f;
 
-            bool showModBorder = (isWaystone && Settings.ShowModBorder) || (isTablet && Settings.ShowTabletModBorder) || (isJewel && Settings.EnableJewelManager);
+            bool showModBorder = (isWaystone && Settings.ShowModBorder)
+                              || (isTablet && Settings.ShowTabletModBorder)
+                              || (isJewel && Settings.EnableJewelManager)
+                              || (isItemFilter && (isRelicFilter ? Settings.ShowRelicModBorder : Settings.ShowJewelryModBorder));
 
             if (isTablet && isBad && Settings.DisableBadTabletHighlight)
             {
@@ -2533,11 +1808,13 @@ namespace StashUtility
 
             if (showModBorder && (isBad || isGood || passesNumericalFilters))
             {
-                Vector4 borderCol = isJewel
-                    ? (isBad ? Settings.JewelBadColor : Settings.JewelGoodColor)
-                    : (isTablet 
-                        ? (isBad ? Settings.TabletBadColor : Settings.TabletGoodColor)
-                        : (isBad ? Settings.BadColor : Settings.GoodColor));
+                Vector4 borderCol = isItemFilter
+                    ? (isRelicFilter ? Settings.RelicGoodColor : Settings.JewelryGoodColor)
+                    : (isJewel
+                        ? (isBad ? Settings.JewelBadColor : Settings.JewelGoodColor)
+                        : (isTablet
+                            ? (isBad ? Settings.TabletBadColor : Settings.TabletGoodColor)
+                            : (isBad ? Settings.BadColor : Settings.GoodColor)));
                 float thickness = isBad ? Settings.BorderThickness : Math.Max(1.5f, Settings.BorderThickness - 0.5f);
                 int style = isBad ? Settings.FrameStyleBad : Settings.FrameStyleGood;
 
@@ -2548,7 +1825,7 @@ namespace StashUtility
                 AddStyledRect(ImGui.GetBackgroundDrawList(), pos + new Vector2(inset, inset), pos + size - new Vector2(inset, inset), ImGuiHelper.Color(borderCol), thickness, style);
             }
 
-            if ((isWaystone || isTablet || isJewel) && Settings.ShowRarityBorder)
+            if ((isWaystone || isTablet || isJewel || isItemFilter) && Settings.ShowRarityBorder)
             {
                 Vector4 rarityCol = rarity switch
                 {
@@ -2585,9 +1862,32 @@ namespace StashUtility
                 };
 
                 var dl = ImGui.GetBackgroundDrawList();
-                Vector4 arrowCol = isJewel ? Settings.JewelColorGreat : (isTablet ? Settings.TabletColorGreat : Settings.ColorGreat);
+                Vector4 arrowCol = isItemFilter
+                    ? (isRelicFilter ? Settings.RelicColorGreat : Settings.JewelryColorGreat)
+                    : (isJewel ? Settings.JewelColorGreat : (isTablet ? Settings.TabletColorGreat : Settings.ColorGreat));
                 dl.AddTriangleFilled(topTip, topTip + new Vector2(-arrowSize / 2, arrowSize), topTip + new Vector2(arrowSize / 2, arrowSize), ImGuiHelper.Color(arrowCol));
                 dl.AddTriangle(topTip, topTip + new Vector2(-arrowSize / 2, arrowSize), topTip + new Vector2(arrowSize / 2, arrowSize), 0xFF000000, Math.Max(1.0f, 1.5f * scale));
+            }
+
+            if (Settings.ShowMatchCountBadge && itemMatchCount > 0 && isGood && (isTablet || isJewel || isItemFilter))
+            {
+                string badgeText = itemMatchCount.ToString();
+                var textSize = ImGui.CalcTextSize(badgeText);
+                float padX = 4.0f * scale;
+                float padY = 1.5f * scale;
+                float edgePad = margin + Math.Max(activeBorderThickness, 1.0f) + 2.0f * scale;
+
+                float boxW = textSize.X + padX * 2f;
+                float boxH = textSize.Y + padY * 2f;
+
+                // Place in bottom-left unless GREAT arrow is also in bottom-left
+                bool useBottomRight = isGreat && Settings.GreatIndicatorPosition == 2;
+                float bx = useBottomRight ? (pos.X + size.X - edgePad - boxW) : (pos.X + edgePad);
+                float by = pos.Y + size.Y - edgePad - boxH;
+
+                var dl = ImGui.GetBackgroundDrawList();
+                dl.AddRectFilled(new Vector2(bx, by), new Vector2(bx + boxW, by + boxH), 0xC8141414, 3.0f);
+                dl.AddText(new Vector2(bx + padX, by + padY), 0xFFFFFFFF, badgeText);
             }
         }
 
@@ -2626,7 +1926,10 @@ namespace StashUtility
 
         private void DrawModListUI(string title, List<string> currentList, List<string> targetList, Vector4 color, bool isCurrentlyBad)
         {
-            ImGui.TextColored(color, title);
+            if (!string.IsNullOrEmpty(title))
+            {
+                ImGui.TextColored(color, title);
+            }
             if (currentList.Count == 0) ImGui.TextDisabled(PluginText.T("stashutility.list_empty", "   (List empty)"));
 
             for (int i = 0; i < currentList.Count; i++)
@@ -2637,7 +1940,7 @@ namespace StashUtility
                 string name = defW?.Name ?? defT?.Name ?? id;
 
                 ImGui.PushID(title + id);
-                if (ImGui.Button("X"))
+                if (ImGui.SmallButton("X"))
                 {
                     currentList.RemoveAt(i);
                     SaveSettings();
@@ -2645,12 +1948,8 @@ namespace StashUtility
                     break;
                 }
                 ImGui.SameLine();
-                ImGui.TextUnformatted(name);
-                ImGui.SameLine();
 
-                string moveLabel = isCurrentlyBad 
-                    ? PluginText.T("stashutility.set_good", "Set GOOD") 
-                    : PluginText.T("stashutility.set_bad", "Set BAD");
+                string moveLabel = isCurrentlyBad ? "-> Good" : "-> Bad";
                 if (ImGui.SmallButton(moveLabel))
                 {
                     targetList.Add(id);
@@ -2659,6 +1958,8 @@ namespace StashUtility
                     ImGui.PopID();
                     break;
                 }
+                ImGui.SameLine();
+                ImGui.TextWrapped(name.Replace("%", "%%"));
                 ImGui.PopID();
             }
         }
@@ -3278,47 +2579,76 @@ namespace StashUtility
             bool isBad = profile.BadModPatterns.Contains(mod.Id);
             bool isGod = profile.GodModPatterns.Contains(mod.Id);
 
-            ImGui.TextWrapped(mod.Name.Replace("%", "%%"));
+            ImGui.PushID($"tabmod_{tabId}_{mod.Id}");
 
-            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.good", "Good", $"g_{tabId}_{mod.Id}"), ref isGood))
+            bool DrawTagToggle(string label, bool active, Vector4 activeBg, Vector4 activeCol, string tooltip)
             {
-                if (isGood) { profile.GoodModPatterns.Add(mod.Id); profile.BadModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
+                ImGui.PushStyleColor(ImGuiCol.Button, active ? activeBg : new Vector4(0.18f, 0.19f, 0.25f, 0.9f));
+                ImGui.PushStyleColor(ImGuiCol.ButtonHovered, active ? activeBg : new Vector4(0.25f, 0.27f, 0.35f, 1.0f));
+                ImGui.PushStyleColor(ImGuiCol.Text, active ? activeCol : ColMuted);
+                bool clicked = ImGui.SmallButton(label);
+                ImGui.PopStyleColor(3);
+                ImGuiHelper.ToolTip(tooltip);
+                return clicked;
+            }
+
+            if (DrawTagToggle("G", isGood, new Vector4(0.15f, 0.36f, 0.22f, 1f), ColSuccess, "Mark as Good mod"))
+            {
+                if (!isGood) { profile.GoodModPatterns.Add(mod.Id); profile.BadModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
                 else { profile.GoodModPatterns.Remove(mod.Id); }
                 SaveSettings();
+                isGood = !isGood;
             }
-            ImGui.SameLine(100f);
-            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.bad", "Bad", $"b_{tabId}_{mod.Id}"), ref isBad))
+            ImGui.SameLine(0f, 3f);
+
+            if (DrawTagToggle("B", isBad, new Vector4(0.42f, 0.16f, 0.16f, 1f), ColDanger, "Mark as Bad mod"))
             {
-                if (isBad) { profile.BadModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
+                if (!isBad) { profile.BadModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.GodModPatterns.Remove(mod.Id); }
                 else { profile.BadModPatterns.Remove(mod.Id); }
                 SaveSettings();
+                isBad = !isBad;
             }
-            ImGui.SameLine(190f);
-            if (ImGui.Checkbox(PluginText.Label("stashutility.tablet.god", "God", $"god_{tabId}_{mod.Id}"), ref isGod))
+            ImGui.SameLine(0f, 3f);
+
+            if (DrawTagToggle("God", isGod, new Vector4(0.40f, 0.32f, 0.12f, 1f), ColGold, PluginText.T("stashutility.tablet.god_tooltip", "A God mod immediately flags the tablet as Good/Great, ignoring any Bad mods.")))
             {
-                if (isGod) { profile.GodModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.BadModPatterns.Remove(mod.Id); }
+                if (!isGod) { profile.GodModPatterns.Add(mod.Id); profile.GoodModPatterns.Remove(mod.Id); profile.BadModPatterns.Remove(mod.Id); }
                 else { profile.GodModPatterns.Remove(mod.Id); }
                 SaveSettings();
+                isGod = !isGod;
             }
-            ImGuiHelper.ToolTip(PluginText.T("stashutility.tablet.god_tooltip", "A God mod immediately flags the tablet as Good/Great, ignoring any Bad mods."));
+
+            ImGui.SameLine(0f, 8f);
+            if (isGod) ImGui.PushStyleColor(ImGuiCol.Text, ColGold);
+            else if (isGood) ImGui.PushStyleColor(ImGuiCol.Text, ColSuccess);
+            else if (isBad) ImGui.PushStyleColor(ImGuiCol.Text, ColDanger);
+
+            ImGui.TextWrapped(mod.Name.Replace("%", "%%"));
+
+            if (isGod || isGood || isBad)
+            {
+                ImGui.PopStyleColor();
+            }
 
             if ((isGood || isGod) && mod.MinRoll != mod.MaxRoll)
             {
                 if (!profile.ModRequiredMinRolls.ContainsKey(mod.Id))
                     profile.ModRequiredMinRolls[mod.Id] = mod.MinRoll;
                 float requiredRoll = profile.ModRequiredMinRolls[mod.Id];
-                ImGui.Indent(20f);
+                ImGui.Indent(24f);
                 int intRoll = (int)requiredRoll;
-                ImGui.SetNextItemWidth(150f);
+                ImGui.SetNextItemWidth(Math.Max(110f, ImGui.GetContentRegionAvail().X - 95f));
                 string formatStr = mod.Name.Contains("%") ? "%d%%" : "%d";
-                if (ImGui.SliderInt($"Req. Min Roll##min_{tabId}_{mod.Id}", ref intRoll, (int)mod.MinRoll, (int)mod.MaxRoll, formatStr))
+                if (ImGui.SliderInt("Req. Min Roll##min", ref intRoll, (int)mod.MinRoll, (int)mod.MaxRoll, formatStr))
                 {
                     profile.ModRequiredMinRolls[mod.Id] = (float)intRoll;
                     SaveSettings();
                 }
-                ImGui.Unindent(20f);
+                ImGui.Unindent(24f);
             }
-            ImGui.Separator();
+
+            ImGui.Dummy(new Vector2(0f, 2f));
+            ImGui.PopID();
         }
     }
 }
