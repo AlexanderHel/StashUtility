@@ -690,8 +690,29 @@ namespace StashUtility
                     }
                     else
                     {
-                        spDebug.StashTabsContainer = IntPtr.Zero;
-                        spDebug.Status = $"StashTabsContainer path resolution failed for path: {spDebug.StashTabsPath}";
+                        bool processedRelicLocker = false;
+                        if (gameUi.LeftPanel.Address != IntPtr.Zero && IsElementVisible(gameUi.LeftPanel.Address))
+                        {
+                            var relicLockerGrid = ResolvePath(gameUi.LeftPanel.Address, new int[] { 2, 0, 2 });
+                            if (relicLockerGrid != IntPtr.Zero && IsElementVisible(relicLockerGrid))
+                            {
+                                var rlOff = ReadMemory<UiElementBaseOffset>(relicLockerGrid);
+                                var rlSlots = ReadStdVector<IntPtr>(rlOff.ChildrensPtr);
+                                if (rlSlots.Length > 0 && rlSlots.Any(k => k != IntPtr.Zero && GetItemAddressFromElement(k) != IntPtr.Zero))
+                                {
+                                    ProcessNormalTab(relicLockerGrid);
+                                    spDebug.StashTabsContainer = relicLockerGrid;
+                                    spDebug.Status = "Processed: Relic Locker (2,0,2)";
+                                    processedRelicLocker = true;
+                                }
+                            }
+                        }
+
+                        if (!processedRelicLocker)
+                        {
+                            spDebug.StashTabsContainer = IntPtr.Zero;
+                            spDebug.Status = $"StashTabsContainer path resolution failed for path: {spDebug.StashTabsPath}";
+                        }
                     }
 
                     // 3. Process Character Inventory Panel if open: RightPanel -> 5 -> 39
